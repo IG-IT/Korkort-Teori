@@ -1,6 +1,6 @@
 // Höj versionen vid varje publicering – annars ser användarna inte ändringarna.
-const CACHE = 'korkort-v7';
-const FILES = ['./', './index.html', './style.css', './app.js', './questions.js', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+const CACHE = 'korkort-v8';
+const FILES = ['./', './index.html', './style.css', './app.js', './questions.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(CACHE);
