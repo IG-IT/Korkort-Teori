@@ -13,6 +13,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Att bara sakta ner räcker inte – stopplikt kräver att hjulen står helt still.",
+      null,
+      "Ljudsignal ger ingen rätt att köra och ersätter aldrig stoppet."
     ]
   },
   {
@@ -22,13 +27,19 @@ const QUESTIONS = [
     "options": [
       "Du har företräde",
       "Alltid stanna i tio sekunder",
-      "Lämna företräde utan att skapa fara"
+      "Lämna företräde, vid behov genom att sakta ner eller stanna"
     ],
     "answer": 2,
-    "explanation": "Anpassa hastigheten och lämna företräde.",
+    "explanation": "Väjningsplikt betyder att du ska lämna företräde åt andra genom att i god tid sakta ner eller stanna, så att de kan fortsätta utan att behöva bromsa eller väja.",
     "licenses": [
       "A",
       "B"
+    ],
+    "checkedAt": "2026-12-11",
+    "why": [
+      "Det är tvärtom: den som har väjningsplikt ska lämna företräde.",
+      "Det finns ingen tidsregel. Du stannar bara om det behövs för att lämna företräde.",
+      null
     ]
   },
   {
@@ -45,6 +56,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Fordonets storlek påverkar aldrig vem som har företräde.",
+      "Det finns ingen vänsterregel i Sverige – det är trafik från höger som har företräde.",
+      null
     ]
   },
   {
@@ -61,6 +77,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Väjningsplikten gäller alla fordon i cirkulationen, inte bara bussar.",
+      "Vid infart ska du väja för den som redan kör i cirkulationen.",
+      null
     ]
   },
   {
@@ -77,6 +98,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Tecknet ska ges innan du kör ut, så att andra hinner förstå din avsikt.",
+      null,
+      "Du ska alltid visa högertecken när du lämnar cirkulationsplatsen."
     ]
   },
   {
@@ -93,6 +119,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Rött betyder stopp även om korsningen verkar fri.",
+      "Att öka farten mot rött är både förbjudet och farligt."
     ]
   },
   {
@@ -109,6 +140,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Gult betyder stopp om du kan stanna säkert – inte att du ska hinna före rött.",
+      "Trafiksignalen säger ingenting om parkering.",
+      null
     ]
   },
   {
@@ -125,6 +161,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Polisens tecken går före trafiksignaler, vägmärken och trafikregler.",
+      "Du ansvarar själv – andra förares agerande ger ingen vägledning.",
+      null
     ]
   },
   {
@@ -141,6 +182,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Förbudet gäller oavsett hastighet.",
+      "Förbudet gäller på alla vägar, även motorväg.",
+      null
     ]
   },
   {
@@ -157,6 +203,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Att tävla med ett utryckningsfordon skapar fara och hindrar det.",
+      null,
+      "Du ska ge fri väg på ett säkert sätt, inte stanna så att du blockerar."
     ]
   },
   {
@@ -173,6 +224,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Backning är förbjuden på hela motorvägen, även på vägrenen.",
+      "En missad avfart är inget undantag – kör vidare till nästa."
     ]
   },
   {
@@ -189,6 +245,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Det är förbjudet att vända på motorväg.",
+      "Det är förbjudet att backa på motorväg.",
+      null
     ]
   },
   {
@@ -205,6 +266,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Högerregeln gäller inte när du kör ut från en parkeringsplats – då gäller utfartsregeln.",
+      "Du har väjningsplikt mot all trafik på vägen du kör ut på."
     ]
   },
   {
@@ -221,6 +287,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Vid obevakat övergångsställe har du väjningsplikt mot gående.",
+      "Att tuta åt gående är fel – du ska lämna företräde.",
+      null
     ]
   },
   {
@@ -237,6 +308,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Hastigheten på bilen framför gör inget undantag från förbudet.",
+      "Helljus ger ingen rätt att köra om – och kan blända."
     ]
   },
   {
@@ -253,6 +329,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Rörelseenergin ökar med farten, så bromssträckan förändras.",
+      "Högre fart ger längre, inte kortare, bromssträcka."
     ]
   },
   {
@@ -269,6 +350,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Reaktionssträckan, innan du hinner bromsa, ingår också.",
+      "Bilens längd har inget med stoppsträckan att göra.",
+      null
     ]
   },
   {
@@ -285,6 +371,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Kraftig styrning kan ge sladd när däcken får grepp igen.",
+      null,
+      "Hård inbromsning när däcken saknar grepp kan göra bilen ostyrbar."
     ]
   },
   {
@@ -301,6 +392,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Du har alltid en reaktionstid, även i dimma.",
+      "Dimma gör ofta vägen fuktig – greppet blir inte bättre.",
+      null
     ]
   },
   {
@@ -317,6 +413,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Asfalt kan bli mycket hal vid frost och is.",
+      "Halka kan uppstå på många ställen, inte bara i tunnlar.",
+      null
     ]
   },
   {
@@ -333,6 +434,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Skyltad hastighet är en högsta gräns – vid barn kan den vara för hög.",
+      "Att tuta och accelerera kan skrämma barnet och ökar risken."
     ]
   },
   {
@@ -349,6 +455,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Du får aldrig blunda när du kör.",
+      "Att stirra in i ljuset bländar dig ännu mer.",
+      null
     ]
   },
   {
@@ -365,6 +476,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Kort avstånd ger dig för lite tid att reagera.",
+      null,
+      "Du behöver blicka långt fram för att upptäcka risker i tid."
     ]
   },
   {
@@ -381,6 +497,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Högre fart ökar risken när du redan är trött.",
+      null,
+      "Frisk luft hjälper bara en kort stund – trötthet kräver vila."
     ]
   },
   {
@@ -397,6 +518,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Alkohol gör aldrig omdömet bättre.",
+      "Även små mängder alkohol påverkar omdömet."
     ]
   },
   {
@@ -413,6 +539,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Förpackningens färg säger inget om läkemedlets effekt.",
+      "Många läkemedel kan påverka körförmågan och måste kontrolleras."
     ]
   },
   {
@@ -429,6 +560,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Grupptryck handlar om människors beteende, inte om bilens teknik.",
+      null,
+      "Grupptryck har ingen påverkan på sikten."
     ]
   },
   {
@@ -445,6 +581,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Stress försämrar ofta säkerheten.",
+      null,
+      "Stress tar inte bort trötthet – den kan dölja den."
     ]
   },
   {
@@ -461,6 +602,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Trötthet försämrar synen och uppmärksamheten.",
+      "Trötthet ger längre reaktionstid och därmed längre stoppsträcka.",
+      null
     ]
   },
   {
@@ -477,6 +623,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "För lågt däcktryck ökar rullmotståndet och förbrukningen.",
+      null,
+      "Hård acceleration mot rött slösar energi som sedan bromsas bort."
     ]
   },
   {
@@ -492,6 +643,11 @@ const QUESTIONS = [
     "explanation": "Luftmotståndet ökar.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "En takbox ökar luftmotståndet – den minskar inte förbrukningen.",
+      "Takboxen påverkar luftmotståndet och därmed förbrukningen.",
+      null
     ]
   },
   {
@@ -508,6 +664,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Lågt tryck ger ofta mer och ojämnare slitage.",
+      "Lågt tryck kostar energi – det ger ingen energi."
     ]
   },
   {
@@ -523,6 +684,11 @@ const QUESTIONS = [
     "explanation": "Bränsleavstängning kan ske vid motorbromsning.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "Motorbromsning har ingenting med lufttrycket i däcken att göra.",
+      "Tvärtom kan bränsletillförseln stängas av vid motorbromsning."
     ]
   },
   {
@@ -539,6 +705,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "En längre väg ger mer utsläpp.",
+      "Tomgång ger utsläpp utan att bilen rör sig.",
+      null
     ]
   },
   {
@@ -555,6 +726,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Bränslenivån visas av bränslemätaren, inte ABS.",
+      null,
+      "ABS påverkar bromsarna, inte motorns effekt."
     ]
   },
   {
@@ -570,6 +746,11 @@ const QUESTIONS = [
     "explanation": "Systemet kan bromsa enskilda hjul men kan inte upphäva fysiken.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "Antisladdsystemet kan inte ersätta däckens grepp på vinterväg.",
+      "Inget system kan ta bort all risk – fysikens lagar gäller fortfarande."
     ]
   },
   {
@@ -585,6 +766,11 @@ const QUESTIONS = [
     "explanation": "Säkrad låg last minskar risk vid bromsning och kurvor.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Lösa föremål på hatthyllan kan bli projektiler vid en inbromsning.",
+      null,
+      "Hög och osäkrad last försämrar stabiliteten och kan flyttas."
     ]
   },
   {
@@ -601,6 +787,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Efter körning är däcken varma, så trycket visas för högt.",
+      null,
+      "Däcktrycket ska kontrolleras regelbundet."
     ]
   },
   {
@@ -617,6 +808,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Högre varvtal belastar motorn mer när oljetrycket är lågt.",
+      null,
+      "Att köra vidare kan snabbt förstöra motorn."
     ]
   },
   {
@@ -632,6 +828,11 @@ const QUESTIONS = [
     "explanation": "Rätt placering ger bättre skydd.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Bältet bakom ryggen skyddar inte överkroppen.",
+      "Bältet under armen kan ge allvarliga skador vid krock.",
+      null
     ]
   },
   {
@@ -647,6 +848,11 @@ const QUESTIONS = [
     "explanation": "Nackskyddet hjälper vid bland annat påkörning bakifrån.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "Nackskyddet har inget med bränslemätaren att göra.",
+      "Nackskyddet påverkar inte motorns effekt."
     ]
   },
   {
@@ -663,6 +869,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Att springa ut utan att se dig för kan skapa en ny olycka.",
+      null,
+      "Att filma hjälper ingen – fokus ska vara säkerhet och hjälp."
     ]
   },
   {
@@ -679,6 +890,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "1177 är sjukvårdsrådgivning, inte larmnummer.",
+      "114 14 är polisens nummer för ärenden som inte är akuta."
     ]
   },
   {
@@ -695,6 +911,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Tecken ger inte företräde – du måste också kontrollera att det är fritt.",
+      "Att byta körfält utan kontroll är farligt.",
+      null
     ]
   },
   {
@@ -711,6 +932,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Utan ljus ser du ännu mindre.",
+      "Högre fart förlänger stoppsträckan ännu mer.",
+      null
     ]
   },
   {
@@ -726,6 +952,11 @@ const QUESTIONS = [
     "explanation": "Riskettan handlar om mänskliga riskfaktorer.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "Motorteknik ingår inte i riskettan.",
+      "Riskettan handlar om mänskliga riskfaktorer, inte bara parkering."
     ]
   },
   {
@@ -741,6 +972,11 @@ const QUESTIONS = [
     "explanation": "Risktvåan handlar bland annat om praktiska risker.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Skyltarnas färger hör till teorin, inte till risktvåan.",
+      "Bilköp ingår inte i riskutbildningen.",
+      null
     ]
   },
   {
@@ -757,6 +993,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Regenerativ bromsning har inget med att förbränna däck att göra.",
+      "Det är en teknik i fordonet, inte en skylt."
     ]
   },
   {
@@ -773,6 +1014,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Lamporna påverkar inte din reaktionstid.",
+      "Lamporna har ingenting med däcktrycket att göra.",
+      null
     ]
   },
   {
@@ -789,6 +1035,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "16,6 m motsvarar 2 sekunders reaktionstid.",
+      "4,2 m motsvarar en halv sekunds reaktionstid."
     ]
   },
   {
@@ -805,6 +1056,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "38,8 m motsvarar 2 sekunders reaktionstid.",
+      "9,7 m motsvarar en halv sekunds reaktionstid."
     ]
   },
   {
@@ -821,6 +1077,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "166,6 m motsvarar 6 sekunders reaktionstid.",
+      "41,6 m motsvarar 1,5 sekunders reaktionstid."
     ]
   },
   {
@@ -837,6 +1098,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Du behöver inte alltid stanna – sakta ner och ge bussen möjlighet att köra ut.",
+      "Du ska ge bussen möjlighet att köra ut, inte köra förbi i oförändrad fart.",
+      null
     ]
   },
   {
@@ -853,6 +1119,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Att flytta dig åt vänster försvårar omkörningen.",
+      "Det är förbjudet att öka farten när någon kör om dig."
     ]
   },
   {
@@ -869,6 +1140,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Linjen gäller alla fordon.",
+      "Linjen betyder att du inte får korsa den – inte att du måste byta körfält."
     ]
   },
   {
@@ -885,6 +1161,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Fem meter är för nära – gränsen är tio meter.",
+      null,
+      "En meter är alldeles för nära – gränsen är tio meter."
     ]
   },
   {
@@ -901,6 +1182,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Varningsblinkers ger inget undantag.",
+      "Det är förbjudet att parkera på ett övergångsställe, oavsett tid.",
+      null
     ]
   },
   {
@@ -917,6 +1203,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Vid cykelöverfart är det fordonsföraren som har väjningsplikt.",
+      "Att tuta ersätter inte väjningsplikten.",
+      null
     ]
   },
   {
@@ -933,6 +1224,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Gränsen är gångfart, ungefär 7 km/h – inte 20 km/h.",
+      null,
+      "Gränsen är gångfart, inte 30 km/h."
     ]
   },
   {
@@ -949,6 +1245,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Gångbanan är till för gående – där får du inte parkera.",
+      "Parkering är bara tillåten på särskilt anordnade platser."
     ]
   },
   {
@@ -965,6 +1266,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Högerregeln gäller inte när du kör ut från en bensinstation.",
+      "Det är du som kör ut som ska väja, inte trafiken på vägen."
     ]
   },
   {
@@ -981,6 +1287,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Du får inte köra in i korsningen om du riskerar att bli stående där.",
+      "Att tuta är inte tillåtet för att få andra att flytta sig."
     ]
   },
   {
@@ -997,6 +1308,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Blinkande rött betyder stopp, även om inget tåg syns.",
+      "Bommen kan vara på väg ner – blinkande rött betyder stopp."
     ]
   },
   {
@@ -1013,6 +1329,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Skylten anger högsta tillåtna hastighet, inte lägsta.",
+      "Hastigheten måste alltid anpassas efter förhållandena.",
+      null
     ]
   },
   {
@@ -1028,22 +1349,39 @@ const QUESTIONS = [
     "explanation": "Du får inte skapa fara eller onödig olägenhet.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Du får inte skapa fara – cyklister ska inte behöva väja för en dörr.",
+      "En dörr som öppnas snabbt kan skada någon.",
+      null
     ]
   },
   {
     "id": 268,
     "category": "Trafikregler",
-    "question": "Vad betyder en gul sicksackmarkering vid hållplatsen?",
+    "question": "Vad betyder en gul sicksacklinje vid körbanans kant, t.ex. vid en busshållplats?",
     "options": [
-      "Den markerar ett område med särskilda stopp- eller parkeringsregler",
+      "Den förstärker ett förbud mot att stanna eller parkera där",
       "Den visar en cykelbana",
       "Den anger rekommenderad hastighet"
     ],
     "answer": 0,
-    "explanation": "Hållplatsområdet ska hållas tillgängligt för busstrafiken.",
+    "explanation": "Gul sicksacklinje (M23) förstärker ett förbud mot att stanna och parkera eller mot att parkera. Platsen ska hållas fri, t.ex. för bussar.",
     "licenses": [
       "A",
       "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: M23 Förbud mot att stanna och parkera eller att parkera",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/vagmarkeringar/forbud-mot-att-stanna-och-parkera-eller-att-parkera/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "why": [
+      null,
+      "Cykelbanor markeras inte med gul sicksacklinje.",
+      "Sicksacklinjen säger ingenting om hastighet."
     ]
   },
   {
@@ -1060,6 +1398,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Längst till vänster placerar du dig inför en vänstersväng.",
+      "Att placera bilen över två körfält är otydligt och farligt.",
+      null
     ]
   },
   {
@@ -1076,6 +1419,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Hastighetsmätaren räcker inte – du måste ha uppsikt runt bilen.",
+      "Du måste också ha uppsikt framåt och bakåt.",
+      null
     ]
   },
   {
@@ -1092,6 +1440,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Du får inte tvinga andra att bromsa – du ska anpassa dig.",
+      "Att stanna i accelerationsfältet är farligt om det inte är nödvändigt."
     ]
   },
   {
@@ -1108,6 +1461,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Mörker ger inget undantag.",
+      "Blinkers ger ingen rätt att parkera på vägrenen."
     ]
   },
   {
@@ -1124,6 +1482,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Ljudsignal får inte användas för att hälsa.",
+      "Ljudsignal får inte användas för att stressa andra.",
+      null
     ]
   },
   {
@@ -1140,6 +1503,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Fältet är till för linjetrafik, inte för parkering.",
+      "Vanliga personbilar får inte köra där.",
+      null
     ]
   },
   {
@@ -1156,6 +1524,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Att byta växel hjälper inte – du måste vara beredd att stanna.",
+      "Ett barn kan springa efter bollen, så faran är inte över.",
+      null
     ]
   },
   {
@@ -1172,6 +1545,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Släckta lampor gör att du och älgen syns ännu sämre.",
+      null,
+      "Hög fart ger längre stoppsträcka och kraftigare krock."
     ]
   },
   {
@@ -1188,6 +1566,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Tätt bakom lastbilen ser du ännu mindre.",
+      "Omkörning före ett övergångsställe är förbjuden och farlig.",
+      null
     ]
   },
   {
@@ -1204,6 +1587,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Närheten ökar risken för stenskott.",
+      "Bromsförmågan påverkas inte av avståndet."
     ]
   },
   {
@@ -1220,6 +1608,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Hög fart ökar risken att tappa kontrollen i lösgruset.",
+      "En hastig styrning ut i gruset kan göra att du tappar greppet."
     ]
   },
   {
@@ -1236,6 +1629,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Bromsarna fungerar fortfarande, men greppet blir sämre.",
+      "Det är smuts och olja på vägen som är problemet, inte däckens temperatur."
     ]
   },
   {
@@ -1252,6 +1650,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Att frikoppla ger sämre kontroll i kurvan.",
+      "Kraftig bromsning i kurvan kan få bilen att tappa greppet.",
+      null
     ]
   },
   {
@@ -1267,6 +1670,11 @@ const QUESTIONS = [
     "explanation": "Last påverkar tyngdpunkt och rörelseenergi.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Tung last kan försämra stabiliteten, särskilt om den ligger högt.",
+      null,
+      "Last påverkar framför allt köregenskaper och bromssträcka."
     ]
   },
   {
@@ -1283,6 +1691,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Att passera nära i hög fart skrämmer och kan skada cyklisten.",
+      null,
+      "Att tuta hela tiden skrämmer och hjälper inte."
     ]
   },
   {
@@ -1299,6 +1712,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Att köra fortare än gränsen är förbjudet och ökar risken.",
+      "Att bromstesta den bakom är farligt och kan orsaka en krock.",
+      null
     ]
   },
   {
@@ -1315,6 +1733,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Snörök gör inte vägen torr.",
+      "Bromssträckan finns alltid kvar – den kan bli längre."
     ]
   },
   {
@@ -1331,6 +1754,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Du får aldrig blunda när du kör.",
+      null,
+      "Att titta in i solen bländar dig."
     ]
   },
   {
@@ -1347,6 +1775,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Ett ryck i ratten kan få bilen att sladda.",
+      null,
+      "Plötslig bromsning med parkeringsbromsen kan ge sladd."
     ]
   },
   {
@@ -1363,6 +1796,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Belysningen ska vara tänd – den behövs vid ljusväxlingen.",
+      "Du behöver inte accelerera kraftigt när du kör ut."
     ]
   },
   {
@@ -1378,6 +1816,11 @@ const QUESTIONS = [
     "explanation": "Kontrollera hela omgivningen.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Kameran kan aldrig ersätta bromsen.",
+      null,
+      "Problemet är att kameran inte ser allt, inte färgerna."
     ]
   },
   {
@@ -1394,6 +1837,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Att sitta kvar i bilen kan vara livsfarligt om ett tåg kommer.",
+      "Att ställa sig på spåret är livsfarligt."
     ]
   },
   {
@@ -1409,6 +1857,11 @@ const QUESTIONS = [
     "explanation": "Skydda människor från brand och rök.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "Att köra vidare i en brinnande bil är livsfarligt.",
+      "Om du öppnar motorhuven helt kan elden få mer syre."
     ]
   },
   {
@@ -1425,6 +1878,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Lutningen gör inte omkörningen laglig – sikten är för dålig.",
+      "Motortemperaturen har ingenting med saken att göra.",
+      null
     ]
   },
   {
@@ -1441,6 +1899,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Du måste fortfarande styra – ofta mer än vanligt.",
+      "Vinden förbättrar inte greppet."
     ]
   },
   {
@@ -1457,21 +1920,32 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Ljud kan skrämma hästen.",
+      "Acceleration nära hästen kan skrämma den.",
+      null
     ]
   },
   {
     "id": 295,
     "category": "Fordonskännedom",
-    "question": "Vad innebär sommardäckens minsta tillåtna mönsterdjup för personbil?",
+    "question": "Vilket minsta mönsterdjup gäller för sommardäck på personbil?",
     "options": [
       "1,6 mm",
       "5 mm",
       "0,5 mm"
     ],
     "answer": 0,
-    "explanation": "Mät i huvudmönstret; större djup kan ge bättre marginal.",
+    "explanation": "Lagkravet är 1,6 mm, mätt i huvudmönstret. Större djup ger bättre marginal mot vattenplaning.",
     "licenses": [
       "B"
+    ],
+    "checkedAt": "2026-12-11",
+    "why": [
+      null,
+      "5 mm är inget lagkrav – minimikravet för sommardäck är 1,6 mm.",
+      "0,5 mm är långt under lagkravet."
     ]
   },
   {
@@ -1487,6 +1961,11 @@ const QUESTIONS = [
     "explanation": "Vinterdäck ska då ha minst 3 mm mönsterdjup.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "8 mm är inget lagkrav – minimikravet vid vinterväglag är 3 mm.",
+      "1 mm gäller motorcykel, inte personbil vid vinterväglag.",
+      null
     ]
   },
   {
@@ -1494,14 +1973,20 @@ const QUESTIONS = [
     "category": "Fordonskännedom",
     "question": "När ska en personbil normalt ha vinterdäck vid vinterväglag?",
     "options": [
-      "1 december–31 mars",
+      "1 december–31 mars, när det är vinterväglag",
       "Hela oktober oavsett väglag",
       "Endast januari"
     ],
     "answer": 0,
-    "explanation": "Kravet gäller under perioden när vinterväglag råder.",
+    "explanation": "Vinterdäckskravet gäller 1 december–31 mars när det råder vinterväglag.",
     "licenses": [
       "B"
+    ],
+    "checkedAt": "2026-12-11",
+    "why": [
+      null,
+      "Kravet gäller inte i oktober.",
+      "Kravet gäller 1 december–31 mars, inte bara januari."
     ]
   },
   {
@@ -1517,6 +2002,11 @@ const QUESTIONS = [
     "explanation": "Ojämn bromsverkan kan vara farlig.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Antennen påverkar inte bromsarna.",
+      "Spolarvätskan har inget med bromsningen att göra.",
+      null
     ]
   },
   {
@@ -1533,6 +2023,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Högre fart är farligt om bromsarna inte fungerar.",
+      null,
+      "Ett bromsfel måste undersökas direkt."
     ]
   },
   {
@@ -1548,6 +2043,11 @@ const QUESTIONS = [
     "explanation": "Het kylvätska kan orsaka brännskador.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "Om du öppnar ett hett kylsystem kan du bli skållad av kokande vätska.",
+      "Mer fart ökar belastningen på motorn."
     ]
   },
   {
@@ -1563,6 +2063,11 @@ const QUESTIONS = [
     "explanation": "Servon hjälper föraren att vrida ratten.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "Det är ABS som motverkar hjullåsning.",
+      "Servostyrning har inget med utsläppen att göra."
     ]
   },
   {
@@ -1579,6 +2084,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Slitna stötdämpare ger sämre grepp.",
+      "Slitna stötdämpare kan ge längre bromssträcka."
     ]
   },
   {
@@ -1594,6 +2104,11 @@ const QUESTIONS = [
     "explanation": "Frusna spolarmunstycken kan försämra sikten.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Spolarvätskan påverkar inte däcktrycket.",
+      "Spolarvätskan ska inte komma i kontakt med bromsarna.",
+      null
     ]
   },
   {
@@ -1609,6 +2124,11 @@ const QUESTIONS = [
     "explanation": "Is och snö kan falla av och skada andra.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Is som lossnar kan träffa andra trafikanter.",
+      "En filt löser inte problemet – isen måste bort.",
+      null
     ]
   },
   {
@@ -1624,6 +2144,11 @@ const QUESTIONS = [
     "explanation": "Följ både stolens och bilens anvisningar.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Barnstolen måste passa varje bil den används i.",
+      "Det är för sent att kontrollera efter en kollision.",
+      null
     ]
   },
   {
@@ -1639,6 +2164,11 @@ const QUESTIONS = [
     "explanation": "Krockkudden kan skada barnet allvarligt.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Bältet skyddar inte mot krockkuddens kraft.",
+      null,
+      "Platsen är farlig för barnet om krockkudden löser ut."
     ]
   },
   {
@@ -1654,6 +2184,11 @@ const QUESTIONS = [
     "explanation": "Viktuppgifterna behövs för säker och tillåten lastning.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "Registreringsbeviset visar inte trafikläget.",
+      "Lufttrycket står inte i registreringsbeviset."
     ]
   },
   {
@@ -1669,6 +2204,11 @@ const QUESTIONS = [
     "explanation": "Tjänstevikten omfattar bland annat föraren enligt definitionen.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Det låter mer som totalvikt.",
+      "Tjänstevikten är mer än karossen.",
+      null
     ]
   },
   {
@@ -1684,6 +2224,11 @@ const QUESTIONS = [
     "explanation": "Totalvikten är en fastställd viktuppgift.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Lasten ensam är inte totalvikt.",
+      "Det är fel räknesätt – vikterna ska läggas ihop.",
+      null
     ]
   },
   {
@@ -1699,6 +2244,11 @@ const QUESTIONS = [
     "explanation": "Bruttovikten varierar med aktuell last.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Bruttovikten varierar, medan totalvikten är fast.",
+      null,
+      "Bruttovikt gäller hela fordonet, inte bara ett släp."
     ]
   },
   {
@@ -1714,6 +2264,11 @@ const QUESTIONS = [
     "explanation": "Lösa föremål kan orsaka skador även i låg fart.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "Reglerna om säker last gäller överallt.",
+      "Lasten blir inte tyngre – men den kan röra sig."
     ]
   },
   {
@@ -1729,6 +2284,11 @@ const QUESTIONS = [
     "explanation": "Följ bilens och kopplingens tillåtna värden.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Kultrycket gör inte släpets bromsar bättre.",
+      null,
+      "Kultrycket påverkar köregenskaperna, inte bara bränslemätaren."
     ]
   },
   {
@@ -1744,6 +2304,11 @@ const QUESTIONS = [
     "explanation": "Kontrollera att släpet är rätt kopplat och körklart.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Färgen är oviktig för säkerheten.",
+      null,
+      "Skylten räcker inte – kopplingen och belysningen måste fungera."
     ]
   },
   {
@@ -1759,6 +2324,11 @@ const QUESTIONS = [
     "explanation": "Följ tillverkarens varningsinformation och undvik fortsatt belastning vid allvarligt fel.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Lampan säger inget om hastigheten.",
+      "Lampan säger inget om bränslenivån.",
+      null
     ]
   },
   {
@@ -1775,6 +2345,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Luftmotståndet ökar med farten – det försvinner inte.",
+      "Högre fart ger mer luftmotstånd."
     ]
   },
   {
@@ -1791,6 +2366,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Varje start med kall motor ökar förbrukningen.",
+      "Korta turer ger fler kallstarter.",
+      null
     ]
   },
   {
@@ -1807,6 +2387,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Tomgång laddar inte en elbil.",
+      null,
+      "Tomgång försämrar luftkvaliteten."
     ]
   },
   {
@@ -1823,6 +2408,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Jämn fart minskar ofta förbrukningen.",
+      null,
+      "Jämn fart påverkar hela energiförbrukningen."
     ]
   },
   {
@@ -1839,6 +2429,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Mer tomgång ökar utsläppen.",
+      "Kallstarter ökar förbrukningen.",
+      null
     ]
   },
   {
@@ -1855,6 +2450,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "En längre väg ökar utsläppen.",
+      null,
+      "Fler bilar ger mer utsläpp per resenär."
     ]
   },
   {
@@ -1871,6 +2471,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Katalysatorn renar avgaserna, inte kupéluften.",
+      "Koldioxid tas inte bort av katalysatorn."
     ]
   },
   {
@@ -1887,6 +2492,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Ett partikelfilter fångar inte koldioxid.",
+      "Filtret sitter i avgassystemet och har inget med regnvatten att göra."
     ]
   },
   {
@@ -1903,6 +2513,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Slitage ger partiklar, inte bara vattenånga.",
+      null,
+      "Slitagepartiklar påverkar miljön och hälsan."
     ]
   },
   {
@@ -1919,6 +2534,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Dagvattenbrunnen leder ofta direkt ut i naturen.",
+      null,
+      "Olja förorenar mark och vatten."
     ]
   },
   {
@@ -1934,6 +2554,11 @@ const QUESTIONS = [
     "explanation": "Uppvärmning kan ge effektivare start, men användningstiden spelar roll.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Motorvärmare minskar belastningen från kallstart – den ökar inte antalet.",
+      null,
+      "Motorvärmare har inget med däcken att göra."
     ]
   },
   {
@@ -1949,6 +2574,11 @@ const QUESTIONS = [
     "explanation": "Hela livscykeln behöver beaktas.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "En elbil förbrukar inte bensin.",
+      "En elbil har inget avgasrör.",
+      null
     ]
   },
   {
@@ -1965,6 +2595,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Riskkompensation är ett beteende, inte en kontroll.",
+      "Det är tvärtom: man tar större risker.",
+      null
     ]
   },
   {
@@ -1981,6 +2616,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Synfältet blir mindre, inte större.",
+      "Reaktionstiden blir aldrig noll."
     ]
   },
   {
@@ -1997,6 +2637,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Samtalet påverkar inte bromsarna.",
+      "Handsfree blockerar inte vindrutan – risken är att tankarna lämnar trafiken."
     ]
   },
   {
@@ -2013,6 +2658,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Du ska inte låta passageraren bestämma farten.",
+      null,
+      "Att stänga av mätaren är farligt och löser inget."
     ]
   },
   {
@@ -2029,6 +2679,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Ingen är immun mot trötthet.",
+      "Reaktionstiden blir inte bättre av att man överskattar sig."
     ]
   },
   {
@@ -2045,6 +2700,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Mikrosömn gör dig inte utvilad.",
+      "Mikrosömn ger inte bättre mörkerseende.",
+      null
     ]
   },
   {
@@ -2061,6 +2721,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Aggressiv körning ökar risken.",
+      "Högre fart ger mindre marginaler."
     ]
   },
   {
@@ -2077,6 +2742,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Både alkohol och sömnbrist försämrar koncentrationen.",
+      "Effekterna tar inte ut varandra – de förstärker varandra.",
+      null
     ]
   },
   {
@@ -2093,6 +2763,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Kaffe gör dig inte nykter.",
+      "Kaffets temperatur spelar ingen roll.",
+      null
     ]
   },
   {
@@ -2109,6 +2784,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Alla trafikregler gäller under prövotiden.",
+      "Inte alla böter leder till återkallelse.",
+      null
     ]
   },
   {
@@ -2125,6 +2805,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Villkoret gäller all körning, även korta resor.",
+      "Villkoret gäller dygnet runt.",
+      null
     ]
   },
   {
@@ -2141,6 +2826,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Riskbedömning kan tränas.",
+      "Det handlar om erfarenhet, inte om syn.",
+      null
     ]
   },
   {
@@ -2158,6 +2848,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Det räcker inte att sakta ner vid stopplikt.",
+      "Du måste stanna även om vägen är fri.",
+      null
     ]
   },
   {
@@ -2175,6 +2870,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Huvudled visas med en gul romb.",
+      null,
+      "Stopplikt visas med en åttkantig STOP-skylt."
     ]
   },
   {
@@ -2192,6 +2892,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Motorväg har en blå skylt med motorvägssymbol.",
+      "Gångfartsområde visas med en blå skylt."
     ]
   },
   {
@@ -2209,6 +2914,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Minsta hastighet visas på ett blått påbudsmärke.",
+      "Rekommenderad hastighet visas på en fyrkantig tilläggstavla.",
+      null
     ]
   },
   {
@@ -2226,6 +2936,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Märket gäller alla fordon, inte bara lastbilar.",
+      "Parkeringsförbud har ett annat märke.",
+      null
     ]
   },
   {
@@ -2243,6 +2958,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Påbud visas på blå runda märken utan röd kant.",
+      "Ett rött kryss betyder förbud att stanna – här är det ett snedstreck."
     ]
   },
   {
@@ -2260,6 +2980,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Märket förbjuder både stannande och parkering.",
+      null,
+      "Krysset betyder att även stannande är förbjudet."
     ]
   },
   {
@@ -2277,6 +3002,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Pilen pekar åt höger.",
+      null,
+      "Påbudsmärket kräver en viss riktning."
     ]
   },
   {
@@ -2294,6 +3024,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Stenskott har ett annat varningsmärke.",
+      "Vägarbete visas med en person som gräver."
     ]
   },
   {
@@ -2311,6 +3046,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Någon måste lämna företräde – här gäller högerregeln.",
+      null,
+      "B kommer från höger och har företräde."
     ]
   },
   {
@@ -2328,6 +3068,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Någon måste lämna företräde – här gäller högerregeln.",
+      "A har B till vänster och har därför företräde."
     ]
   },
   {
@@ -2345,6 +3090,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Någon måste vänta – den som svänger vänster.",
+      null,
+      "B kör rakt fram och ska inte behöva vänta på A."
     ]
   },
   {
@@ -2362,6 +3112,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Du får inte stanna mitt i korsningen.",
+      "Du ska stanna före korsningen, inte efter."
     ]
   },
   {
@@ -2379,6 +3134,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Sjukhus visas med en blå upplysningsskylt, inte med ett varningsmärke.",
+      "Järnvägskorsning har egna varningsmärken med bom eller lok."
     ]
   },
   {
@@ -2396,6 +3156,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Märket säger inte att signalen är ur funktion – bara att en signal kommer.",
+      null,
+      "Polisdirigering har inget eget varningsmärke av den här typen."
     ]
   },
   {
@@ -2413,6 +3178,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Fartkameror visas med en egen skylt om trafiksäkerhetskontroll.",
+      "Hastighetsbegränsningar visas med runda förbudsmärken.",
+      null
     ]
   },
   {
@@ -2430,6 +3200,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Påbjuden körriktning visas på ett runt blått märke.",
+      "Att huvudleden svänger visas med en tilläggstavla."
     ]
   },
   {
@@ -2447,6 +3222,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Märket varnar för älg, inte för var ett viltstängsel börjar.",
+      null,
+      "Jakt har inget eget vägmärke."
     ]
   },
   {
@@ -2464,6 +3244,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Gångfartsområde har ett eget blått märke.",
+      "Gågata har ett eget blått märke.",
+      null
     ]
   },
   {
@@ -2481,6 +3266,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Påbjuden gångbana visas på ett runt blått märke.",
+      "Förbud mot gångtrafik visas på ett runt förbudsmärke."
     ]
   },
   {
@@ -2498,6 +3288,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Påbjuden cykelbana visas på ett runt blått märke.",
+      null,
+      "Cykelparkering visas med P-märke och cykelsymbol."
     ]
   },
   {
@@ -2515,6 +3310,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Ras och stenskott har egna varningsmärken.",
+      "Grusväg har ett eget varningsmärke.",
+      null
     ]
   },
   {
@@ -2532,6 +3332,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Huvudled börjar visas med en gul romb utan streck.",
+      "Förbud mot omkörning upphör har ett eget runt märke."
     ]
   },
   {
@@ -2549,6 +3354,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Två körfält i samma riktning visas med ett blått upplysningsmärke.",
+      null,
+      "Köbildning har ett eget varningsmärke."
     ]
   },
   {
@@ -2566,6 +3376,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Påbjuden körriktning visas på ett runt blått märke.",
+      "U-sväng visas med en U-formad pil.",
+      null
     ]
   },
   {
@@ -2583,6 +3398,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Förbud mot vänstersväng visas med en pil åt vänster.",
+      "Vändplats visas med en blå upplysningsskylt."
     ]
   },
   {
@@ -2600,6 +3420,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Rekommenderad hastighet visas på en fyrkantig tilläggstavla.",
+      null,
+      "Lägsta hastighet visas på ett blått påbudsmärke."
     ]
   },
   {
@@ -2612,10 +3437,26 @@ const QUESTIONS = [
       "80 km/h"
     ],
     "answer": 2,
-    "explanation": "Personbil med släpvagn får köras i högst 80 km/h även om en högre hastighet är skyltad.",
+    "explanation": "Med släpvagn gäller normalt högst 80 km/h (bromsat släp eller lätt obromsat släp), även där högre hastighet är skyltad. För vissa obromsade släp gäller 40 km/h.",
     "image": "<img class=\"road-sign\" src=\"assets/road-signs/c31-9.png\" alt=\"Runt förbudsmärke med talet 90\" decoding=\"async\">",
     "licenses": [
       "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: Köra personbil eller lätt lastbil med släp- eller husvagn",
+        "url": "https://www.transportstyrelsen.se/hastighet-slap"
+      },
+      {
+        "title": "Trafikförordningen (1998:1276), 4 kap. 20 §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "why": [
+      "90 km/h är skyltat, men med släpvagn gäller normalt högst 80 km/h.",
+      "Med släpvagn gäller normalt högst 80 km/h.",
+      null
     ]
   },
   {
@@ -2633,6 +3474,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Varning för cyklister visas på ett triangulärt varningsmärke.",
+      "Cykelförbud visas på ett runt förbudsmärke med röd kant."
     ]
   },
   {
@@ -2650,6 +3496,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Varning för gående visas på ett triangulärt varningsmärke.",
+      null,
+      "Gågata har ett eget blått, fyrkantigt märke."
     ]
   },
   {
@@ -2667,6 +3518,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Märket pekar snett nedåt och anger var du ska passera.",
+      "Utfart visas inte på det här sättet.",
+      null
     ]
   },
   {
@@ -2676,7 +3532,7 @@ const QUESTIONS = [
     "options": [
       "Cirkulationsplats",
       "Vändplats",
-      "Återvändsgata"
+      "Återvändsväg"
     ],
     "answer": 0,
     "explanation": "Cirkulationsplats. Trafiken går moturs runt mittön. Väjningsplikt anges oftast med ett eget märke.",
@@ -2684,6 +3540,12 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "checkedAt": "2026-12-11",
+    "why": [
+      null,
+      "Vändplats visas på en blå upplysningsskylt.",
+      "Återvändsväg visas med en blå skylt med rött tvärstreck."
     ]
   },
   {
@@ -2701,6 +3563,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Polisstation har en egen skylt.",
+      null,
+      "Pendlarhållplats visas inte med bara ett P."
     ]
   },
   {
@@ -2713,11 +3580,23 @@ const QUESTIONS = [
       "Att möta eller släppa förbi andra fordon"
     ],
     "answer": 2,
-    "explanation": "Mötesplats. Den får inte användas för att stanna eller parkera.",
+    "explanation": "Mötesplats (E18) är till för att möta eller släppa förbi andra fordon. Det är förbjudet att parkera på en mötesplats.",
     "image": "<img class=\"road-sign\" src=\"assets/road-signs/e18-1.png\" alt=\"Blå skylt med vitt M\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: Stanna och parkera",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/trafikregler/generella-trafikregler/stanna-och-parkera/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "why": [
+      "Platsen får inte användas för parkering, inte ens en kort stund.",
+      "Vändning är inte platsens syfte.",
+      null
     ]
   },
   {
@@ -2725,16 +3604,22 @@ const QUESTIONS = [
     "category": "Vägmärken",
     "question": "Vad betyder märket?",
     "options": [
-      "Återvändsgata",
+      "Återvändsväg",
       "Vägen tar slut för lastbilar",
       "Förbud mot genomfart med cykel"
     ],
     "answer": 0,
-    "explanation": "Återvändsgata – vägen har ingen genomfart.",
+    "explanation": "Återvändsväg (E17) – vägen saknar genomfart.",
     "image": "<img class=\"road-sign\" src=\"assets/road-signs/e17-1.png\" alt=\"Blå skylt med vit stapel och rött tvärstreck\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
+    ],
+    "checkedAt": "2026-12-11",
+    "why": [
+      null,
+      "Märket gäller alla fordon, inte bara lastbilar.",
+      "Märket säger inget om cykel."
     ]
   },
   {
@@ -2752,6 +3637,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Påbjuden körriktning visas på ett runt blått märke.",
+      null,
+      "Motorväg visas med en skylt med motorvägssymbol."
     ]
   },
   {
@@ -2768,6 +3658,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Runda med röd kant är förbudsmärken.",
+      "Blå fyrkantiga skyltar är ofta upplysningsmärken.",
+      null
     ]
   },
   {
@@ -2784,6 +3679,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Runda med röd kant är förbudsmärken.",
+      "Påbudsmärken är inte gröna eller fyrkantiga."
     ]
   },
   {
@@ -2800,6 +3700,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Blå fyrkantiga skyltar är upplysningsmärken.",
+      null,
+      "En gul romb anger huvudled."
     ]
   },
   {
@@ -2816,6 +3721,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Vägmärken går efter polisens tecken och trafiksignaler.",
+      "Trafiksignaler går efter polisens tecken.",
+      null
     ]
   },
   {
@@ -2832,6 +3742,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Tilläggstavlan upphäver inte märket – den preciserar det.",
+      "Avstånd till orter visas på vägvisare."
     ]
   },
   {
@@ -2848,6 +3763,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "En heldragen bred linje tvärs över körfältet är en stopplinje.",
+      null,
+      "Gul sicksacklinje gäller stannande och parkering."
     ]
   },
   {
@@ -2864,6 +3784,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Det är en heldragen spärrlinje som inte får korsas.",
+      "Varningslinjen säger inget om parkeringsfickor.",
+      null
     ]
   },
   {
@@ -2881,6 +3806,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "A kör på huvudleden och har företräde.",
+      null,
+      "Ordningen bestäms av reglerna, inte av vem som kommer först."
     ]
   },
   {
@@ -2898,6 +3828,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Väjningsplikt gäller före högerregeln.",
+      null,
+      "A har väjningsplikt och ska lämna företräde."
     ]
   },
   {
@@ -2915,6 +3850,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Stopplikt kräver alltid ett helt stopp.",
+      null,
+      "Stopplikt gäller även när vägen är fri."
     ]
   },
   {
@@ -2932,6 +3872,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Högerregeln gäller även när vägen tar slut i en T-korsning.",
+      "Farten avgör aldrig företrädet."
     ]
   },
   {
@@ -2949,6 +3894,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Svängen ensam gör inte att A måste väja här.",
+      "Högerregeln gäller även när vägen tar slut.",
+      null
     ]
   },
   {
@@ -2966,6 +3916,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "A har B till höger och måste vänta på B.",
+      null,
+      "C har A till höger och måste vänta."
     ]
   },
   {
@@ -2983,6 +3938,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Du får inte pressa dig före den gående.",
+      "Tutan ger inte företräde."
     ]
   },
   {
@@ -3000,6 +3960,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Fordonets storlek ger inget företräde.",
+      null,
+      "Den som svänger ska väja oavsett vem som kommer först."
     ]
   },
   {
@@ -3017,6 +3982,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "A har väjningsplikt mot trafiken i cirkulationen.",
+      "Farten avgör inte företrädet.",
+      null
     ]
   },
   {
@@ -3034,6 +4004,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Högerregeln gäller inte vid utfart från parkering.",
+      "Blinkers ger inget företräde."
     ]
   },
   {
@@ -3051,6 +4026,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Att A står i korsningen ger inget företräde mot mötande.",
+      null,
+      "Grönt ljus tar inte bort väjningsplikten vid vänstersväng."
     ]
   },
   {
@@ -3068,6 +4048,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Huvudleden ger inte företräde mot mötande när du svänger vänster.",
+      "Högerregeln gäller inte mellan mötande fordon på huvudled.",
+      null
     ]
   },
   {
@@ -3085,6 +4070,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Du har väjningsplikt även när den gående bara ska gå ut.",
+      null,
+      "Helljus ger ingen rätt att köra före den gående."
     ]
   },
   {
@@ -3102,6 +4092,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Spårvagnen har normalt företräde, även från vänster.",
+      null,
+      "Ljudsignalen ger inget företräde."
     ]
   },
   {
@@ -3119,6 +4114,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "B kör redan på motorvägen och har företräde.",
+      null,
+      "Farten avgör inte företrädet."
     ]
   },
   {
@@ -3136,6 +4136,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Gående på övergångsstället ska få gå klart.",
+      "Att tuta stressar den gående och ökar risken.",
+      null
     ]
   },
   {
@@ -3153,6 +4158,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Du ska ge bussen möjlighet att köra ut, inte tävla med den.",
+      "Regeln innebär att du ska ge bussen möjlighet att köra ut."
     ]
   },
   {
@@ -3169,6 +4179,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "80 km/h är inte bashastigheten.",
+      null,
+      "90 km/h är inte bashastigheten."
     ]
   },
   {
@@ -3185,6 +4200,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "40 km/h är inte bashastigheten.",
+      "30 km/h måste skyltas."
     ]
   },
   {
@@ -3197,9 +4217,25 @@ const QUESTIONS = [
       "80 km/h"
     ],
     "answer": 2,
-    "explanation": "Med släpvagn får du köra högst 80 km/h, även där högre hastighet är skyltad.",
+    "explanation": "Med släpvagn får du normalt köra högst 80 km/h, även där högre hastighet är skyltad. För vissa obromsade släp gäller 40 km/h.",
     "licenses": [
       "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: Köra personbil eller lätt lastbil med släp- eller husvagn",
+        "url": "https://www.transportstyrelsen.se/hastighet-slap"
+      },
+      {
+        "title": "Trafikförordningen (1998:1276), 4 kap. 20 §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "why": [
+      "70 km/h är lägre än gränsen med släpvagn.",
+      "90 km/h är högre än gränsen med släpvagn.",
+      null
     ]
   },
   {
@@ -3216,6 +4252,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "På dubbelriktad väg stannar du på höger sida.",
+      "Du får inte stanna mot färdriktningen på dubbelriktad väg."
     ]
   },
   {
@@ -3232,6 +4273,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Gränsen är tio meter, inte fem.",
+      null,
+      "Gränsen är tio meter från den korsande körbanan."
     ]
   },
   {
@@ -3248,6 +4294,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Varningsblinkers ger inget undantag.",
+      "Förbudet gäller hela dygnet.",
+      null
     ]
   },
   {
@@ -3264,22 +4315,39 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Gränsen är 30 meter.",
+      "Gränsen är 30 meter."
     ]
   },
   {
     "id": 454,
     "category": "Trafikregler",
-    "question": "När får du köra om ett fordon till höger?",
+    "question": "I vilket av fallen får du köra om ett fordon till höger?",
     "options": [
-      "När vänster körfält är fullt av långsamma bilar",
+      "När bilen framför kör långsammare än tillåten hastighet",
       "När föraren framför har placerat sig för att svänga vänster",
       "Aldrig, omkörning ska alltid ske till vänster"
     ],
     "answer": 1,
-    "explanation": "Omkörning sker till vänster, men du kör om till höger om föraren framför ska svänga vänster.",
+    "explanation": "Omkörning ska normalt ske till vänster. Du ska köra om till höger när föraren framför har placerat sig för att svänga vänster.",
     "licenses": [
       "A",
       "B"
+    ],
+    "sources": [
+      {
+        "title": "Trafikförordningen (1998:1276), 3 kap.",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "why": [
+      "Att bilen framför kör långsamt ger ingen rätt att köra om till höger.",
+      null,
+      "Omkörning till höger är tillåten när föraren framför ska svänga vänster."
     ]
   },
   {
@@ -3296,6 +4364,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Sikten gör inte omkörningen tillåten i en korsning.",
+      "Det finns undantag: på huvudled och i signalreglerad korsning.",
+      null
     ]
   },
   {
@@ -3312,6 +4385,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Uppfällda bommar gör inte omkörning tillåten.",
+      "Att inget tåg syns gör inte omkörning tillåten."
     ]
   },
   {
@@ -3328,6 +4406,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Spärrområdet får inte användas vid omkörning.",
+      null,
+      "Spärrområdet är ingen parkeringsplats."
     ]
   },
   {
@@ -3344,6 +4427,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Bussar och lastbilar får köra på motortrafikled.",
+      "Personbilar med släp får köra där.",
+      null
     ]
   },
   {
@@ -3360,6 +4448,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Du får inte backa eller vända på vägrenen.",
+      "God sikt ger inget undantag."
     ]
   },
   {
@@ -3376,6 +4469,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Personbilar med släp och takbox får köra på motorväg.",
+      null,
+      "Låg laddning ger inget förbud."
     ]
   },
   {
@@ -3392,6 +4490,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Vänster körfält används för omkörning.",
+      "Du ska normalt hålla till höger.",
+      null
     ]
   },
   {
@@ -3408,6 +4511,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Gult blinkande betyder inte att du alltid måste stanna.",
+      "Gult blinkande ger dig inte företräde."
     ]
   },
   {
@@ -3424,6 +4532,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Rött och gult betyder fortfarande stopp.",
+      null,
+      "Signalen gäller all trafik."
     ]
   },
   {
@@ -3440,6 +4553,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Bilen ska ha belysning tänd även i dagsljus.",
+      "Parkeringsljus räcker inte.",
+      null
     ]
   },
   {
@@ -3456,6 +4574,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Du ska blända av i god tid, även om den andra inte gör det.",
+      "Du ska blända av vid möte även utan gatubelysning."
     ]
   },
   {
@@ -3472,6 +4595,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Bakre dimljus används inte bara för att det är mörkt.",
+      null,
+      "Vanligt regn räcker inte – sikten ska vara kraftigt nedsatt."
     ]
   },
   {
@@ -3487,6 +4615,11 @@ const QUESTIONS = [
     "explanation": "Föraren ansvarar för att passagerare under 15 år är rätt fastspända.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Barnet har inte ansvaret.",
+      "Det är föraren i bilen som ansvarar.",
+      null
     ]
   },
   {
@@ -3502,6 +4635,11 @@ const QUESTIONS = [
     "explanation": "Barn under 135 cm ska använda särskild skyddsanordning anpassad efter barnets storlek.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "Vanligt bälte räcker inte för barn under 135 cm.",
+      "Barn måste alltid använda skyddsutrustning."
     ]
   },
   {
@@ -3518,6 +4656,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Tecken ska ges även när du inte ser andra trafikanter.",
+      null,
+      "Tecknet ska ges i god tid, innan du svänger eller byter körfält."
     ]
   },
   {
@@ -3534,6 +4677,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Vid cykelpassage är det cyklisten som har väjningsplikt.",
+      "Cyklister får korsa vägen på en cykelpassage.",
+      null
     ]
   },
   {
@@ -3550,6 +4698,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Gränsen är gångfart, inte 20 km/h.",
+      "Det finns undantag, t.ex. för varuleverans."
     ]
   },
   {
@@ -3566,6 +4719,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Bilister ska väja för gående i gångfartsområde.",
+      null,
+      "Högerregeln gäller inte mellan fordon och gående där."
     ]
   },
   {
@@ -3582,6 +4740,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Den som byter körfält ska väja.",
+      "Någon måste lämna företräde – den som byter körfält.",
+      null
     ]
   },
   {
@@ -3598,22 +4761,39 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Tillfällig parkering för lastning är inte en nödsituation.",
+      "Varningsblinkers används inte vid omkörning."
     ]
   },
   {
     "id": 475,
     "category": "Trafikregler",
-    "question": "Vad gäller om du ska stanna på en mötesplats på landsväg?",
+    "question": "Får du parkera på en skyltad mötesplats på landsväg?",
     "options": [
-      "Du får parkera kort tid",
-      "Du får inte stanna eller parkera där",
-      "Du får stanna om du sätter ut varningstriangel"
+      "Ja, en kort stund",
+      "Nej, parkering är förbjuden på mötesplats",
+      "Ja, om du sätter ut varningstriangel"
     ],
     "answer": 1,
-    "explanation": "Mötesplatser är till för möten och omkörningar – där får du inte stanna eller parkera.",
+    "explanation": "Mötesplatser är till för möten och omkörningar. Det är förbjudet att parkera på en mötesplats.",
     "licenses": [
       "A",
       "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: Stanna och parkera",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/trafikregler/generella-trafikregler/stanna-och-parkera/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "why": [
+      "Det är förbjudet att parkera på en mötesplats.",
+      null,
+      "En varningstriangel gör inte parkeringen tillåten."
     ]
   },
   {
@@ -3630,6 +4810,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "1 sekund är för kort tid att reagera.",
+      "Avståndet måste anpassas efter hastigheten."
     ]
   },
   {
@@ -3646,6 +4831,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Halka förlänger bromssträckan.",
+      null,
+      "Kortare avstånd ökar risken för krock."
     ]
   },
   {
@@ -3662,6 +4852,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Risken är störst i gryning och skymning.",
+      "Risken är störst i gryning och skymning.",
+      null
     ]
   },
   {
@@ -3678,6 +4873,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Du är skyldig att rapportera även om djuret sprang iväg.",
+      "Försäkringsbolaget ersätter inte skyldigheten att larma."
     ]
   },
   {
@@ -3694,6 +4894,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Hare finns inte med i listan över djur som måste rapporteras.",
+      null,
+      "Räv finns inte med i listan över djur som måste rapporteras."
     ]
   },
   {
@@ -3710,6 +4915,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Det är farligt att lägga markeringen i körbanan.",
+      "Markeringen ska visa var djuret finns, inte var bilen står.",
+      null
     ]
   },
   {
@@ -3726,6 +4936,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "L står för livsfarligt läge, inte larma.",
+      "Stabilt sidoläge hör till senare steg."
     ]
   },
   {
@@ -3742,6 +4957,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "En medvetslös person kan inte hålla sig upprätt.",
+      null,
+      "Ge aldrig något att dricka till en medvetslös person."
     ]
   },
   {
@@ -3758,6 +4978,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Triangeln måste stå långt bakom bilen för att ge förvarning.",
+      "Triangeln ska varna trafiken bakifrån.",
+      null
     ]
   },
   {
@@ -3774,6 +4999,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Reflex rekommenderas för alla i mörker.",
+      "Reflex påverkar inte bilarnas ljus."
     ]
   },
   {
@@ -3790,6 +5020,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Att köra nära mittlinjen ökar risken vid möte.",
+      null,
+      "Innerbelysningen gör det svårare att se ut."
     ]
   },
   {
@@ -3806,6 +5041,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Vid +15 °C bildas ingen is.",
+      "Varm asfalt ger ingen is.",
+      null
     ]
   },
   {
@@ -3821,6 +5061,11 @@ const QUESTIONS = [
     "explanation": "Titta och styr mot den riktning du vill åka. Undvik häftiga rörelser.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "Handbromsen kan förvärra sladden.",
+      "Kraftig gas kan förvärra sladden."
     ]
   },
   {
@@ -3836,6 +5081,11 @@ const QUESTIONS = [
     "explanation": "ABS förhindrar hjullåsning. Bromsa med full kraft och styr runt hindret.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Med ABS ska du inte pumpa.",
+      null,
+      "Handbromsen ger sämre bromsverkan och kan ge sladd."
     ]
   },
   {
@@ -3852,6 +5102,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Det är den som har hindret på sin sida som normalt ska vänta.",
+      "Någon måste anpassa sig när vägen är smal.",
+      null
     ]
   },
   {
@@ -3868,6 +5123,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Halka förlänger stoppsträckan.",
+      "ABS gör inte stoppsträckan kortare på halka."
     ]
   },
   {
@@ -3884,6 +5144,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Låg fart minskar risken.",
+      null,
+      "Nya däck med rätt tryck minskar risken."
     ]
   },
   {
@@ -3900,6 +5165,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "En kraftig gir kan leda till avåkning.",
+      "Du måste behålla kontrollen över bilen.",
+      null
     ]
   },
   {
@@ -3916,6 +5186,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "0,5 promille är en gräns i vissa andra länder, inte i Sverige.",
+      "0,8 promille är långt över gränsen."
     ]
   },
   {
@@ -3932,6 +5207,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "0,5 promille är över gränsen för rattfylleri men inte för grovt.",
+      null,
+      "Gränsen för grovt rattfylleri är 1,0 promille."
     ]
   },
   {
@@ -3948,6 +5228,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Det finns ingen tillåten mängd narkotika.",
+      "Narkotika kan finnas kvar i kroppen länge.",
+      null
     ]
   },
   {
@@ -3964,6 +5249,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Kaffe och mat påskyndar inte förbränningen.",
+      "En kall dusch påskyndar inte förbränningen."
     ]
   },
   {
@@ -3980,6 +5270,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Sömnen tar inte bort alkoholen.",
+      null,
+      "Även vin och öl kan ge kvarvarande alkohol."
     ]
   },
   {
@@ -3996,6 +5291,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Prövotiden är två år, inte ett år.",
+      "Prövotiden är två år, inte tio år.",
+      null
     ]
   },
   {
@@ -4011,6 +5311,11 @@ const QUESTIONS = [
     "explanation": "Du får övningsköra från 16 år om du har körkortstillstånd och godkänd handledare eller kör på trafikskola.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "Du får börja övningsköra innan du fyller 17.",
+      "15 år är för ungt för B."
     ]
   },
   {
@@ -4026,6 +5331,11 @@ const QUESTIONS = [
     "explanation": "Handledaren ska ha fyllt 24 år.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "21 år är för ungt.",
+      null,
+      "Kravet är 24 år, inte 30."
     ]
   },
   {
@@ -4041,6 +5351,11 @@ const QUESTIONS = [
     "explanation": "Handledaren ska ha haft behörigheten sammanlagt minst fem av de senaste tio åren.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Ett år räcker inte.",
+      "Det behöver inte vara tio år i följd.",
+      null
     ]
   },
   {
@@ -4057,6 +5372,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Eleven räknas inte som förare.",
+      "Ansvaret ligger på handledaren."
     ]
   },
   {
@@ -4073,6 +5393,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Du får övningsköra innan du har gjort teoriprovet.",
+      null,
+      "Riskettan krävs inte innan du får övningsköra."
     ]
   },
   {
@@ -4089,6 +5414,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Medelålders förare har lägre olycksrisk.",
+      "Erfarna förare har lägre olycksrisk.",
+      null
     ]
   },
   {
@@ -4105,6 +5435,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Barnspärr är en annan funktion.",
+      "Ett alkolås är en fysisk spärr, inte en app."
     ]
   },
   {
@@ -4121,6 +5456,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Kortet gäller i tio år.",
+      null,
+      "Kortet måste förnyas."
     ]
   },
   {
@@ -4137,6 +5477,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Försiktig körning hjälper inte om du är påverkad.",
+      "Även korta sträckor är farliga om du är påverkad.",
+      null
     ]
   },
   {
@@ -4153,6 +5498,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Problemet är distraktionen, inte strömmen.",
+      "Problemet är distraktionen, inte radion."
     ]
   },
   {
@@ -4169,6 +5519,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Högt varvtal ökar förbrukningen.",
+      null,
+      "Låg växel ger högt varvtal och mer förbrukning."
     ]
   },
   {
@@ -4184,6 +5539,11 @@ const QUESTIONS = [
     "explanation": "Ofta räcker cirka en timme. Längre tid ger liten extra nytta men drar el.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Hela natten slösar el.",
+      "Fem minuter hinner inte värma motorn.",
+      null
     ]
   },
   {
@@ -4200,6 +5560,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Tio minuter är mer än de flesta kommuner tillåter.",
+      "Många kommuner begränsar tomgången."
     ]
   },
   {
@@ -4215,6 +5580,11 @@ const QUESTIONS = [
     "explanation": "Tvättvatten innehåller olja och kemikalier som inte ska ut i naturen.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Tvättvattnet rinner till dagvattnet.",
+      null,
+      "Tvättvatten förorenar sjön."
     ]
   },
   {
@@ -4231,6 +5601,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Mer vikt kräver mer energi.",
+      "Vikten påverkar förbrukningen.",
+      null
     ]
   },
   {
@@ -4247,6 +5622,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Kyla ökar inte räckvidden.",
+      "Kyla påverkar batteriet."
     ]
   },
   {
@@ -4263,6 +5643,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Färgen påverkar inte utsläppen.",
+      null,
+      "Reservhjulets tryck påverkar inte utsläppen."
     ]
   },
   {
@@ -4279,6 +5664,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Dubbdäck påverkar inte koldioxidutsläppen nämnvärt.",
+      "Dubbdäck är inte förbjudna i alla städer.",
+      null
     ]
   },
   {
@@ -4295,6 +5685,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "AC förbrukar energi.",
+      "AC drar energi från motorn eller batteriet."
     ]
   },
   {
@@ -4311,6 +5706,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Diesel av råolja är fossilt.",
+      null,
+      "Bensin 95 är fossilt."
     ]
   },
   {
@@ -4326,6 +5726,11 @@ const QUESTIONS = [
     "explanation": "B-behörighet gäller personbil och lätt lastbil med totalvikt högst 3 500 kg.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "4 250 kg gäller med B96.",
+      "7 500 kg kräver C1."
     ]
   },
   {
@@ -4341,6 +5746,11 @@ const QUESTIONS = [
     "explanation": "Med B får släpet väga högst 750 kg, eller mer om summan av totalvikterna är högst 3 500 kg.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Det finns viktgränser för släp.",
+      null,
+      "Bromsade släp får du också dra, inom viktgränserna."
     ]
   },
   {
@@ -4356,6 +5766,11 @@ const QUESTIONS = [
     "explanation": "B96 ger rätt att köra kombinationer upp till 4 250 kg i sammanlagd totalvikt.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Buss kräver D-behörighet.",
+      "Hastighetsgränsen med släp ändras inte.",
+      null
     ]
   },
   {
@@ -4371,6 +5786,11 @@ const QUESTIONS = [
     "explanation": "Därefter senast 24 månader senare och sedan senast var 14:e månad.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "12 månader är för tidigt.",
+      "60 månader är för sent."
     ]
   },
   {
@@ -4387,6 +5807,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Det är ett krav, inte en rekommendation.",
+      null,
+      "Fordonet får körförbud."
     ]
   },
   {
@@ -4403,6 +5828,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Trafikförsäkring är obligatorisk.",
+      "Försäkringen krävs oavsett ålder.",
+      null
     ]
   },
   {
@@ -4418,6 +5848,11 @@ const QUESTIONS = [
     "explanation": "Dubbdäck får användas 1 oktober–15 april, och även annars om det är eller kan bli vinterväglag.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "1 november–31 mars är för snävt.",
+      "Dubbdäck får inte användas hela året."
     ]
   },
   {
@@ -4434,6 +5869,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Problemet är vatten i vätskan.",
+      null,
+      "Färgen avgör inte."
     ]
   },
   {
@@ -4449,6 +5889,11 @@ const QUESTIONS = [
     "explanation": "Glykol skyddar mot frysning och korrosion.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Glykol påverkar inte effekten.",
+      "Glykol är inte ett rengöringsmedel.",
+      null
     ]
   },
   {
@@ -4465,6 +5910,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      null,
+      "Bromsarna fungerar fortfarande.",
+      "ABS-lampan har inget med bränslet att göra."
     ]
   },
   {
@@ -4481,6 +5931,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Lampan betyder att laddningen inte fungerar.",
+      null,
+      "Lampan är en felvarning, inte en servicepåminnelse."
     ]
   },
   {
@@ -4496,6 +5951,11 @@ const QUESTIONS = [
     "explanation": "Reflexen i en vägg eller ett skyltfönster visar om ljusen tänds. Du kan också be någon titta.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Du kan kontrollera själv.",
+      "Instrumentpanelen visar inte säkert om bromsljusen lyser.",
+      null
     ]
   },
   {
@@ -4511,6 +5971,11 @@ const QUESTIONS = [
     "explanation": "Barn som är kortare än 140 cm får inte sitta framför en aktiverad krockkudde.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "Gränsen är 140 cm.",
+      "Gränsen är 140 cm."
     ]
   },
   {
@@ -4526,6 +5991,11 @@ const QUESTIONS = [
     "explanation": "Rätt höjd och litet avstånd minskar risken för whiplash.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "För lågt nackskydd skyddar inte nacken.",
+      null,
+      "Nackskyddet ska sitta nära huvudet."
     ]
   },
   {
@@ -4541,6 +6011,11 @@ const QUESTIONS = [
     "explanation": "Höftbältet ska ligga lågt över höftbenen så att kraften tas upp av bäckenet.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Bältet över magen kan skada inre organ.",
+      "Ett löst bälte skyddar inte.",
+      null
     ]
   },
   {
@@ -4556,6 +6031,11 @@ const QUESTIONS = [
     "explanation": "Utskjutande last ska märkas så att andra ser den, t.ex. med flagga eller skylt.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "Utskjutande last måste märkas ut.",
+      "Varningsblinkers är inte rätt sätt att märka last."
     ]
   },
   {
@@ -4571,6 +6051,11 @@ const QUESTIONS = [
     "explanation": "Instruktionsboken anger tillåten taklast. Takboxens vikt räknas in.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Däcksidan visar däckets data.",
+      null,
+      "Registreringsbeviset visar inte taklast."
     ]
   },
   {
@@ -4586,6 +6071,11 @@ const QUESTIONS = [
     "explanation": "Utan servo krävs mycket mer kraft på ratt och bromspedal.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Utan motor slutar servon att hjälpa.",
+      "Det blir tyngre, inte lättare.",
+      null
     ]
   },
   {
@@ -4601,6 +6091,11 @@ const QUESTIONS = [
     "explanation": "Klackar i mönsterbotten visar när däcket når lagkravet 1,6 mm.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      null,
+      "Tillverkningsdatum står i en annan kod på däcksidan.",
+      "Lufttrycket står i instruktionsboken eller på en dekal."
     ]
   },
   {
@@ -4616,6 +6111,11 @@ const QUESTIONS = [
     "explanation": "Kontrollera lufttrycket och låt verkstad kontrollera hjulinställningen.",
     "licenses": [
       "B"
+    ],
+    "why": [
+      "Spolarvätska påverkar inte slitaget.",
+      null,
+      "Korta resor påverkar inte däckslitaget."
     ]
   },
   {
@@ -4632,7 +6132,12 @@ const QUESTIONS = [
     "licenses": [
       "A"
     ],
-    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du kör motorcykel A rakt fram. Mötande bil B blinkar och kan svänga vänster framför dig\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"151\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(103 28) rotate(180)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"103\" y=\"33\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text><circle cx=\"111\" cy=\"12\" r=\"3\" fill=\"#ff9800\" /><path d=\"M103 52 V90 Q103 117 130 117 H200\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"214.0,117.0 202.0,125.4 202.0,108.6\" fill=\"#7fd0ff\" /></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du kör motorcykel A rakt fram. Mötande bil B blinkar och kan svänga vänster framför dig\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"151\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(103 28) rotate(180)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"103\" y=\"33\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text><circle cx=\"111\" cy=\"12\" r=\"3\" fill=\"#ff9800\" /><path d=\"M103 52 V90 Q103 117 130 117 H200\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"214.0,117.0 202.0,125.4 202.0,108.6\" fill=\"#7fd0ff\" /></svg>",
+    "why": [
+      "Att ha företräde hjälper inte om föraren inte har sett dig.",
+      null,
+      "Att accelerera ökar risken och gör det svårare för B att bedöma dig."
+    ]
   },
   {
     "id": 601,
@@ -4648,7 +6153,12 @@ const QUESTIONS = [
     "licenses": [
       "A"
     ],
-    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du kör motorcykel A på huvudled. Bil B från höger har väjningsplikt och har rullat fram till korsningen\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><image href=\"assets/road-signs/b4-1.png\" x=\"157\" y=\"145\" width=\"30\" height=\"30\" /><image href=\"assets/road-signs/b1-1.png\" x=\"190.0\" y=\"38.0\" width=\"30.0\" height=\"27.0\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"151\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(198 83) rotate(-90)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"198\" y=\"88\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du kör motorcykel A på huvudled. Bil B från höger har väjningsplikt och har rullat fram till korsningen\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><image href=\"assets/road-signs/b4-1.png\" x=\"157\" y=\"145\" width=\"30\" height=\"30\" /><image href=\"assets/road-signs/b1-1.png\" x=\"190.0\" y=\"38.0\" width=\"30.0\" height=\"27.0\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"151\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(198 83) rotate(-90)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"198\" y=\"88\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>",
+    "why": [
+      "Räkna inte med att B har sett dig.",
+      "Att tuta och hålla farten löser inte faran.",
+      null
+    ]
   },
   {
     "id": 602,
@@ -4664,7 +6174,12 @@ const QUESTIONS = [
     "licenses": [
       "A"
     ],
-    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du kör motorcykel A bredvid en lastbil som blinkar höger\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(127 160) rotate(0)\"><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"80\" rx=\"3\" fill=\"#6d4c41\" stroke=\"white\" /><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"18\" rx=\"3\" fill=\"#8d6e63\" /><path d=\"M-10 -35H10V-28H-10Z\" fill=\"#c4e7ef\" /><path d=\"M-11 -16H11 M-11 0H11 M-11 16H11 M-11 32H11\" stroke=\"#9b8173\" stroke-width=\"1.5\" /><path d=\"M-16 -32V-24 M16 -32V-24 M-16 24V34 M16 24V34\" stroke=\"#172b35\" stroke-width=\"3\" /><path d=\"M-10 -39H-6 M6 -39H10\" stroke=\"#fff7c0\" stroke-width=\"2\" /></g><g transform=\"translate(148 172) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"162\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><circle cx=\"139\" cy=\"122\" r=\"3.5\" fill=\"#ff9800\" /><path d=\"M127 118 Q127 112 140 110 H205\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"218.0,110.0 206.0,118.4 206.0,101.6\" fill=\"#7fd0ff\" /></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du kör motorcykel A bredvid en lastbil som blinkar höger\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(127 160) rotate(0)\"><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"80\" rx=\"3\" fill=\"#6d4c41\" stroke=\"white\" /><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"18\" rx=\"3\" fill=\"#8d6e63\" /><path d=\"M-10 -35H10V-28H-10Z\" fill=\"#c4e7ef\" /><path d=\"M-11 -16H11 M-11 0H11 M-11 16H11 M-11 32H11\" stroke=\"#9b8173\" stroke-width=\"1.5\" /><path d=\"M-16 -32V-24 M16 -32V-24 M-16 24V34 M16 24V34\" stroke=\"#172b35\" stroke-width=\"3\" /><path d=\"M-10 -39H-6 M6 -39H10\" stroke=\"#fff7c0\" stroke-width=\"2\" /></g><g transform=\"translate(148 172) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"162\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><circle cx=\"139\" cy=\"122\" r=\"3.5\" fill=\"#ff9800\" /><path d=\"M127 118 Q127 112 140 110 H205\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"218.0,110.0 206.0,118.4 206.0,101.6\" fill=\"#7fd0ff\" /></svg>",
+    "why": [
+      "Att köra om till höger om en lastbil som svänger höger är mycket farligt.",
+      "Bredvid hytten är du ofta i den döda vinkeln.",
+      null
+    ]
   },
   {
     "id": 603,
@@ -4681,7 +6196,12 @@ const QUESTIONS = [
       "A",
       "B"
     ],
-    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Korsning utan skyltar där bil A kör rakt fram och motorcykel B kommer från höger\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(205 83) rotate(-90)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#c62828\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"219\" y=\"88\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Korsning utan skyltar där bil A kör rakt fram och motorcykel B kommer från höger\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(205 83) rotate(-90)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#c62828\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"219\" y=\"88\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>",
+    "why": [
+      null,
+      "Fordonets storlek påverkar inte högerregeln.",
+      "Farten avgör inte företrädet."
+    ]
   },
   {
     "id": 604,
@@ -4696,6 +6216,11 @@ const QUESTIONS = [
     "explanation": "Hjälm är obligatoriskt för både förare och passagerare på motorcykel.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Även passageraren måste ha hjälm.",
+      null,
+      "Hjälmkravet gäller oavsett hastighet."
     ]
   },
   {
@@ -4711,6 +6236,11 @@ const QUESTIONS = [
     "explanation": "Motorcykeln ska vara byggd och utrustad för passagerare, med sadelplats och fotstöd.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Passageraren behöver inget körkort.",
+      "Det är föraren som måste vara minst 18 år. Skyddskläder är inget lagkrav.",
+      null
     ]
   },
   {
@@ -4726,6 +6256,11 @@ const QUESTIONS = [
     "explanation": "Motorcyklar ska, liksom bilar, ha halvljus eller varselljus tänt dygnet runt.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Belysning krävs även när det är ljust.",
+      "Positionsljus räcker inte."
     ]
   },
   {
@@ -4741,6 +6276,11 @@ const QUESTIONS = [
     "explanation": "A1 gäller lätt motorcykel: högst 125 cm³, högst 11 kW och högst 0,1 kW/kg.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Högst 35 kW och 0,2 kW/kg gäller A2.",
+      null,
+      "A1 begränsas av 125 cm³, inte av 500 cm³."
     ]
   },
   {
@@ -4756,6 +6296,11 @@ const QUESTIONS = [
     "explanation": "A2 gäller mellanstor motorcykel med högst 35 kW och 0,2 kW/kg. Den får inte vara nedtrimmad från över 70 kW.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Högst 125 cm³ gäller A1.",
+      "Alla motorcyklar oavsett effekt gäller A.",
+      null
     ]
   },
   {
@@ -4771,6 +6316,11 @@ const QUESTIONS = [
     "explanation": "A ger rätt att köra tvåhjulig motorcykel oavsett slagvolym och effekt.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Begränsningen till 35 kW gäller A2.",
+      "Lätt lastbil kräver B."
     ]
   },
   {
@@ -4786,6 +6336,18 @@ const QUESTIONS = [
     "explanation": "Åldersgränsen för A1 är 16 år. Övningskörning får börja vid 15 år och 9 månader.",
     "licenses": [
       "A"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: Övningsköra",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/korkort/ta-korkort/handledarskap-och-ovningskorning/ovningskora/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "why": [
+      "15 år är för ungt för A1.",
+      null,
+      "18 år gäller A2."
     ]
   },
   {
@@ -4801,6 +6363,18 @@ const QUESTIONS = [
     "explanation": "Åldersgränsen för A2 är 18 år. Övningskörning får börja vid 17 år och 6 månader.",
     "licenses": [
       "A"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: Övningsköra",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/korkort/ta-korkort/handledarskap-och-ovningskorning/ovningskora/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "why": [
+      "16 år gäller A1.",
+      "20 år gäller A efter två år med A2.",
+      null
     ]
   },
   {
@@ -4816,6 +6390,11 @@ const QUESTIONS = [
     "explanation": "Utan A2 är åldersgränsen 24 år. Har du haft A2 i minst två år räcker 20 år.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "20 år gäller bara om du har haft A2 i minst två år.",
+      "21 år är inte åldersgränsen för A."
     ]
   },
   {
@@ -4831,6 +6410,11 @@ const QUESTIONS = [
     "explanation": "Med minst två års A2-innehav är åldersgränsen för A 20 år, och du behöver bara göra körprov.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "18 år gäller A2.",
+      null,
+      "24 år gäller utan A2."
     ]
   },
   {
@@ -4846,6 +6430,18 @@ const QUESTIONS = [
     "explanation": "Övningskörning för A1 får ske från 15 år och 9 månader.",
     "licenses": [
       "A"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: Övningsköra",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/korkort/ta-korkort/handledarskap-och-ovningskorning/ovningskora/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "why": [
+      "16 år och 6 månader är för sent.",
+      "15 år och 6 månader är för tidigt.",
+      null
     ]
   },
   {
@@ -4861,6 +6457,11 @@ const QUESTIONS = [
     "explanation": "Handledaren följer med som passagerare eller kör en egen motorcykel.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Handledaren kan inte övervaka från en bil.",
+      "Handledare krävs vid privat övningskörning."
     ]
   },
   {
@@ -4876,6 +6477,11 @@ const QUESTIONS = [
     "explanation": "Har du redan A1 eller A2 behöver du bara göra körprov för en högre MC-behörighet.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Du behöver inte göra kunskapsprovet igen.",
+      null,
+      "Du behöver göra körprov."
     ]
   },
   {
@@ -4892,6 +6498,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "Det är tillåtet i Sverige med B från 21 år.",
+      "Det gäller bara i Sverige, inte i hela EU.",
+      null
     ]
   },
   {
@@ -4904,9 +6515,21 @@ const QUESTIONS = [
       "Fem år"
     ],
     "answer": 0,
-    "explanation": "Ett godkänt teoriprov för A är giltigt i ett år.",
+    "explanation": "Ett godkänt kunskapsprov gäller i ett år. Inom den tiden behöver du klara körprovet.",
     "licenses": [
       "A"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: Körkortsprovet giltigt i ett år",
+        "url": "https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2026/korkortsprovet-giltigt-i-ett-ar/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "why": [
+      null,
+      "Två år är för lång tid – provet gäller ett år.",
+      "Fem år är för lång tid – provet gäller ett år."
     ]
   },
   {
@@ -4922,6 +6545,11 @@ const QUESTIONS = [
     "explanation": "Motorcykeln är smal och syns dåligt, och vid en krock skyddas föraren bara av sin utrustning.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Det handlar om synlighet och skydd, inte om fart.",
+      null,
+      "Moderna motorcyklar har inte sämre bromsar än bilar."
     ]
   },
   {
@@ -4937,6 +6565,11 @@ const QUESTIONS = [
     "explanation": "Andra förare missar eller felbedömer ofta motorcykelns avstånd och fart.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Krock med parkerade bilar är inte en av de vanligaste MC-olyckorna.",
+      "Påkörning bakifrån av en cyklist är ovanligt."
     ]
   },
   {
@@ -4952,6 +6585,11 @@ const QUESTIONS = [
     "explanation": "Blicken styr. Titta dit du vill åka – långt fram genom kurvan.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Om du tittar precis framför hjulet ser du inte vägen framåt.",
+      "Mätaren ger ingen information om kurvan.",
+      null
     ]
   },
   {
@@ -4967,6 +6605,11 @@ const QUESTIONS = [
     "explanation": "Anpassa farten före kurvan. Hård inbromsning med lutad motorcykel minskar greppet.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Bromsning i kurvan minskar greppet.",
+      null,
+      "Det är för sent att bromsa efter kurvan."
     ]
   },
   {
@@ -4982,6 +6625,11 @@ const QUESTIONS = [
     "explanation": "Motstyrning: ett lätt tryck på höger handtag får motorcykeln att luta åt höger.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Vänster styrning ger lutning åt vänster.",
+      "Fötterna styr inte lutningen."
     ]
   },
   {
@@ -4997,6 +6645,11 @@ const QUESTIONS = [
     "explanation": "Vid inbromsning flyttas vikten framåt, så frambromsen står för den största delen. Använd båda bromsarna.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Bakbromsen ger mindre bromsverkan.",
+      "Motorbromsen är svagare än frambromsen.",
+      null
     ]
   },
   {
@@ -5012,6 +6665,11 @@ const QUESTIONS = [
     "explanation": "Använd både fram- och bakbroms. Håll blicken framåt och styret rakt.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Bakbromsen ensam ger för lite bromsverkan.",
+      null,
+      "Motorbroms räcker inte vid hård bromsning."
     ]
   },
   {
@@ -5027,6 +6685,11 @@ const QUESTIONS = [
     "explanation": "En upprest motorcykel har mer grepp för bromsning än en lutad.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Mer lutning och hård broms minskar greppet.",
+      "Du behöver båda händerna på styret."
     ]
   },
   {
@@ -5042,6 +6705,11 @@ const QUESTIONS = [
     "explanation": "Målade linjer, metall och löst grus ger dåligt grepp, särskilt när det är vått.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Ny torr asfalt ger bra grepp.",
+      "En grusfri vägbana ger bra grepp.",
+      null
     ]
   },
   {
@@ -5057,6 +6725,11 @@ const QUESTIONS = [
     "explanation": "Korsa i så rak vinkel som möjligt så att hjulet inte fastnar i spåret.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Hjulet kan fastna i spåret om du kör parallellt med det.",
+      null,
+      "Bromsning precis före spåret kan ge sladd."
     ]
   },
   {
@@ -5072,6 +6745,11 @@ const QUESTIONS = [
     "explanation": "Kalla däck och kall vägbana ger mindre grepp.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Problemet är greppet, inte starten.",
+      "Kyla gör inte bromsarna starkare."
     ]
   },
   {
@@ -5087,6 +6765,11 @@ const QUESTIONS = [
     "explanation": "Placeringen anpassas efter sikt, väglag och andra trafikanter – synas och ha utrymme att väja.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Placeringen ska anpassas efter situationen.",
+      "Mittlinjen ger för liten marginal mot mötande.",
+      null
     ]
   },
   {
@@ -5102,6 +6785,11 @@ const QUESTIONS = [
     "explanation": "Ligg så att föraren kan se dig i sina speglar.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Långt bakom är en säker placering.",
+      null,
+      "Det är bra om föraren ser dig i backspegeln."
     ]
   },
   {
@@ -5117,6 +6805,11 @@ const QUESTIONS = [
     "explanation": "Förskjuten formation ger bättre sikt och utrymme att väja och bromsa.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Tätt bredvid varandra ger ingen säkerhetsmarginal.",
+      "En meters avstånd är alldeles för kort."
     ]
   },
   {
@@ -5132,6 +6825,11 @@ const QUESTIONS = [
     "explanation": "Mer vikt ger längre bromssträcka och påverkar balansen. Justera däcktryck och fjädring enligt instruktionsboken.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Även en lätt passagerare påverkar.",
+      "Det blir tyngre, inte lättare.",
+      null
     ]
   },
   {
@@ -5147,6 +6845,11 @@ const QUESTIONS = [
     "explanation": "Passageraren ska sitta still och följa motorcykelns lutning.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Att luta åt motsatt håll försämrar balansen.",
+      null,
+      "Foten får inte sättas ner i kurvan."
     ]
   },
   {
@@ -5162,6 +6865,11 @@ const QUESTIONS = [
     "explanation": "Ett lätt grepp och mjuk fartminskning hjälper motorcykeln att stabilisera sig.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Hård bromsning kan förvärra skakningarna.",
+      "Kraftig gas kan förvärra skakningarna."
     ]
   },
   {
@@ -5177,6 +6885,11 @@ const QUESTIONS = [
     "explanation": "Tung last högt eller ojämnt fördelad försämrar balansen och köregenskaperna.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Högt placerad last försämrar balansen.",
+      "Ojämnt fördelad last drar motorcykeln åt sidan.",
+      null
     ]
   },
   {
@@ -5192,6 +6905,11 @@ const QUESTIONS = [
     "explanation": "Var beredd vid broar, skogsgläntor och när du passerar tunga fordon.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Motorcykeln påverkas av vinden.",
+      null,
+      "Det gäller sidvind, inte motvind."
     ]
   },
   {
@@ -5207,6 +6925,11 @@ const QUESTIONS = [
     "explanation": "Repor sprider ljus från mötande trafik och försämrar sikten.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Repor påverkar sikten.",
+      "Uppfällt visir ger inget skydd i hög fart."
     ]
   },
   {
@@ -5222,6 +6945,11 @@ const QUESTIONS = [
     "explanation": "Synlig klädsel och ljus gör det lättare för andra att upptäcka dig.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Nära mittlinjen ökar risken vid möte.",
+      "Mörka kläder syns sämre.",
+      null
     ]
   },
   {
@@ -5237,6 +6965,11 @@ const QUESTIONS = [
     "explanation": "Klä dig varmt och vindtätt. Frusna händer gör det svårt att manövrera.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Kyla ger sämre grepp, inte bättre.",
+      null,
+      "Kyla påverkar föraren."
     ]
   },
   {
@@ -5252,6 +6985,11 @@ const QUESTIONS = [
     "explanation": "Speglarna täcker inte allt. Vrid på huvudet innan du byter körfält.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Speglarna täcker inte döda vinkeln.",
+      "Lång blinkning ersätter inte kontrollen."
     ]
   },
   {
@@ -5267,6 +7005,11 @@ const QUESTIONS = [
     "explanation": "Bara hjälm är lagkrav, men skyddskläder, handskar, stövlar och ryggskydd rekommenderas starkt.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Ryggskydd rekommenderas men är inget lagkrav.",
+      "Skyddskläder rekommenderas men är inget lagkrav.",
+      null
     ]
   },
   {
@@ -5282,6 +7025,11 @@ const QUESTIONS = [
     "explanation": "Stötdämpningen kan vara förstörd inuti även om skalet ser helt ut.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Tid ensam avgör inte – skicket gör det.",
+      null,
+      "Hjälmen åldras och kan skadas."
     ]
   },
   {
@@ -5297,6 +7045,11 @@ const QUESTIONS = [
     "explanation": "En löst sittande hjälm kan glida av vid en olycka. Den ska vara godkänd, t.ex. ECE-märkt.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "En lös hjälm kan glida av.",
+      "Hakremmen måste vara spänd."
     ]
   },
   {
@@ -5312,6 +7065,11 @@ const QUESTIONS = [
     "explanation": "Sänk farten i viltområden och var extra uppmärksam i gryning och skymning.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "MC-föraren är mer utsatt än en bilförare.",
+      "Brand är inte den största risken.",
+      null
     ]
   },
   {
@@ -5327,6 +7085,11 @@ const QUESTIONS = [
     "explanation": "Riskutbildning del 1 och 2 för motorcykel ska vara genomförd före körprovet.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Det finns inget krav på ett års övningskörning.",
+      null,
+      "B-körkort krävs inte för motorcykel."
     ]
   },
   {
@@ -5342,6 +7105,11 @@ const QUESTIONS = [
     "explanation": "Riskutbildningen för personbil gäller inte för motorcykel.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Bilens riskutbildning gäller inte för MC.",
+      "Tiden avgör inte – MC har en egen utbildning."
     ]
   },
   {
@@ -5357,6 +7125,11 @@ const QUESTIONS = [
     "explanation": "Riskutbildningen gäller till den dag du tar körkort eller i högst fem år.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Riskutbildningen gäller längre än ett år – högst fem år.",
+      "Den förbrukas inte vid ett körprov.",
+      null
     ]
   },
   {
@@ -5372,6 +7145,11 @@ const QUESTIONS = [
     "explanation": "Del 2 genomförs på en övningsbana med fokus på fordonets och förarens begränsningar.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Del 2 handlar inte om däckbyte.",
+      null,
+      "Första hjälpen ingår inte i del 2."
     ]
   },
   {
@@ -5387,6 +7165,11 @@ const QUESTIONS = [
     "explanation": "Kör i din egen takt. En bra grupp väntar in alla.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Grupptryck gör inte körningen säkrare.",
+      "Grupptryck påverkar körningen oavsett gruppens storlek.",
+      null
     ]
   },
   {
@@ -5402,6 +7185,11 @@ const QUESTIONS = [
     "explanation": "Vind, buller och kyla tröttar. Planera pauser och vila när du blir trött.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Trötthet påverkar även på korta turer.",
+      "Trötthet ger sämre reaktioner."
     ]
   },
   {
@@ -5417,6 +7205,11 @@ const QUESTIONS = [
     "explanation": "Kraftigt vindbrus under lång tid tröttar och kan skada hörseln.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Hörselskydd ersätter aldrig hjälmen.",
+      null,
+      "Hörselskydd är inget lagkrav."
     ]
   },
   {
@@ -5432,6 +7225,11 @@ const QUESTIONS = [
     "explanation": "Handledaren ska ha fyllt 24 år och ha haft behörighet för fordonsslaget i minst fem av de senaste tio åren.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "B-körkort räcker inte – handledaren måste ha MC-behörighet.",
+      "Handledaren måste vara minst 24 år.",
+      null
     ]
   },
   {
@@ -5447,6 +7245,11 @@ const QUESTIONS = [
     "explanation": "Kontrollera kedjans spänning och smörjning regelbundet enligt instruktionsboken.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "En slak kedja gör inte motorcykeln snabbare.",
+      null,
+      "Kedjan måste spännas manuellt."
     ]
   },
   {
@@ -5462,6 +7265,11 @@ const QUESTIONS = [
     "explanation": "Kedjeslacket varierar mellan modeller. Följ instruktionsboken.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Däcksidan visar däckets data.",
+      "Registreringsbeviset visar inte kedjespänningen."
     ]
   },
   {
@@ -5477,6 +7285,11 @@ const QUESTIONS = [
     "explanation": "Kardan behöver inte smörjas och spännas som en kedja.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Kardan ger ingen högre toppfart.",
+      "Kardan väger ofta mer än kedja.",
+      null
     ]
   },
   {
@@ -5492,6 +7305,11 @@ const QUESTIONS = [
     "explanation": "Vanligast är ettan nedåt, neutral mellan ettan och tvåan och övriga växlar uppåt.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Ettan ligger nedåt.",
+      null,
+      "Motorcyklar har inte H-mönster."
     ]
   },
   {
@@ -5507,6 +7325,11 @@ const QUESTIONS = [
     "explanation": "Nödstoppet stänger snabbt av motorn, t.ex. vid en vurpa.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Helljuset har ett eget reglage.",
+      "Varningsblinkers har ett eget reglage."
     ]
   },
   {
@@ -5522,6 +7345,11 @@ const QUESTIONS = [
     "explanation": "En säkerhetsbrytare hindrar dig från att köra iväg med fällt sidostöd.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Säkerhetsbrytaren stänger av motorn.",
+      "Bromsarna påverkas inte.",
+      null
     ]
   },
   {
@@ -5537,6 +7365,11 @@ const QUESTIONS = [
     "explanation": "En snabb kontroll före varje tur kan förhindra olyckor.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Mer än tanken behöver kontrolleras.",
+      null,
+      "Mer än speglarna behöver kontrolleras."
     ]
   },
   {
@@ -5552,6 +7385,11 @@ const QUESTIONS = [
     "explanation": "Mer last kräver ofta högre tryck. Kontrollera när däcken är kalla.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Trycket ska oftast höjas, inte sänkas.",
+      "Passageraren påverkar trycket."
     ]
   },
   {
@@ -5567,6 +7405,11 @@ const QUESTIONS = [
     "explanation": "Frikoppla när du växlar och när du stannar.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Kopplingen bromsar inte.",
+      "Kopplingen styr inte bränslet.",
+      null
     ]
   },
   {
@@ -5582,6 +7425,11 @@ const QUESTIONS = [
     "explanation": "ABS minskar risken att hjulen låser sig och att du faller. Använd ändå båda bromsarna.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "ABS ger inte alltid kortare bromssträcka.",
+      null,
+      "Du ska använda båda bromsarna."
     ]
   },
   {
@@ -5597,6 +7445,11 @@ const QUESTIONS = [
     "explanation": "Speglarna ska vara inställda, men kompletteras med blick över axeln.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Speglarna ersätter inte blick över axeln.",
+      "Speglarna behövs överallt."
     ]
   },
   {
@@ -5612,6 +7465,11 @@ const QUESTIONS = [
     "explanation": "Motorcykeln ska uppfylla krav på buller och avgaser. Ej godkända system är inte tillåtna.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Ljudet gör inte systemet godkänt.",
+      "Kravet gäller överallt.",
+      null
     ]
   },
   {
@@ -5627,6 +7485,11 @@ const QUESTIONS = [
     "explanation": "Buller stör omgivningen och ökar förbrukningen.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Problemet är buller och utsläpp, inte däck och kedja.",
+      null,
+      "Onödigt varvande är olämpligt hela dygnet, inte bara på natten."
     ]
   },
   {
@@ -5642,6 +7505,11 @@ const QUESTIONS = [
     "explanation": "Var extra uppmärksam på oskyddade trafikanter som inte hör att du kommer.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Belysning krävs.",
+      "Elmotorcyklar får inte köras på gång- och cykelbanor."
     ]
   },
   {
@@ -5657,6 +7525,11 @@ const QUESTIONS = [
     "explanation": "Samma principer som för bil: planera, håll jämn fart och undvik onödiga accelerationer.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Hög fart ökar förbrukningen.",
+      "Choken ökar förbrukningen.",
+      null
     ]
   },
   {
@@ -5673,7 +7546,12 @@ const QUESTIONS = [
     "licenses": [
       "A"
     ],
-    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du kör motorcykel A längs parkerade bilar, en bildörr öppnas\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><rect x=\"132\" y=\"10\" width=\"22\" height=\"38\" rx=\"5\" fill=\"#90a4ae\" stroke=\"white\" /><rect x=\"132\" y=\"56\" width=\"22\" height=\"38\" rx=\"5\" fill=\"#90a4ae\" stroke=\"white\" /><path d=\"M132 70 L118 80\" stroke=\"#cfd8dc\" stroke-width=\"4\" stroke-linecap=\"round\" /><g transform=\"translate(137 168) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"151\" y=\"173\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><path d=\"M135 17H151V23H135Z M135 37H151V42H135Z\" fill=\"#284757\" /><path d=\"M135 63H151V69H135Z M135 83H151V88H135Z\" fill=\"#284757\" /></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du kör motorcykel A längs parkerade bilar, en bildörr öppnas\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><rect x=\"132\" y=\"10\" width=\"22\" height=\"38\" rx=\"5\" fill=\"#90a4ae\" stroke=\"white\" /><rect x=\"132\" y=\"56\" width=\"22\" height=\"38\" rx=\"5\" fill=\"#90a4ae\" stroke=\"white\" /><path d=\"M132 70 L118 80\" stroke=\"#cfd8dc\" stroke-width=\"4\" stroke-linecap=\"round\" /><g transform=\"translate(137 168) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"151\" y=\"173\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><path d=\"M135 17H151V23H135Z M135 37H151V42H135Z\" fill=\"#284757\" /><path d=\"M135 63H151V69H135Z M135 83H151V88H135Z\" fill=\"#284757\" /></svg>",
+    "why": [
+      "Nära bilarna kan en dörr träffa dig.",
+      null,
+      "Mittlinjen ger för liten marginal mot mötande."
+    ]
   },
   {
     "id": 670,
@@ -5689,7 +7567,12 @@ const QUESTIONS = [
     "licenses": [
       "A"
     ],
-    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Två placeringar bakom en lastbil: A tätt bakom, B längre bak och något till vänster\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 70) rotate(0)\"><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"80\" rx=\"3\" fill=\"#6d4c41\" stroke=\"white\" /><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"18\" rx=\"3\" fill=\"#8d6e63\" /><path d=\"M-10 -35H10V-28H-10Z\" fill=\"#c4e7ef\" /><path d=\"M-11 -16H11 M-11 0H11 M-11 16H11 M-11 32H11\" stroke=\"#9b8173\" stroke-width=\"1.5\" /><path d=\"M-16 -32V-24 M16 -32V-24 M-16 24V34 M16 24V34\" stroke=\"#172b35\" stroke-width=\"3\" /><path d=\"M-10 -39H-6 M6 -39H10\" stroke=\"#fff7c0\" stroke-width=\"2\" /></g><g transform=\"translate(137 128) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"151\" y=\"133\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(124 178) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#2e7d32\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"138\" y=\"183\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Två placeringar bakom en lastbil: A tätt bakom, B längre bak och något till vänster\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 70) rotate(0)\"><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"80\" rx=\"3\" fill=\"#6d4c41\" stroke=\"white\" /><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"18\" rx=\"3\" fill=\"#8d6e63\" /><path d=\"M-10 -35H10V-28H-10Z\" fill=\"#c4e7ef\" /><path d=\"M-11 -16H11 M-11 0H11 M-11 16H11 M-11 32H11\" stroke=\"#9b8173\" stroke-width=\"1.5\" /><path d=\"M-16 -32V-24 M16 -32V-24 M-16 24V34 M16 24V34\" stroke=\"#172b35\" stroke-width=\"3\" /><path d=\"M-10 -39H-6 M6 -39H10\" stroke=\"#fff7c0\" stroke-width=\"2\" /></g><g transform=\"translate(137 128) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"151\" y=\"133\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(124 178) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#2e7d32\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"138\" y=\"183\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>",
+    "why": [
+      "Tätt bakom ser du inte vägen framför.",
+      "Placeringarna är inte lika bra.",
+      null
+    ]
   },
   {
     "id": 671,
@@ -5705,7 +7588,12 @@ const QUESTIONS = [
     "licenses": [
       "A"
     ],
-    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du ska svänga vänster med motorcykel A, mötande bil B kör rakt fram\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"151\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(103 28) rotate(180)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"103\" y=\"33\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text><path d=\"M137 150 V115 Q137 83 108 83 H72\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"60.0,83.0 72.0,74.6 72.0,91.4\" fill=\"#7fd0ff\" /><path d=\"M103 52 V170\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"103.0,184.0 94.6,172.0 111.4,172.0\" fill=\"#7fd0ff\" /></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du ska svänga vänster med motorcykel A, mötande bil B kör rakt fram\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"151\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(103 28) rotate(180)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"103\" y=\"33\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text><path d=\"M137 150 V115 Q137 83 108 83 H72\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"60.0,83.0 72.0,74.6 72.0,91.4\" fill=\"#7fd0ff\" /><path d=\"M103 52 V170\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"103.0,184.0 94.6,172.0 111.4,172.0\" fill=\"#7fd0ff\" /></svg>",
+    "why": [
+      null,
+      "Att du är i korsningen ger inget företräde.",
+      "Högerregeln gäller inte mellan mötande."
+    ]
   },
   {
     "id": 672,
@@ -5721,7 +7609,12 @@ const QUESTIONS = [
     "licenses": [
       "A"
     ],
-    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du kör motorcykel A i cirkulationsplatsen, bil B väntar vid infarten\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 72H240V128H0Z M92 0H148V200H92Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 72H240V128H0Z M92 0H148V200H92Z\" fill=\"#53616c\" /><circle cx=\"120\" cy=\"100\" r=\"58\" fill=\"#53616c\" /><circle cx=\"120\" cy=\"100\" r=\"24\" fill=\"#dce9dc\" stroke=\"white\" stroke-width=\"2\" /><g transform=\"translate(134 182) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"134\" y=\"187\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text><image href=\"assets/road-signs/b1-1.png\" x=\"145.0\" y=\"156.0\" width=\"30.0\" height=\"27.0\" /><g transform=\"translate(98 136) rotate(120)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"112\" y=\"141\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du kör motorcykel A i cirkulationsplatsen, bil B väntar vid infarten\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 72H240V128H0Z M92 0H148V200H92Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 72H240V128H0Z M92 0H148V200H92Z\" fill=\"#53616c\" /><circle cx=\"120\" cy=\"100\" r=\"58\" fill=\"#53616c\" /><circle cx=\"120\" cy=\"100\" r=\"24\" fill=\"#dce9dc\" stroke=\"white\" stroke-width=\"2\" /><g transform=\"translate(134 182) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"134\" y=\"187\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text><image href=\"assets/road-signs/b1-1.png\" x=\"145.0\" y=\"156.0\" width=\"30.0\" height=\"27.0\" /><g transform=\"translate(98 136) rotate(120)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"112\" y=\"141\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text></svg>",
+    "why": [
+      "Acceleration ökar risken.",
+      null,
+      "Att stanna i cirkulationen skapar fara."
+    ]
   },
   {
     "id": 673,
@@ -5736,6 +7629,11 @@ const QUESTIONS = [
     "explanation": "På motorcykeln får högst en passagerare tas med, och den ska sitta på en plats som är avsedd för passagerare.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Motorcykelns vikt spelar ingen roll – högst en passagerare.",
+      "Sadelns storlek spelar ingen roll – högst en passagerare."
     ]
   },
   {
@@ -5751,6 +7649,11 @@ const QUESTIONS = [
     "explanation": "Passageraren ska sitta på passagerarplatsen. Små barn får alltså inte sitta framför föraren.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Hjälm gör inte placeringen tillåten.",
+      "Låg fart gör inte placeringen tillåten.",
+      null
     ]
   },
   {
@@ -5766,6 +7669,11 @@ const QUESTIONS = [
     "explanation": "Passagerare får tas med på motorcykel endast om föraren har fyllt 18 år.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "16 år är för ungt.",
+      null,
+      "Gränsen är 18 år."
     ]
   },
   {
@@ -5781,6 +7689,11 @@ const QUESTIONS = [
     "explanation": "Passagerare som inte fyllt sju år får använda annat lämpligt huvudskydd.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Barnet får använda annat lämpligt huvudskydd.",
+      "Huvudskydd krävs.",
+      null
     ]
   },
   {
@@ -5796,6 +7709,11 @@ const QUESTIONS = [
     "explanation": "Med karosseri behövs inte hjälm – då ska du i stället använda bilbälte.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Med karosseri krävs inte hjälm.",
+      "Bälte krävs i stället för hjälm."
     ]
   },
   {
@@ -5812,6 +7730,11 @@ const QUESTIONS = [
     "licenses": [
       "A",
       "B"
+    ],
+    "why": [
+      "A2 gäller inte fyrhjulig motorcykel.",
+      null,
+      "Behörighet krävs."
     ]
   },
   {
@@ -5827,6 +7750,11 @@ const QUESTIONS = [
     "explanation": "En nedstrypt A2-motorcykel får inte ha sitt ursprung i ett fordon med mer än 70 kW.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Ursprunget är begränsat – motorcykeln får inte komma från över 70 kW.",
+      "Det finns ingen sådan 10 kW-gräns – det som avgör är ursprungseffekten.",
+      null
     ]
   },
   {
@@ -5842,6 +7770,11 @@ const QUESTIONS = [
     "explanation": "Behörighet A ger även rätt att köra moped klass I och klass II.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Lätt lastbil kräver B.",
+      "Buss kräver D."
     ]
   },
   {
@@ -5857,6 +7790,11 @@ const QUESTIONS = [
     "explanation": "Det är inte tillåtet att skjutsa personer på en släpvagn till motorcykel.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Det är aldrig tillåtet.",
+      null,
+      "Hjälm gör det inte tillåtet."
     ]
   },
   {
@@ -5872,6 +7810,11 @@ const QUESTIONS = [
     "explanation": "Minsta mönsterdjup för motorcykeldäck är 1 mm.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "1,6 mm gäller personbil.",
+      "3 mm gäller personbil vid vinterväglag.",
+      null
     ]
   },
   {
@@ -5887,6 +7830,11 @@ const QUESTIONS = [
     "explanation": "Motorcyklar behöver inte ha speciella vinterdäck, men tänk på att greppet blir mycket sämre.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Det kravet gäller personbil, inte motorcykel.",
+      "Det finns inget krav på dubbdäck för motorcykel."
     ]
   },
   {
@@ -5902,6 +7850,11 @@ const QUESTIONS = [
     "explanation": "Därefter ska den besiktas senast 24 månader efter föregående besiktning.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "36 månader gäller personbil.",
+      null,
+      "12 månader är för tidigt."
     ]
   },
   {
@@ -5917,6 +7870,11 @@ const QUESTIONS = [
     "explanation": "Efter första besiktningen gäller senast 24 månader mellan kontrollbesiktningarna.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "14 månader gäller personbil.",
+      "Det är inte varje år.",
+      null
     ]
   },
   {
@@ -5932,6 +7890,11 @@ const QUESTIONS = [
     "explanation": "Till en tvåhjulig motorcykel får du koppla en släpvagn som är högst 125 cm bred.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "150 cm är för brett – gränsen är 125 cm.",
+      "200 cm är för brett – gränsen är 125 cm."
     ]
   },
   {
@@ -5947,6 +7910,11 @@ const QUESTIONS = [
     "explanation": "Motorcykeln ska vara registrerad med skylt baktill, skattad, trafikförsäkrad och ha godkänd besiktning.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Körkortet räcker inte – fordonet måste också vara registrerat, skattat, försäkrat och besiktat.",
+      null,
+      "Vinterdäck, ABS och stöldskydd är inga krav för att få köra på väg."
     ]
   },
   {
@@ -5962,6 +7930,11 @@ const QUESTIONS = [
     "explanation": "Kontrollera beläggens tjocklek regelbundet och byt i tid.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Däcktrycket påverkar inte bromsljudet.",
+      "Oljan påverkar inte bromsarna.",
+      null
     ]
   },
   {
@@ -5977,6 +7950,11 @@ const QUESTIONS = [
     "explanation": "Följ instruktionsboken – mer vikt kräver ofta mer förspänning och högre däcktryck.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Speglarna påverkas inte av vikten.",
+      "Tomgången påverkas inte av vikten."
     ]
   },
   {
@@ -5992,6 +7970,11 @@ const QUESTIONS = [
     "explanation": "Dämparna håller däcken mot vägen. Slitna dämpare ger sämre grepp, särskilt i kurvor.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Slitna dämpare ger en gungigare och obekvämare motorcykel.",
+      null,
+      "Dämparna påverkar inte förbrukningen eller ljudet."
     ]
   },
   {
@@ -6007,6 +7990,11 @@ const QUESTIONS = [
     "explanation": "Står motorcykeln lutad visar mätstickan eller kontrollglaset fel nivå.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Oljenivån kontrolleras inte medan motorn går.",
+      "Sidostödet ger fel nivå.",
+      null
     ]
   },
   {
@@ -6022,6 +8010,11 @@ const QUESTIONS = [
     "explanation": "Nya däck kan ha en hal yta från tillverkningen. Kör försiktigt tills de är inkörda.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Nya däck kan vara hala.",
+      "Trycket ska följa instruktionsboken."
     ]
   },
   {
@@ -6037,6 +8030,11 @@ const QUESTIONS = [
     "explanation": "Kontrollera tillverkningsdatumet på däcksidan och däckens skick.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Gamla däck blir hårdare, inte mjukare.",
+      null,
+      "Det handlar inte om vikt."
     ]
   },
   {
@@ -6052,6 +8050,11 @@ const QUESTIONS = [
     "explanation": "En slirande koppling behöver justeras eller bytas.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Att dra åt sidan vid inbromsning tyder på fel i bromsar eller däck, inte på kopplingen.",
+      "Sämre bromsverkan vid nedväxling är inte tecknet på slirande koppling.",
+      null
     ]
   },
   {
@@ -6067,6 +8070,11 @@ const QUESTIONS = [
     "explanation": "Vatten tvättar bort smörjmedlet. Smörj enligt instruktionsboken.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Kedjan behöver smörjas oftare.",
+      "Kedjor behöver underhåll."
     ]
   },
   {
@@ -6082,6 +8090,11 @@ const QUESTIONS = [
     "explanation": "En blinker som glömts på kan lura andra att du ska svänga.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Blinkersen fungerar oberoende av halvljuset.",
+      null,
+      "Blinkers ska användas i cirkulationsplatser."
     ]
   },
   {
@@ -6097,6 +8110,11 @@ const QUESTIONS = [
     "explanation": "Ett urladdat batteri kan skadas av kyla och djupurladdning.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Batteriet kan laddas ur.",
+      "De flesta batterier behöver inte vatten.",
+      null
     ]
   },
   {
@@ -6112,6 +8130,11 @@ const QUESTIONS = [
     "explanation": "En för hård nedväxling kan få bakhjulet att tappa greppet.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Problemet är bakhjulet, inte växellådan.",
+      "Kopplingen påverkar inte blinkers och lyktor."
     ]
   },
   {
@@ -6127,6 +8150,11 @@ const QUESTIONS = [
     "explanation": "Bromsen håller motorcykeln stilla tills kopplingen tar.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Motorcykeln rullar bakåt.",
+      null,
+      "Tvåan och hög gas ger sämre kontroll."
     ]
   },
   {
@@ -6142,6 +8170,11 @@ const QUESTIONS = [
     "explanation": "Jämn dragkraft och blicken uppåt ger balans i låg fart.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Full gas ger ingen kontroll i låg fart.",
+      "Blicken ska vara uppåt.",
+      null
     ]
   },
   {
@@ -6157,6 +8190,11 @@ const QUESTIONS = [
     "explanation": "Greppet är sämre. Undvik häftig gas, broms och styrning.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Däckens mönster leder bort vatten, men greppet blir ändå sämre.",
+      "Hårda inbromsningar kan låsa hjulen och ge fall."
     ]
   },
   {
@@ -6172,6 +8210,11 @@ const QUESTIONS = [
     "explanation": "Grus ger dåligt grepp. Sakta in i tid och kör mjukt över.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Hård bromsning i grus kan ge fall.",
+      null,
+      "Mer lutning i grus kan ge fall."
     ]
   },
   {
@@ -6187,6 +8230,11 @@ const QUESTIONS = [
     "explanation": "Löv på hösten kan vara lika hala som is.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Problemet är halkan.",
+      "Löv påverkar inte motorn.",
+      null
     ]
   },
   {
@@ -6202,6 +8250,11 @@ const QUESTIONS = [
     "explanation": "Bättre sikt ger mer tid att upptäcka hinder och mötande. Håll alltid marginal till vägkant och mittlinje.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Syftet är bättre sikt, inte högre fart.",
+      "Det är ingen trafikregel – det är en säkerhetsteknik."
     ]
   },
   {
@@ -6217,6 +8270,11 @@ const QUESTIONS = [
     "explanation": "En smal siluett och en ensam lykta gör det svårt att uppskatta avstånd och hastighet.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Ljudet är inte problemet.",
+      null,
+      "Motorcyklar har backspeglar."
     ]
   },
   {
@@ -6232,6 +8290,11 @@ const QUESTIONS = [
     "explanation": "Håll koll i speglarna och ha en flyktväg.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Det handlar om säkerhet, inte om bränsle.",
+      "Det finns inget sådant krav – det är ett säkerhetsråd.",
+      null
     ]
   },
   {
@@ -6247,6 +8310,11 @@ const QUESTIONS = [
     "explanation": "Var beredd på tryck- och sugeffekter när du passerar och lämnar lastbilen.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Lastbilen ser dig inte alltid.",
+      "Omkörningen ska ske snabbt och säkert."
     ]
   },
   {
@@ -6262,6 +8330,11 @@ const QUESTIONS = [
     "explanation": "Sänk farten och var beredd på ojämnheter och dåligt grepp.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "En lägre hastighetsgräns är en skyddsåtgärd, inte faran.",
+      null,
+      "Tillfälliga skyltar är inte farliga i sig – de varnar dig."
     ]
   },
   {
@@ -6277,6 +8350,11 @@ const QUESTIONS = [
     "explanation": "Motorcykeln accelererar snabbt men syns dåligt. Kontrollera framåt, bakåt och döda vinkeln.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Du måste alltid kontrollera bakåt.",
+      "Omkörning i korsning är normalt förbjuden.",
+      null
     ]
   },
   {
@@ -6292,6 +8370,11 @@ const QUESTIONS = [
     "explanation": "Motorcykeln behöver ofta lika lång eller längre bromssträcka än en bil.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "1 sekund är för kort.",
+      "Läskydd ger för kort avstånd."
     ]
   },
   {
@@ -6307,6 +8390,11 @@ const QUESTIONS = [
     "explanation": "Ta det lugnt tills känslan för bromsar och kurvor har kommit tillbaka.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Varmt väder gör inte motorcykeln sämre.",
+      null,
+      "Poliskontroller är inte skälet – din körvana är det."
     ]
   },
   {
@@ -6322,6 +8410,11 @@ const QUESTIONS = [
     "explanation": "Effekt, vikt och bromsar kan skilja mycket mellan modeller.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Skillnaden mellan modeller kan vara stor.",
+      "Att testa toppfarten på en okänd motorcykel är mycket riskabelt.",
+      null
     ]
   },
   {
@@ -6337,6 +8430,11 @@ const QUESTIONS = [
     "explanation": "Det är mycket riskabelt och kan räknas som vårdslöshet i trafik.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      null,
+      "Det är farligt, inte bara slitage.",
+      "Det är farligt för föraren också."
     ]
   },
   {
@@ -6352,6 +8450,11 @@ const QUESTIONS = [
     "explanation": "Samma promillegränser gäller, men MC-körning kräver extra god balans.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Även små mängder påverkar.",
+      null,
+      "Alkohol gör dig inte mer uppmärksam."
     ]
   },
   {
@@ -6367,6 +8470,11 @@ const QUESTIONS = [
     "explanation": "Var medveten om dina motiv och välj marginaler före spänning.",
     "licenses": [
       "A"
+    ],
+    "why": [
+      "Fartglädje lockar till högre fart, inte lägre.",
+      "Det handlar om förarens beteende, inte om motorns slitage.",
+      null
     ]
   },
   {
@@ -6392,7 +8500,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-1.png\" alt=\"Gult märke med texten Lastplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-1.png\" alt=\"Gult märke med texten Lastplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>",
+    "why": [
+      null,
+      "Att vänta på någon som handlar är inte lastning eller lossning.",
+      "Lastbilsregistrering ger ingen allmän rätt att parkera där."
+    ]
   },
   {
     "id": 801,
@@ -6421,7 +8534,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-1.png\" alt=\"Gult märke med texten Lastplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-1.png\" alt=\"Gult märke med texten Lastplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>",
+    "why": [
+      "Att sitta kvar gör inte väntan till lastning.",
+      null,
+      "Det finns ingen femminutersregel för lastplats."
+    ]
   },
   {
     "id": 802,
@@ -6446,7 +8564,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-1.png\" alt=\"Gult märke med texten Lastplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-1.png\" alt=\"Gult märke med texten Lastplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>",
+    "why": [
+      "Även andra fordon får stanna för omedelbar på- och avstigning.",
+      "Undantaget ger inte rätt att vänta efteråt.",
+      null
+    ]
   },
   {
     "id": 803,
@@ -6471,7 +8594,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-1.png\" alt=\"Gult märke med texten Lastplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-1.png\" alt=\"Gult märke med texten Lastplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>",
+    "why": [
+      null,
+      "Undantaget gäller bara om ändamålet inte hindras.",
+      "Varningsblinkers ger inget undantag."
+    ]
   },
   {
     "id": 804,
@@ -6499,7 +8627,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-2.png\" alt=\"Gult märke med texten Taxiplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-2.png\" alt=\"Gult märke med texten Taxiplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>",
+    "why": [
+      "Att vara beredd att flytta gör inte väntan tillåten.",
+      null,
+      "Motorn påverkar inte reglerna."
+    ]
   },
   {
     "id": 805,
@@ -6523,7 +8656,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-2.png\" alt=\"Gult märke med texten Taxiplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-2.png\" alt=\"Gult märke med texten Taxiplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>",
+    "why": [
+      "Omedelbar påstigning är tillåten om ändamålet inte hindras.",
+      "Undantaget ger inte rätt att parkera.",
+      null
+    ]
   },
   {
     "id": 806,
@@ -6548,7 +8686,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e23-1.png\" alt=\"Blått märke med texten TAXI\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e23-1.png\" alt=\"Blått märke med texten TAXI\" decoding=\"async\"></div>",
+    "why": [
+      null,
+      "Märket anger den bortre gränsen, inte den främre.",
+      "Märket anger platsens bortre gräns, inte mitten."
+    ]
   },
   {
     "id": 807,
@@ -6577,7 +8720,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c41-1.png\" alt=\"Märke med överstruken Lastplats\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c41-1.png\" alt=\"Märke med överstruken Lastplats\" decoding=\"async\"></div>",
+    "why": [
+      "Andra regler kan fortfarande begränsa parkering.",
+      null,
+      "Märket säger inget om tider."
+    ]
   },
   {
     "id": 808,
@@ -6606,7 +8754,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-6.png\" alt=\"Gult märke med texten På och avstigningsplats\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-6.png\" alt=\"Gult märke med texten På och avstigningsplats\" decoding=\"async\"></div>",
+    "why": [
+      "Det finns ingen femminutersregel.",
+      "Platsen är bara för på- och avstigning.",
+      null
+    ]
   },
   {
     "id": 809,
@@ -6631,7 +8784,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t16.png\" alt=\"Blå tilläggstavla med texten Avgift\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t16.png\" alt=\"Blå tilläggstavla med texten Avgift\" decoding=\"async\"></div>",
+    "why": [
+      null,
+      "Avgiften måste också betalas.",
+      "Taxan kan skilja sig mellan platser."
+    ]
   },
   {
     "id": 810,
@@ -6660,7 +8818,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t16.png\" alt=\"Blå tilläggstavla med texten Avgift\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t18.png\" alt=\"Blå tilläggstavla med texten 2 tim\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t16.png\" alt=\"Blå tilläggstavla med texten Avgift\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t18.png\" alt=\"Blå tilläggstavla med texten 2 tim\" decoding=\"async\"></div>",
+    "why": [
+      "Betalning förlänger inte tidsgränsen.",
+      null,
+      "Tidsgränsen gäller ändå."
+    ]
   },
   {
     "id": 811,
@@ -6685,7 +8848,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t19.png\" alt=\"Blå tilläggstavla med texten Boende\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t19.png\" alt=\"Blå tilläggstavla med texten Boende\" decoding=\"async\"></div>",
+    "why": [
+      "Att bo på gatan räcker inte – det krävs ett särskilt tillstånd.",
+      "Namnet på dörren räcker inte – det krävs ett särskilt tillstånd.",
+      null
+    ]
   },
   {
     "id": 812,
@@ -6713,7 +8881,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t24-1.png\" alt=\"Tilläggstavla med bil och laddkontakt\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t24-1.png\" alt=\"Tilläggstavla med bil och laddkontakt\" decoding=\"async\"></div>",
+    "why": [
+      null,
+      "Platsen är för laddbara fordon även när laddaren är ledig.",
+      "Betalning ger inte rätt att parkera där."
+    ]
   },
   {
     "id": 813,
@@ -6742,7 +8915,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t24-1.png\" alt=\"Tilläggstavla med bil och laddkontakt\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t18.png\" alt=\"Blå tilläggstavla med texten 2 tim\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t24-1.png\" alt=\"Tilläggstavla med bil och laddkontakt\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t18.png\" alt=\"Blå tilläggstavla med texten 2 tim\" decoding=\"async\"></div>",
+    "why": [
+      "Tidsgränsen gäller även laddbara bilar.",
+      null,
+      "Tidsgränsen gäller alla fordon."
+    ]
   },
   {
     "id": 814,
@@ -6771,7 +8949,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t17-1.png\" alt=\"Tilläggstavla med parkeringsskiva, 2 tim och 8–17 utan parentes\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t17-1.png\" alt=\"Tilläggstavla med parkeringsskiva, 2 tim och 8–17 utan parentes\" decoding=\"async\"></div>",
+    "why": [
+      "Skivan ställs på närmast följande halvtimme, inte föregående.",
+      "Skivan ställs på närmast följande halvtimme.",
+      null
+    ]
   },
   {
     "id": 815,
@@ -6800,7 +8983,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t17-1.png\" alt=\"Tilläggstavla med parkeringsskiva, 2 tim och 8–17 utan parentes\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t17-1.png\" alt=\"Tilläggstavla med parkeringsskiva, 2 tim och 8–17 utan parentes\" decoding=\"async\"></div>",
+    "why": [
+      null,
+      "Skivan ställs på starttiden 08.00.",
+      "09.00 ger en timme för mycket."
+    ]
   },
   {
     "id": 816,
@@ -6833,7 +9021,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t17-1.png\" alt=\"Tilläggstavla med parkeringsskiva, 2 tim och 8–17 utan parentes\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t17-1.png\" alt=\"Tilläggstavla med parkeringsskiva, 2 tim och 8–17 utan parentes\" decoding=\"async\"></div>",
+    "why": [
+      "Skivan visar 10.30, inte 10.10.",
+      null,
+      "Två timmar från 10.30 är 12.30."
+    ]
   },
   {
     "id": 817,
@@ -6862,7 +9055,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t17-1.png\" alt=\"Tilläggstavla med parkeringsskiva, 2 tim och 8–17 utan parentes\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t17-1.png\" alt=\"Tilläggstavla med parkeringsskiva, 2 tim och 8–17 utan parentes\" decoding=\"async\"></div>",
+    "why": [
+      "P-skiva krävs bara 8–17.",
+      "Skivan behövs inte utanför tiden.",
+      null
+    ]
   },
   {
     "id": 818,
@@ -6891,7 +9089,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t17-1.png\" alt=\"Tilläggstavla med parkeringsskiva, 2 tim och 8–17 utan parentes\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t17-1.png\" alt=\"Tilläggstavla med parkeringsskiva, 2 tim och 8–17 utan parentes\" decoding=\"async\"></div>",
+    "why": [
+      null,
+      "Tid utan parentes gäller inte lördag.",
+      "Lördag räknas inte som måndag."
+    ]
   },
   {
     "id": 819,
@@ -6916,7 +9119,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>",
+    "why": [
+      "Parentesraden gäller vardag före sön- och helgdag.",
+      null,
+      "Röd rad gäller sön- och helgdag."
+    ]
   },
   {
     "id": 820,
@@ -6941,7 +9149,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>",
+    "why": [
+      "Utan parentes gäller vanlig vardag.",
+      "Röd rad gäller sön- och helgdag.",
+      null
+    ]
   },
   {
     "id": 821,
@@ -6966,7 +9179,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>",
+    "why": [
+      null,
+      "En helgdag följer röd rad även på fredag.",
+      "Parentesraden gäller vardag före helgdag."
+    ]
   },
   {
     "id": 822,
@@ -6991,7 +9209,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>",
+    "why": [
+      "Torsdagen är vardag före helgdag.",
+      null,
+      "Röd rad gäller sön- och helgdag."
+    ]
   },
   {
     "id": 823,
@@ -7020,7 +9243,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>2 tim</span><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>2 tim</span><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>",
+    "why": [
+      "Utan P-skiva avrundas inte tiden.",
+      "14.00 är slutet på tidsperioden, inte gränsen för din parkering.",
+      null
+    ]
   },
   {
     "id": 824,
@@ -7049,7 +9277,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>2 tim</span><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>2 tim</span><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>",
+    "why": [
+      null,
+      "Söndag följer röd rad.",
+      "Parentesraden gäller vardag före helgdag."
+    ]
   },
   {
     "id": 825,
@@ -7074,7 +9307,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c35-1.png\" alt=\"Blått runt märke med röd kant och ett rött snedstreck\" decoding=\"async\"><div class=\"parking-plate\"><span>22–6</span></div></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c35-1.png\" alt=\"Blått runt märke med röd kant och ett rött snedstreck\" decoding=\"async\"><div class=\"parking-plate\"><span>22–6</span></div></div>",
+    "why": [
+      "Tidsperioden fortsätter efter midnatt.",
+      null,
+      "En tid utan parentes kan fortsätta efter midnatt."
+    ]
   },
   {
     "id": 826,
@@ -7099,7 +9337,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c36-1.png\" alt=\"Blått runt märke med röd kant, rött snedstreck och ett vitt lodrätt streck\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c36-1.png\" alt=\"Blått runt märke med röd kant, rött snedstreck och ett vitt lodrätt streck\" decoding=\"async\"></div>",
+    "why": [
+      "Märket gäller datum, inte husnummer.",
+      "Udda datum ger förbud.",
+      null
+    ]
   },
   {
     "id": 827,
@@ -7124,7 +9367,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c37-1.png\" alt=\"Blått runt märke med röd kant, rött snedstreck och två vita lodräta streck\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c37-1.png\" alt=\"Blått runt märke med röd kant, rött snedstreck och två vita lodräta streck\" decoding=\"async\"></div>",
+    "why": [
+      null,
+      "Märket gäller datum, inte husnummer.",
+      "Jämnt datum ger förbud."
+    ]
   },
   {
     "id": 828,
@@ -7149,7 +9397,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c38-1.png\" alt=\"Blått runt märke med röd kant, rött snedstreck och vita tecken I och II\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c38-1.png\" alt=\"Blått runt märke med röd kant, rött snedstreck och vita tecken I och II\" decoding=\"async\"></div>",
+    "why": [
+      "Den 16:e är jämnt datum.",
+      null,
+      "Datumparkering gäller bara en sida."
+    ]
   },
   {
     "id": 829,
@@ -7174,7 +9427,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c38-1.png\" alt=\"Blått runt märke med röd kant, rött snedstreck och vita tecken I och II\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c38-1.png\" alt=\"Blått runt märke med röd kant, rött snedstreck och vita tecken I och II\" decoding=\"async\"></div>",
+    "why": [
+      "Datumet ändras vid midnatt.",
+      "Det finns ingen 08.00-regel här.",
+      null
+    ]
   },
   {
     "id": 830,
@@ -7199,7 +9457,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c35-1.png\" alt=\"Blått runt märke med röd kant och ett rött snedstreck\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t11-8.png\" alt=\"Gul tilläggstavla med röd kant och svart pil nedåt\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c35-1.png\" alt=\"Blått runt märke med röd kant och ett rött snedstreck\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t11-8.png\" alt=\"Gul tilläggstavla med röd kant och svart pil nedåt\" decoding=\"async\"></div>",
+    "why": [
+      null,
+      "Förbudet börjar inte här – pilen nedåt visar var det slutar.",
+      "Pilen visar en sträcka, inte bara platsen under märket."
+    ]
   },
   {
     "id": 831,
@@ -7228,7 +9491,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c35-1.png\" alt=\"Blått runt märke med röd kant och ett rött snedstreck\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t11-7.png\" alt=\"Gul tilläggstavla med röd kant och svarta pilar uppåt och nedåt\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c35-1.png\" alt=\"Blått runt märke med röd kant och ett rött snedstreck\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t11-7.png\" alt=\"Gul tilläggstavla med röd kant och svarta pilar uppåt och nedåt\" decoding=\"async\"></div>",
+    "why": [
+      "Märket gäller bara den sida där det är uppsatt.",
+      null,
+      "Pilarna visar utsträckning."
+    ]
   },
   {
     "id": 832,
@@ -7253,7 +9521,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t11-5.png\" alt=\"Vit tilläggstavla med svart pil åt höger\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t11-5.png\" alt=\"Vit tilläggstavla med svart pil åt höger\" decoding=\"async\"></div>",
+    "why": [
+      "Pilen är inte ett påbud om färdriktning.",
+      "Pilen gäller inte bilens riktning.",
+      null
+    ]
   },
   {
     "id": 833,
@@ -7278,7 +9551,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e20-1.png\" alt=\"Gult områdesmärke med infogat parkeringsförbud\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e20-1.png\" alt=\"Gult områdesmärke med infogat parkeringsförbud\" decoding=\"async\"></div>",
+    "why": [
+      null,
+      "En korsning avslutar inte området.",
+      "Förbudet behöver inte upprepas."
+    ]
   },
   {
     "id": 834,
@@ -7301,7 +9579,12 @@ const QUESTIONS = [
         "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/trafikregler/Generella-trafikregler/Stanna-och-parkera/"
       }
     ],
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-11",
+    "why": [
+      "Parkering kan ske med föraren kvar.",
+      null,
+      "Det finns ingen femminutersregel."
+    ]
   },
   {
     "id": 835,
@@ -7329,7 +9612,12 @@ const QUESTIONS = [
         "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
       }
     ],
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-11",
+    "why": [
+      "På- och avstigning är inte parkering.",
+      "Motorn avgör inte.",
+      null
+    ]
   },
   {
     "id": 836,
@@ -7354,7 +9642,12 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c39-1.png\" alt=\"Blått runt märke med röd kant och rött kryss\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c39-1.png\" alt=\"Blått runt märke med röd kant och rött kryss\" decoding=\"async\"></div>",
+    "why": [
+      null,
+      "Närhet till fordonet ger inget undantag.",
+      "Kort tid ger inget undantag."
+    ]
   },
   {
     "id": 837,
@@ -7377,7 +9670,12 @@ const QUESTIONS = [
         "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
       }
     ],
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-11",
+    "why": [
+      "Inget hjul får stå utanför.",
+      null,
+      "Betalning ändrar inte placeringskravet."
+    ]
   },
   {
     "id": 838,
@@ -7400,7 +9698,12 @@ const QUESTIONS = [
         "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
       }
     ],
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-11",
+    "why": [
+      "Betalning ger inte rätt att hindra andra.",
+      "Telefonnummer ger inte rätt att hindra andra.",
+      null
+    ]
   },
   {
     "id": 839,
@@ -7424,6 +9727,11 @@ const QUESTIONS = [
       }
     ],
     "checkedAt": "2026-12-11",
-    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-1.png\" alt=\"Gult märke med texten Lastplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>"
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-1.png\" alt=\"Gult märke med texten Lastplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>",
+    "why": [
+      null,
+      "Lastplats kräver inte lastbil.",
+      "Lastplats kräver inte yrkesförare."
+    ]
   }
 ];

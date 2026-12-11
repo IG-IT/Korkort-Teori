@@ -326,6 +326,7 @@ function quiz() {
       ${exam && s.index > 0 ? '<button onclick="prev()">← Föregående</button>' : ''}
       ${exam ? `<button onclick="flag()">${s.flags.includes(q.id) ? '⚑ Markerad' : '⚐ Markera'}</button>` : ''}
       <button onclick="favorite(${q.id})">${state.favorites.includes(q.id) ? '★ Sparad' : '☆ Spara'}</button>
+      <button onclick="report(${q.id})">Rapportera fel</button>
     </div>
     ${exam ? overview(s) : ''}
     <div class="row">
@@ -336,10 +337,65 @@ function quiz() {
     // fyll i efter rendering så att skärmläsare läser upp resultatet
     requestAnimationFrame(() => {
       const fb = document.getElementById('feedback');
-      if (fb) fb.innerHTML = `<p><strong>${a === q.answer ? 'Rätt!' : 'Bra att öva på.'}</strong> ${q.explanation}</p>${questionSources(q)}`;
+      if (fb) fb.innerHTML = `${a === q.answer ? `<p><strong>Rätt!</strong></p>` : whyWrong(q, a)}<p class="rule"><strong>Regeln:</strong> ${q.explanation}</p>${questionSources(q)}`;
       app.querySelector('button.primary')?.focus({ preventScroll: true });
     });
   }
+}
+
+// Kort förklaring till varför det valda svaret är fel
+function whyWrong(q, a, compact) {
+  const note = Array.isArray(q.why) ? q.why[a] : null;
+  if (!note) return compact ? '' : '<p><strong>Inte rätt den här gången.</strong></p>';
+  return `<p class="why">${compact ? '' : '<strong>Inte rätt.</strong> '}<span>Därför stämmer inte ”${q.options[a]}”:</span> ${note}</p>`;
+}
+
+// ---------- rapportera fel ----------
+const REPORT_REPO = 'https://github.com/IG-IT/Korkort-Teori';
+const REPORT_REASONS = ['Fel svar markerat som rätt', 'Otydlig eller tvetydig formulering', 'Bilden stämmer inte med frågan', 'Regeln är inaktuell', 'Stavfel eller språkfel', 'Annat'];
+function reportText(q, reason, note, chosen, reveal) {
+  const s = state.session;
+  const lines = [`Fråga ${q.id} (${q.category}${q.topic ? ' / ' + q.topic : ''})`, `Fråga: ${q.question}`, 'Svarsalternativ:',
+    ...q.options.map((o, i) => `  ${i + 1}. ${o}${reveal && i === q.answer ? '  [markerat rätt]' : ''}${i === chosen ? '  [mitt svar]' : ''}`),
+    `Problem: ${reason}`];
+  if (note) lines.push(`Kommentar: ${note}`);
+  lines.push(`Läge: ${s ? s.mode : 'Genomgång'} · Behörighet: ${state.licenses.join('+')} · ${day()}`);
+  return lines.join('\n');
+}
+function report(id, chosen, reveal) {
+  const q = bank.get(id), d = document.getElementById('dialog');
+  if (!q) return;
+  const s = state.session;
+  if (chosen === undefined && s && s.ids[s.index] === id) chosen = s.answers[id];
+  // Under övningsprovet avslöjas inte rätt svar i rapporten
+  if (reveal === undefined) reveal = !(s && s.mode === 'Prov');
+  if (!d) return console.log(reportText(q, REPORT_REASONS[0], '', chosen, reveal));
+  d.innerHTML = `<div class="dlg report" role="dialog" aria-modal="true" aria-labelledby="rtitle">
+    <h2 id="rtitle">Rapportera fel · fråga ${q.id}</h2>
+    <label>Vad är fel?<select id="r-reason">${REPORT_REASONS.map(r => `<option>${esc(r)}</option>`).join('')}</select></label>
+    <label>Kommentar (valfritt)<textarea id="r-note" rows="3" maxlength="600" placeholder="Beskriv gärna vad som borde stå i stället och var regeln finns."></textarea></label>
+    <small>Rapporten innehåller frågans nummer och text, ditt svar och din kommentar – inga personuppgifter.</small>
+    <div class="row"><button class="primary" data-send>Skicka via GitHub</button><button data-copy>Kopiera text</button><button data-cancel>Avbryt</button></div></div>`;
+  d.hidden = false;
+  const back = document.activeElement;
+  const text = () => reportText(q, d.querySelector('#r-reason').value, d.querySelector('#r-note').value.trim(), chosen, reveal);
+  const close = () => { d.hidden = true; d.innerHTML = ''; document.removeEventListener('keydown', key, true); back?.focus?.({ preventScroll: true }); };
+  const key = e => { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close(); } };
+  document.addEventListener('keydown', key, true);
+  d.onclick = e => { if (e.target === d) close(); };
+  d.querySelector('[data-cancel]').onclick = close;
+  d.querySelector('[data-send]').onclick = () => {
+    const url = `${REPORT_REPO}/issues/new?title=${encodeURIComponent(`Fel i fråga ${q.id}: ${d.querySelector('#r-reason').value}`)}&body=${encodeURIComponent(text())}`;
+    window.open(url, '_blank', 'noopener');
+    close(); toast('Tack! Rapporten öppnas på GitHub.');
+  };
+  d.querySelector('[data-copy]').onclick = () => {
+    const t = text();
+    (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject())
+      .then(() => { close(); toast(`Rapporten för fråga ${q.id} är kopierad.`); })
+      .catch(() => { const n = d.querySelector('#r-note'); n.value = t; n.select(); toast('Markera och kopiera texten manuellt.'); });
+  };
+  d.querySelector('#r-reason').focus();
 }
 
 function overview(s) {
@@ -411,7 +467,8 @@ function finish() {
     return `<section class="panel review"><strong>${q.question}</strong>${s.unscored.includes(id) ? ' <small>(räknas inte)</small>' : ''}
       ${q.image ? `<div class="illustration">${q.image}</div>` : ''}
       <p class="your">${a === undefined ? 'Obesvarad' : `Ditt svar: ${q.options[a]}`}</p>
-      <p class="right">Rätt svar: ${q.options[q.answer]}</p><p>${q.explanation}</p>${questionSources(q)}</section>`;
+      <p class="right">Rätt svar: ${q.options[q.answer]}</p>${a === undefined ? '' : whyWrong(q, a, true)}<p class="rule"><strong>Regeln:</strong> ${q.explanation}</p>${questionSources(q)}
+      <button class="link" onclick="report(${id}, ${a === undefined ? 'undefined' : a}, true)">Rapportera fel i fråga ${id}</button></section>`;
   }).join('');
   app.innerHTML = `<section class="panel"><h2>${exam && right < EXAM.pass ? 'Provet är klart' : 'Bra jobbat!'}</h2>
     <p class="big">${right} / ${scored.length} rätt</p><p>${verdict} · ${duration(s.seconds)}</p>

@@ -1,5 +1,5 @@
 // Höj versionen vid varje publicering – annars ser användarna inte ändringarna.
-const CACHE = 'korkort-v10';
+const CACHE = 'korkort-v11';
 const FILES = [
   './',
   './index.html',

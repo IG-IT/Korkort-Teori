@@ -62,3 +62,10 @@ Vid uppgradering behålls historik på samma webbursprung; ett pågående pass m
 - MC-regler kontrollerade mot Transportstyrelsen: mönsterdjup 1 mm, inget vinterdäckskrav, besiktning 48/24 månader, en passagerare på avsedd plats, förare minst 18 år för passagerare, huvudskydd för barn under 7 år, släp max 125 cm brett.
 - Övningsprov per behörighet (70 frågor, 50 min, 52 av 65 – samma format som Trafikverkets prov för A och B). Historik och "Redo för provet?" visas per behörighet.
 - Dagens träning, ämnen, bildfrågor, repetition och statistik använder bara frågor för valda behörigheter.
+
+## Granskning och förklaringar – december 2026
+- Alla 445 frågor har gåtts igenom (2026-12-11): svar, formuleringar, aktualitet och att bild och text hör ihop. Rättade: 2 (väjningsplikt), 268 (gul sicksacklinje), 295 och 297 (däck), 418 och 421 (Återvändsväg), 420 och 475 (mötesplats: parkeringsförbud, inte stoppförbud), 454 (omkörning till höger, tvetydigt alternativ borttaget), 414 och 449 (släp 80 km/h, 40 km/h för vissa obromsade släp), 618 (kunskapsprovet gäller ett år). Ändrade frågor har `sources` och `checkedAt`.
+- Varje fråga har fältet `why`: en kort förklaring per felaktigt alternativ (`null` för rätt svar). Efter ett felsvar visas varför det valda svaret är fel och regeln. I övningsprovet visas det först i resultatgenomgången.
+- Knappen **Rapportera fel** finns vid varje fråga och i genomgången av fel. Rapporten innehåller frågans nummer, text, alternativ och ditt svar och öppnas som ett ärende på GitHub eller kopieras. Under övningsprovet avslöjar rapporten inte rätt svar.
+- Granskningen är redaktionell, inte en myndighetsgranskning. Kontrollera regeländringar före publicering.
+- Kontroller: `node --test tests/`.
