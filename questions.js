@@ -2154,7 +2154,7 @@ const QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Stopplikt kräver fullständigt stopp.",
-    "image": "<svg viewBox=\"0 0 240 170\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Illustrerat vägmärke\"><polygon points=\"90,15 150,15 190,55 190,115 150,155 90,155 50,115 50,55\" fill=\"#c82932\" stroke=\"white\" stroke-width=\"5\"/><text x=\"120\" y=\"94\" fill=\"white\" font-size=\"35\" text-anchor=\"middle\" font-weight=\"bold\">STOP</text></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/b2-1.png\" alt=\"Åttakantigt rött märke med texten STOP\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2171,7 +2171,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Du ska lämna företräde.",
-    "image": "<svg viewBox=\"0 0 240 170\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Illustrerat vägmärke\"><polygon points=\"40,24 200,24 120,155\" fill=\"#ffda38\" stroke=\"#c82932\" stroke-width=\"14\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/b1-1.png\" alt=\"Nedåtvänd gul triangel med röd kant\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2188,7 +2188,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Märket anger huvudled.",
-    "image": "<svg viewBox=\"0 0 240 170\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Illustrerat vägmärke\"><polygon points=\"120,12 195,85 120,158 45,85\" fill=\"white\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"120,25 181,85 120,145 59,85\" fill=\"#ffda38\" stroke=\"#333\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/b4-1.png\" alt=\"Gul romb med vit och svart kant\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2205,7 +2205,7 @@ const QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Hastigheten får inte överstiga 50 km/h.",
-    "image": "<svg viewBox=\"0 0 240 170\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Illustrerat vägmärke\"><circle cx=\"120\" cy=\"85\" r=\"68\" fill=\"#ffda38\" stroke=\"#c82932\" stroke-width=\"12\"/><text x=\"120\" y=\"105\" font-size=\"57\" text-anchor=\"middle\" fill=\"#111\">50</text></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/c31-5.png\" alt=\"Runt gult märke med röd kant och talet 50\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2222,7 +2222,7 @@ const QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Märket anger förbud mot infart med fordon.",
-    "image": "<svg viewBox=\"0 0 240 170\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Illustrerat vägmärke\"><circle cx=\"120\" cy=\"85\" r=\"68\" fill=\"#c82932\"/><rect x=\"65\" y=\"70\" width=\"110\" height=\"30\" fill=\"#ffda38\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/c1-1.png\" alt=\"Rött runt märke med gult vågrätt streck\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2239,7 +2239,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Märket förbjuder parkering men inte allt stannande.",
-    "image": "<svg viewBox=\"0 0 240 170\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Illustrerat vägmärke\"><circle cx=\"120\" cy=\"85\" r=\"68\" fill=\"#174b9b\" stroke=\"#c82932\" stroke-width=\"12\"/><path d=\"M72 37L168 133\" stroke=\"#c82932\" stroke-width=\"12\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/c35-1.png\" alt=\"Blått runt märke med röd kant och ett rött snedstreck\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2256,7 +2256,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Märket förbjuder både stannande och parkering, med lagstadgade undantag.",
-    "image": "<svg viewBox=\"0 0 240 170\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Illustrerat vägmärke\"><circle cx=\"120\" cy=\"85\" r=\"68\" fill=\"#174b9b\" stroke=\"#c82932\" stroke-width=\"12\"/><path d=\"M72 37L168 133 M168 37L72 133\" stroke=\"#c82932\" stroke-width=\"12\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/c39-1.png\" alt=\"Blått runt märke med röd kant och rött kryss\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2273,7 +2273,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Följ den påbjudna färdriktningen.",
-    "image": "<svg viewBox=\"0 0 240 170\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Illustrerat vägmärke\"><circle cx=\"120\" cy=\"85\" r=\"68\" fill=\"#174b9b\"/><path d=\"M65 85H169 M130 46L169 85 130 124\" fill=\"none\" stroke=\"white\" stroke-width=\"15\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/d1-2.png\" alt=\"Blått runt märke med vit pil åt höger\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2290,7 +2290,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Varning för slirig väg. Anpassa farten.",
-    "image": "<svg viewBox=\"0 0 240 170\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Illustrerat vägmärke\"><polygon points=\"120,12 205,155 35,155\" fill=\"#ffda38\" stroke=\"#c82932\" stroke-width=\"12\" stroke-linejoin=\"round\"/><rect x=\"95\" y=\"65\" width=\"50\" height=\"28\" rx=\"6\" fill=\"#222\"/><path d=\"M100 94Q75 108 100 120T90 140 M138 94Q115 108 140 120T130 140\" stroke=\"#222\" stroke-width=\"5\" fill=\"none\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/a10-1.png\" alt=\"Triangulärt märke med en bil och slingrande spår\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2307,7 +2307,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Högerregeln innebär att A lämnar företräde åt B.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schematisk korsning med bilar och färdriktning\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><g transform=\"translate(137 168) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -16L-6 -5H6Z\" fill=\"white\"/><text x=\"0\" y=\"12\" font-size=\"12\" fill=\"white\" text-anchor=\"middle\">A</text></g><g transform=\"translate(208 83) rotate(-90)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#b33a32\" stroke=\"white\"/><path d=\"M0 -16L-6 -5H6Z\" fill=\"white\"/><text x=\"0\" y=\"12\" font-size=\"12\" fill=\"white\" text-anchor=\"middle\">B</text></g></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Schematisk korsning med bilar och färdriktning\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 168) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><g transform=\"translate(208 83) rotate(-90)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#b33a32\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"173.0\" fill=\"white\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><text x=\"208\" y=\"88.0\" fill=\"white\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>",
     "licenses": [
       "A",
       "B"
@@ -2324,7 +2324,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "B har A till höger och ska lämna företräde.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schematisk korsning med bilar och färdriktning\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><g transform=\"translate(137 168) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -16L-6 -5H6Z\" fill=\"white\"/><text x=\"0\" y=\"12\" font-size=\"12\" fill=\"white\" text-anchor=\"middle\">A</text></g><g transform=\"translate(32 117) rotate(90)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#b33a32\" stroke=\"white\"/><path d=\"M0 -16L-6 -5H6Z\" fill=\"white\"/><text x=\"0\" y=\"12\" font-size=\"12\" fill=\"white\" text-anchor=\"middle\">B</text></g></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Schematisk korsning med bilar och färdriktning\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 168) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><g transform=\"translate(32 117) rotate(90)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#b33a32\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"173.0\" fill=\"white\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><text x=\"32\" y=\"122.0\" fill=\"white\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>",
     "licenses": [
       "A",
       "B"
@@ -2341,7 +2341,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Vid vänstersväng får du inte hindra mötande trafik.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schematisk korsning med bilar och färdriktning\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><g transform=\"translate(137 168) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -16L-6 -5H6Z\" fill=\"white\"/><text x=\"0\" y=\"12\" font-size=\"12\" fill=\"white\" text-anchor=\"middle\">A</text></g><g transform=\"translate(103 32) rotate(180)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#b33a32\" stroke=\"white\"/><path d=\"M0 -16L-6 -5H6Z\" fill=\"white\"/><text x=\"0\" y=\"12\" font-size=\"12\" fill=\"white\" text-anchor=\"middle\">B</text></g><path d=\"M137 140V108Q137 92 110 92H65\" stroke=\"#92d9ff\" stroke-width=\"4\" fill=\"none\"/></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Schematisk korsning med bilar och färdriktning\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 168) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><g transform=\"translate(103 32) rotate(180)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#b33a32\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><path d=\"M137 140V108Q137 92 110 92H65\" stroke=\"#92d9ff\" stroke-width=\"4\" fill=\"none\" /><text x=\"137\" y=\"173.0\" fill=\"white\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><text x=\"103\" y=\"37.0\" fill=\"white\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>",
     "licenses": [
       "A",
       "B"
@@ -2358,7 +2358,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Stanna före stopplinjen.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schematisk korsning med bilar och färdriktning\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><g transform=\"translate(137 175) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -16L-6 -5H6Z\" fill=\"white\"/><text x=\"0\" y=\"12\" font-size=\"12\" fill=\"white\" text-anchor=\"middle\">A</text></g><path d=\"M121 145H155\" stroke=\"white\" stroke-width=\"5\"/><polygon points=\"175,145 187,145 195,153 195,165 187,173 175,173 167,165 167,153\" fill=\"#c82932\"/><text x=\"181\" y=\"162\" fill=\"white\" font-size=\"7\" text-anchor=\"middle\">STOP</text></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Schematisk korsning med bilar och färdriktning\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 175) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><path d=\"M121 145H155\" stroke=\"white\" stroke-width=\"5\" /><image href=\"assets/road-signs/b2-1.png\" x=\"166.0\" y=\"144.0\" width=\"30.0\" height=\"30.0\" /><text x=\"137\" y=\"180.0\" fill=\"white\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text></svg>",
     "licenses": [
       "A",
       "B"
@@ -2375,7 +2375,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Varning för vägkorsning. Om inget annat anges gäller högerregeln i korsningen.",
-    "image": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Varningsmärke med svart kors\"><path d=\"M100 8 L192 168 H8 Z\" fill=\"#c8102e\" stroke=\"#c8102e\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M100 40 L165 153 H35 Z\" fill=\"#ffd200\"/><rect x=\"92\" y=\"70\" width=\"16\" height=\"74\" fill=\"#111\"/><rect x=\"66\" y=\"98\" width=\"68\" height=\"16\" fill=\"#111\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/a28-1.png\" alt=\"Varningsmärke med svart kors\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2392,7 +2392,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Varning för trafiksignal. Var beredd på att signalen kan visa rött.",
-    "image": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Varningsmärke med trafikljus\"><path d=\"M100 8 L192 168 H8 Z\" fill=\"#c8102e\" stroke=\"#c8102e\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M100 40 L165 153 H35 Z\" fill=\"#ffd200\"/><rect x=\"86\" y=\"66\" width=\"28\" height=\"82\" rx=\"8\" fill=\"#111\"/><circle cx=\"100\" cy=\"81\" r=\"9\" fill=\"#e53935\"/><circle cx=\"100\" cy=\"107\" r=\"9\" fill=\"#ffb300\"/><circle cx=\"100\" cy=\"133\" r=\"9\" fill=\"#43a047\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/a22-1.png\" alt=\"Varningsmärke med trafikljus\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2409,7 +2409,7 @@ const QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Varning för annan fara. En tilläggstavla anger ofta vilken fara det gäller.",
-    "image": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Varningsmärke med utropstecken\"><path d=\"M100 8 L192 168 H8 Z\" fill=\"#c8102e\" stroke=\"#c8102e\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M100 40 L165 153 H35 Z\" fill=\"#ffd200\"/><rect x=\"92\" y=\"66\" width=\"16\" height=\"54\" rx=\"7\" fill=\"#111\"/><circle cx=\"100\" cy=\"137\" r=\"9\" fill=\"#111\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/a40-1.png\" alt=\"Varningsmärke med utropstecken\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2426,7 +2426,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Varning för farlig kurva. Sänk farten före kurvan.",
-    "image": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Varningsmärke med böjd pil åt höger\"><path d=\"M100 8 L192 168 H8 Z\" fill=\"#c8102e\" stroke=\"#c8102e\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M100 40 L165 153 H35 Z\" fill=\"#ffd200\"/><path d=\"M84 150 L84 110 Q84 84 112 82\" stroke=\"#111\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"136.0,82.0 110.0,100.2 110.0,63.8\" fill=\"#111\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/a1-2.png\" alt=\"Varningsmärke med böjd pil åt höger\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2443,7 +2443,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Varning för älg. Risken är störst i gryning och skymning – sänk farten och var beredd att stanna.",
-    "image": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Varningsmärke med älg\"><path d=\"M100 8 L192 168 H8 Z\" fill=\"#c8102e\" stroke=\"#c8102e\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M100 40 L165 153 H35 Z\" fill=\"#ffd200\"/><g fill=\"#111\"><path d=\"M72 102 Q70 92 82 90 L120 90 Q132 90 134 100 L134 112 Q132 120 124 120 L80 120 Q72 118 72 110 Z\"/><rect x=\"78\" y=\"116\" width=\"6\" height=\"32\" rx=\"2\"/><rect x=\"88\" y=\"116\" width=\"6\" height=\"32\" rx=\"2\"/><rect x=\"118\" y=\"116\" width=\"6\" height=\"32\" rx=\"2\"/><rect x=\"127\" y=\"114\" width=\"6\" height=\"34\" rx=\"2\"/><path d=\"M80 96 L66 80 L58 84 Q52 86 54 92 L62 96 L74 104 Z\"/><path d=\"M54 90 Q50 100 56 104 L62 98 Z\"/><path d=\"M68 80 L60 64 M68 80 L74 64 M68 80 L80 70 M66 80 L52 70\" stroke=\"#111\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/a19-1.png\" alt=\"Varningsmärke med älg\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2460,7 +2460,7 @@ const QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Varning för barn. Barn kan röra sig oförutsägbart – sänk farten.",
-    "image": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Varningsmärke med två barn\"><path d=\"M100 8 L192 168 H8 Z\" fill=\"#c8102e\" stroke=\"#c8102e\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M100 40 L165 153 H35 Z\" fill=\"#ffd200\"/><circle cx=\"88\" cy=\"94.0\" r=\"7.0\" fill=\"#111\"/><path d=\"M88 102.0 L88 124.0 M88 124.0 L79.0 150 M88 124.0 L98.0 150 M88 106.0 L78.0 120.0 M88 106.0 L99.0 118.0\" stroke=\"#111\" stroke-width=\"6.0\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"118\" cy=\"108.0\" r=\"5.25\" fill=\"#111\"/><path d=\"M118 114.0 L118 130.5 M118 130.5 L111.25 150 M118 130.5 L125.5 150 M118 117.0 L110.5 127.5 M118 117.0 L126.25 126.0\" stroke=\"#111\" stroke-width=\"4.5\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/a15-1.png\" alt=\"Varningsmärke med två barn\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2477,7 +2477,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Varning för övergångsställe. Var beredd att lämna gående företräde.",
-    "image": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Varningsmärke med gående på övergångsställe\"><path d=\"M100 8 L192 168 H8 Z\" fill=\"#c8102e\" stroke=\"#c8102e\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M100 40 L165 153 H35 Z\" fill=\"#ffd200\"/><circle cx=\"100\" cy=\"77.19999999999999\" r=\"7.3500000000000005\" fill=\"#111\"/><path d=\"M100 85.6 L100 108.7 M100 108.7 L90.55 136 M100 108.7 L110.5 136 M100 89.8 L89.5 104.5 M100 89.8 L111.55 102.4\" stroke=\"#111\" stroke-width=\"6.300000000000001\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"60\" y=\"140\" width=\"9\" height=\"8\" fill=\"#111\"/><rect x=\"75\" y=\"140\" width=\"9\" height=\"8\" fill=\"#111\"/><rect x=\"90\" y=\"140\" width=\"9\" height=\"8\" fill=\"#111\"/><rect x=\"105\" y=\"140\" width=\"9\" height=\"8\" fill=\"#111\"/><rect x=\"120\" y=\"140\" width=\"9\" height=\"8\" fill=\"#111\"/><rect x=\"135\" y=\"140\" width=\"9\" height=\"8\" fill=\"#111\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/a13-1.png\" alt=\"Varningsmärke med gående på övergångsställe\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2494,7 +2494,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Varning för cyklande och mopedförare som kan korsa eller färdas på vägen.",
-    "image": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Varningsmärke med cykel\"><path d=\"M100 8 L192 168 H8 Z\" fill=\"#c8102e\" stroke=\"#c8102e\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M100 40 L165 153 H35 Z\" fill=\"#ffd200\"/><g fill=\"none\" stroke=\"#111\" stroke-width=\"4.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"77.2\" cy=\"128\" r=\"13.299999999999999\"/><circle cx=\"122.8\" cy=\"128\" r=\"13.299999999999999\"/><path d=\"M77.2 128 L94.3 107.1 L115.2 107.1 L122.8 128 M77.2 128 L101.9 128 L115.2 107.1 M90.5 101.4 L98.1 101.4 M113.3 99.5 L119.0 99.5\"/></g></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/a16-1.png\" alt=\"Varningsmärke med cykel\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2511,7 +2511,7 @@ const QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Varning för vägarbete. Personal och maskiner kan finnas på eller nära vägen.",
-    "image": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Varningsmärke med person som gräver\"><path d=\"M100 8 L192 168 H8 Z\" fill=\"#c8102e\" stroke=\"#c8102e\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M100 40 L165 153 H35 Z\" fill=\"#ffd200\"/><path d=\"M86 150 L94 124 L82 104 M94 124 L106 150 M82 104 L80 82 M82 96 L100 112 L112 132\" stroke=\"#111\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"80\" cy=\"72\" r=\"8\" fill=\"#111\"/><path d=\"M108 128 L124 142\" stroke=\"#111\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M112 150 Q132 128 152 150 Z\" fill=\"#111\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/a20-1.png\" alt=\"Varningsmärke med person som gräver\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2528,7 +2528,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Huvudleden upphör. Därefter gäller vanliga regler, t.ex. högerregeln, om inget annat är utmärkt.",
-    "image": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Gul romb med svarta diagonala streck\"><rect x=\"29\" y=\"29\" width=\"142\" height=\"142\" transform=\"rotate(45 100 100)\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"3\"/><rect x=\"47\" y=\"47\" width=\"106\" height=\"106\" transform=\"rotate(45 100 100)\" fill=\"#ffd200\"/><clipPath id=\"hc\"><rect x=\"47\" y=\"47\" width=\"106\" height=\"106\" transform=\"rotate(45 100 100)\"/></clipPath><g clip-path=\"url(#hc)\" stroke=\"#111\" stroke-width=\"7\"><line x1=\"6\" y1=\"170\" x2=\"146\" y2=\"30\"/><line x1=\"22\" y1=\"170\" x2=\"162\" y2=\"30\"/><line x1=\"38\" y1=\"170\" x2=\"178\" y2=\"30\"/><line x1=\"54\" y1=\"170\" x2=\"194\" y2=\"30\"/></g></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/b5-1.png\" alt=\"Gul romb med svarta diagonala streck\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2545,7 +2545,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Du får inte köra om motordrivna fordon med fler än två hjul. Cyklar och motorcyklar får köras om.",
-    "image": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Förbudsmärke med röd och svart bil\"><circle cx=\"100\" cy=\"100\" r=\"95\" fill=\"#c8102e\"/><circle cx=\"100\" cy=\"100\" r=\"76\" fill=\"#ffd200\"/><g transform=\"translate(100 100) scale(1.45) translate(-100 -100)\"><g fill=\"#c8102e\"><path d=\"M64 82 L88 82 L92 96 L60 96 Z\"/><rect x=\"56\" y=\"94\" width=\"40\" height=\"18\" rx=\"4\"/><rect x=\"59\" y=\"111\" width=\"8\" height=\"8\" rx=\"2\"/><rect x=\"85\" y=\"111\" width=\"8\" height=\"8\" rx=\"2\"/></g><g fill=\"#111\"><path d=\"M112 82 L136 82 L140 96 L108 96 Z\"/><rect x=\"104\" y=\"94\" width=\"40\" height=\"18\" rx=\"4\"/><rect x=\"107\" y=\"111\" width=\"8\" height=\"8\" rx=\"2\"/><rect x=\"133\" y=\"111\" width=\"8\" height=\"8\" rx=\"2\"/></g></g></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/c27-1.png\" alt=\"Förbudsmärke med röd och svart bil\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2562,7 +2562,7 @@ const QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Märket förbjuder vänstersväng i korsningen.",
-    "image": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Förbudsmärke med vänsterpil och röd snedstreck\"><circle cx=\"100\" cy=\"100\" r=\"95\" fill=\"#c8102e\"/><circle cx=\"100\" cy=\"100\" r=\"76\" fill=\"#ffd200\"/><path d=\"M116 150 L116 104 Q116 82 94 82 L78 82\" stroke=\"#111\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"54.0,82.0 82.0,62.4 82.0,101.6\" fill=\"#111\"/><line x1=\"44\" y1=\"44\" x2=\"156\" y2=\"156\" stroke=\"#c8102e\" stroke-width=\"16\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/c25-1.png\" alt=\"Förbudsmärke med vänsterpil och röd snedstreck\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2579,7 +2579,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Märket förbjuder U-sväng.",
-    "image": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Förbudsmärke med U-formad pil och röd snedstreck\"><circle cx=\"100\" cy=\"100\" r=\"95\" fill=\"#c8102e\"/><circle cx=\"100\" cy=\"100\" r=\"76\" fill=\"#ffd200\"/><path d=\"M122 150 L122 94 Q122 64 98 64 Q74 64 74 94 L74 108\" stroke=\"#111\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"74.0,134.0 55.8,108.0 92.2,108.0\" fill=\"#111\"/><line x1=\"44\" y1=\"44\" x2=\"156\" y2=\"156\" stroke=\"#c8102e\" stroke-width=\"16\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/c26-1.png\" alt=\"Förbudsmärke med U-formad pil och röd snedstreck\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2596,7 +2596,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Hastighetsbegränsning: du får inte köra fortare än 30 km/h.",
-    "image": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Runt förbudsmärke med talet 30\"><circle cx=\"100\" cy=\"100\" r=\"95\" fill=\"#c8102e\"/><circle cx=\"100\" cy=\"100\" r=\"76\" fill=\"#ffd200\"/><text x=\"100\" y=\"124\" font-size=\"64\" font-family=\"Arial, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">30</text></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/c31-3.png\" alt=\"Runt förbudsmärke med talet 30\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2613,7 +2613,7 @@ const QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Personbil med släpvagn får köras i högst 80 km/h även om en högre hastighet är skyltad.",
-    "image": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Runt förbudsmärke med talet 90\"><circle cx=\"100\" cy=\"100\" r=\"95\" fill=\"#c8102e\"/><circle cx=\"100\" cy=\"100\" r=\"76\" fill=\"#ffd200\"/><text x=\"100\" y=\"124\" font-size=\"64\" font-family=\"Arial, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\">90</text></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/c31-9.png\" alt=\"Runt förbudsmärke med talet 90\" decoding=\"async\">",
     "licenses": [
       "B"
     ]
@@ -2629,7 +2629,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Påbjuden cykelbana. Bilar får inte köra där.",
-    "image": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Blått runt märke med vit cykel\"><circle cx=\"100\" cy=\"100\" r=\"95\" fill=\"#1a4fa0\"/><circle cx=\"100\" cy=\"100\" r=\"90\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"5.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"72.4\" cy=\"118\" r=\"16.099999999999998\"/><circle cx=\"127.6\" cy=\"118\" r=\"16.099999999999998\"/><path d=\"M72.4 118 L93.1 92.7 L118.4 92.7 L127.6 118 M72.4 118 L102.3 118 L118.4 92.7 M88.5 85.80000000000001 L97.7 85.80000000000001 M116.1 83.5 L123.0 83.5\"/></g></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/d4-1.png\" alt=\"Blått runt märke med vit cykel\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2646,7 +2646,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Påbjuden gångbana – avsedd för gående.",
-    "image": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Blått runt märke med vit gående\"><circle cx=\"100\" cy=\"100\" r=\"95\" fill=\"#1a4fa0\"/><circle cx=\"100\" cy=\"100\" r=\"90\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"68.8\" r=\"10.15\" fill=\"#fff\"/><path d=\"M100 80.4 L100 112.30000000000001 M100 112.30000000000001 L86.95 150 M100 112.30000000000001 L114.5 150 M100 86.2 L85.5 106.5 M100 86.2 L115.95 103.6\" stroke=\"#fff\" stroke-width=\"8.7\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/d5-1.png\" alt=\"Blått runt märke med vit gående\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2663,7 +2663,7 @@ const QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Påbjuden passage: du ska passera på höger sida om märket, t.ex. vid en refug.",
-    "image": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Blått runt märke med vit pil snett nedåt höger\"><circle cx=\"100\" cy=\"100\" r=\"95\" fill=\"#1a4fa0\"/><circle cx=\"100\" cy=\"100\" r=\"90\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\"/><path d=\"M64 64 L124 124\" stroke=\"#fff\" stroke-width=\"18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"146.0,146.0 97.9,137.5 137.5,97.9\" fill=\"#fff\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/d2-1.png\" alt=\"Blått runt märke med vit pil snett nedåt höger\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2680,7 +2680,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Cirkulationsplats. Trafiken går moturs runt mittön. Väjningsplikt anges oftast med ett eget märke.",
-    "image": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Blått runt märke med tre vita pilar i en cirkel\"><circle cx=\"100\" cy=\"100\" r=\"95\" fill=\"#1a4fa0\"/><circle cx=\"100\" cy=\"100\" r=\"90\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\"/><path d=\"M100.0 146.0 A46 46 0 0 0 145.8 96.0\" stroke=\"#fff\" stroke-width=\"13\" fill=\"none\"/><polygon points=\"142.7,82.8 164.6,109.0 125.6,112.4\" fill=\"#fff\"/><path d=\"M60.2 77.0 A46 46 0 0 0 80.6 141.7\" stroke=\"#fff\" stroke-width=\"13\" fill=\"none\"/><polygon points=\"93.6,145.6 59.9,151.5 76.5,116.0\" fill=\"#fff\"/><path d=\"M139.8 77.0 A46 46 0 0 0 73.6 62.3\" stroke=\"#fff\" stroke-width=\"13\" fill=\"none\"/><polygon points=\"63.8,71.7 75.4,39.6 97.9,71.7\" fill=\"#fff\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/d3-1.png\" alt=\"Blått runt märke med tre vita pilar i en cirkel\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2697,7 +2697,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Anvisningsmärke för parkering. Tilläggstavlor kan ange tider och villkor.",
-    "image": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Blå skylt med vitt P\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"192\" rx=\"14\" fill=\"#1a4fa0\" stroke=\"#fff\" stroke-width=\"5\"/><text x=\"100\" y=\"150\" font-size=\"140\" font-family=\"Arial, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">P</text></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blå skylt med vitt P\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2714,7 +2714,7 @@ const QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Mötesplats. Den får inte användas för att stanna eller parkera.",
-    "image": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Blå skylt med vitt M\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"192\" rx=\"14\" fill=\"#1a4fa0\" stroke=\"#fff\" stroke-width=\"5\"/><text x=\"100\" y=\"150\" font-size=\"140\" font-family=\"Arial, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">M</text></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/e18-1.png\" alt=\"Blå skylt med vitt M\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2731,7 +2731,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Återvändsgata – vägen har ingen genomfart.",
-    "image": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Blå skylt med vit stapel och rött tvärstreck\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"192\" rx=\"14\" fill=\"#1a4fa0\" stroke=\"#fff\" stroke-width=\"5\"/><rect x=\"86\" y=\"80\" width=\"28\" height=\"94\" fill=\"#fff\"/><rect x=\"46\" y=\"44\" width=\"108\" height=\"30\" fill=\"#c8102e\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/e17-1.png\" alt=\"Blå skylt med vit stapel och rött tvärstreck\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2748,7 +2748,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Enkelriktad trafik i pilens riktning.",
-    "image": "<svg viewBox=\"0 0 220 120\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Blå avlång skylt med vit pil\"><rect x=\"4\" y=\"4\" width=\"212\" height=\"112\" rx=\"14\" fill=\"#1a4fa0\" stroke=\"#fff\" stroke-width=\"5\"/><path d=\"M30 60 L140 60\" stroke=\"#fff\" stroke-width=\"22\"/><polygon points=\"186.0,60.0 134.0,96.4 134.0,23.6\" fill=\"#fff\"/></svg>",
+    "image": "<img class=\"road-sign\" src=\"assets/road-signs/e16-1.png\" alt=\"Blå avlång skylt med vit pil\" decoding=\"async\">",
     "licenses": [
       "A",
       "B"
@@ -2877,7 +2877,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Huvudled går före högerregeln. B har väjningsplikt.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Korsning där A kör på huvudled och B kommer från höger med väjningsplikt\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><rect x=\"163\" y=\"151\" width=\"18\" height=\"18\" transform=\"rotate(45 172 160)\" fill=\"#ffd200\" stroke=\"white\" stroke-width=\"3\"/><path d=\"M192 40 H218 L205 63 Z\" fill=\"#ffd200\" stroke=\"#c8102e\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text><g transform=\"translate(205 83) rotate(-90)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#c62828\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"205\" y=\"88\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">B</text></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Korsning där A kör på huvudled och B kommer från höger med väjningsplikt\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><image href=\"assets/road-signs/b4-1.png\" x=\"157\" y=\"145\" width=\"30\" height=\"30\" /><image href=\"assets/road-signs/b1-1.png\" x=\"190.0\" y=\"38.0\" width=\"30.0\" height=\"27.0\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(205 83) rotate(-90)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"205\" y=\"88\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>",
     "licenses": [
       "A",
       "B"
@@ -2894,7 +2894,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Väjningspliktsmärket gäller före högerregeln. A ska lämna företräde åt trafik från båda hållen.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Korsning där A har väjningsplikt och B kommer från vänster\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><path d=\"M159 142 H185 L172 165 Z\" fill=\"#ffd200\" stroke=\"#c8102e\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text><g transform=\"translate(35 117) rotate(90)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#c62828\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"35\" y=\"122\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">B</text></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Korsning där A har väjningsplikt och B kommer från vänster\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><image href=\"assets/road-signs/b1-1.png\" x=\"157.0\" y=\"140.0\" width=\"30.0\" height=\"27.0\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(35 117) rotate(90)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"35\" y=\"122\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>",
     "licenses": [
       "A",
       "B"
@@ -2911,7 +2911,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Stopplikt innebär alltid ett fullständigt stopp, även när vägen är fri.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Korsning med stoppmärke för A och en bil B långt bort till vänster\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><path d=\"M121 142H155\" stroke=\"white\" stroke-width=\"5\"/><polygon points=\"184.0,157.0 177.0,164.0 167.0,164.0 160.0,157.0 160.0,147.0 167.0,140.0 177.0,140.0 184.0,147.0\" fill=\"#c8102e\" stroke=\"white\"/><text x=\"172\" y=\"155\" font-size=\"7\" fill=\"white\" text-anchor=\"middle\" font-family=\"Arial\">STOP</text><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text><g transform=\"translate(18 117) rotate(90)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#c62828\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"18\" y=\"122\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">B</text></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Korsning med stoppmärke för A och en bil B långt bort till vänster\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><path d=\"M121 142H155\" stroke=\"white\" stroke-width=\"5\" /><image href=\"assets/road-signs/b2-1.png\" x=\"159.0\" y=\"139.0\" width=\"26.0\" height=\"26.0\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(18 117) rotate(90)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"18\" y=\"122\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>",
     "licenses": [
       "A",
       "B"
@@ -2928,7 +2928,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Högerregeln gäller även i T-korsningar. B kommer från höger, så A ska väja.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"T-korsning där A kommer från vänster och B kommer upp från vägen till höger om A\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 135H155V200H85Z\" fill=\"#59626b\"/><path d=\"M0 100H240 M120 140V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><g transform=\"translate(35 117) rotate(90)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"35\" y=\"122\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text><g transform=\"translate(137 182) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#c62828\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"137\" y=\"187\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">B</text></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"T-korsning där A kommer från vänster och B kommer upp från vägen till höger om A\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 135H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 135H155V200H85Z\" fill=\"#53616c\" /><path d=\"M0 100H240 M120 140V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(35 117) rotate(90)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"35\" y=\"122\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(137 182) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"187\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>",
     "licenses": [
       "A",
       "B"
@@ -2945,7 +2945,7 @@ const QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "B har A till höger och ska därför väja enligt högerregeln.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"T-korsning där A ska svänga vänster och B kommer från vänster\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 135H155V200H85Z\" fill=\"#59626b\"/><path d=\"M0 100H240 M120 140V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><g transform=\"translate(137 182) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"137\" y=\"187\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text><g transform=\"translate(35 117) rotate(90)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#c62828\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"35\" y=\"122\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">B</text><path d=\"M137 155 V115 Q137 83 108 83 H72\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><polygon points=\"60.0,83.0 72.0,74.6 72.0,91.4\" fill=\"#7fd0ff\"/></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"T-korsning där A ska svänga vänster och B kommer från vänster\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 135H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 135H155V200H85Z\" fill=\"#53616c\" /><path d=\"M0 100H240 M120 140V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 182) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"187\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(35 117) rotate(90)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"35\" y=\"122\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text><path d=\"M137 155 V115 Q137 83 108 83 H72\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"60.0,83.0 72.0,74.6 72.0,91.4\" fill=\"#7fd0ff\" /></svg>",
     "licenses": [
       "A",
       "B"
@@ -2962,7 +2962,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "B har ingen trafik från höger och kör först. Sedan A (B var till höger) och sist C (A var till höger).",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Korsning utan skyltar med A nerifrån, B från höger och C från vänster\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text><g transform=\"translate(205 83) rotate(-90)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#c62828\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"205\" y=\"88\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">B</text><g transform=\"translate(35 117) rotate(90)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#2e7d32\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"35\" y=\"122\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">C</text></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Korsning utan skyltar med A nerifrån, B från höger och C från vänster\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(205 83) rotate(-90)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"205\" y=\"88\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text><g transform=\"translate(35 117) rotate(90)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#2e7d32\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"35\" y=\"122\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">C</text></svg>",
     "licenses": [
       "A",
       "B"
@@ -2979,7 +2979,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Den som svänger ska lämna företräde åt gående som går över på den väg man svänger in på.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A svänger höger mot ett övergångsställe där en gående går\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><rect x=\"165\" y=\"67.0\" width=\"24\" height=\"6.0\" fill=\"white\"/><rect x=\"165\" y=\"79.0\" width=\"24\" height=\"6.0\" fill=\"white\"/><rect x=\"165\" y=\"91.0\" width=\"24\" height=\"6.0\" fill=\"white\"/><rect x=\"165\" y=\"103.0\" width=\"24\" height=\"6.0\" fill=\"white\"/><rect x=\"165\" y=\"115.0\" width=\"24\" height=\"6.0\" fill=\"white\"/><rect x=\"165\" y=\"127.0\" width=\"24\" height=\"6.0\" fill=\"white\"/><circle cx=\"177\" cy=\"86.8\" r=\"3.15\" fill=\"#ffeb3b\"/><path d=\"M177 90.4 L177 100.3 M177 100.3 L172.95 112 M177 100.3 L181.5 112 M177 92.2 L172.5 98.5 M177 92.2 L181.95 97.6\" stroke=\"#ffeb3b\" stroke-width=\"2.7\" stroke-linecap=\"round\" fill=\"none\"/><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text><path d=\"M137 150 V128 Q137 117 152 117 H200\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><polygon points=\"214.0,117.0 202.0,125.4 202.0,108.6\" fill=\"#7fd0ff\"/></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"A svänger höger mot ett övergångsställe där en gående går\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><rect x=\"165\" y=\"67.0\" width=\"24\" height=\"6.0\" fill=\"white\" /><rect x=\"165\" y=\"79.0\" width=\"24\" height=\"6.0\" fill=\"white\" /><rect x=\"165\" y=\"91.0\" width=\"24\" height=\"6.0\" fill=\"white\" /><rect x=\"165\" y=\"103.0\" width=\"24\" height=\"6.0\" fill=\"white\" /><rect x=\"165\" y=\"115.0\" width=\"24\" height=\"6.0\" fill=\"white\" /><rect x=\"165\" y=\"127.0\" width=\"24\" height=\"6.0\" fill=\"white\" /><circle cx=\"177\" cy=\"86.8\" r=\"3.15\" fill=\"#162f46\" /><path d=\"M177 90.4 L177 100.3 M177 100.3 L172.95 112 M177 100.3 L181.5 112 M177 92.2 L172.5 98.5 M177 92.2 L181.95 97.6\" stroke=\"#162f46\" stroke-width=\"2.7\" stroke-linecap=\"round\" fill=\"none\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><path d=\"M137 150 V128 Q137 117 152 117 H200\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"214.0,117.0 202.0,125.4 202.0,108.6\" fill=\"#7fd0ff\" /></svg>",
     "licenses": [
       "A",
       "B"
@@ -2996,7 +2996,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Den som svänger ska lämna företräde åt cyklister på en cykelbana som korsas. Kontrollera döda vinkeln.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A svänger höger och korsar en cykelbana där en cyklist kör rakt fram\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><rect x=\"157\" y=\"135\" width=\"14\" height=\"65\" fill=\"#7a8088\"/><rect x=\"157\" y=\"0\" width=\"14\" height=\"65\" fill=\"#7a8088\"/><path d=\"M157 65V135 M171 65V135\" stroke=\"white\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><g transform=\"translate(164 160) rotate(0)\"><rect x=\"-2\" y=\"-14\" width=\"4\" height=\"28\" rx=\"2\" fill=\"#222\"/><circle cx=\"0\" cy=\"0\" r=\"5\" fill=\"#ff7043\"/></g><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text><path d=\"M137 150 V128 Q137 117 152 117 H200\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><polygon points=\"214.0,117.0 202.0,125.4 202.0,108.6\" fill=\"#7fd0ff\"/></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"A svänger höger och korsar en cykelbana där en cyklist kör rakt fram\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><rect x=\"157\" y=\"135\" width=\"14\" height=\"65\" fill=\"#7a8088\" /><rect x=\"157\" y=\"0\" width=\"14\" height=\"65\" fill=\"#7a8088\" /><path d=\"M157 65V135 M171 65V135\" stroke=\"white\" stroke-width=\"2\" stroke-dasharray=\"5 4\" /><g transform=\"translate(164 160) rotate(0)\"><path d=\"M0 -16V-8 M0 8V16\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><path d=\"M0 -8V9 M-5 -6H5\" stroke=\"#fff\" stroke-width=\"2\" /><ellipse cx=\"0\" cy=\"3\" rx=\"4\" ry=\"6\" fill=\"#e5753a\" /><circle cx=\"0\" cy=\"-4\" r=\"3.5\" fill=\"#fff\" stroke=\"#172b35\" /></g><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><path d=\"M137 150 V128 Q137 117 152 117 H200\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"214.0,117.0 202.0,125.4 202.0,108.6\" fill=\"#7fd0ff\" /></svg>",
     "licenses": [
       "A",
       "B"
@@ -3013,7 +3013,7 @@ const QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Vid infart till cirkulationsplats med väjningspliktsmärke ska du lämna företräde åt fordon i cirkulationen.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cirkulationsplats där A ska köra in och B redan kör i cirkulationen\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 72H240V128H0Z M92 0H148V200H92Z\" fill=\"#59626b\"/><circle cx=\"120\" cy=\"100\" r=\"58\" fill=\"#59626b\"/><circle cx=\"120\" cy=\"100\" r=\"24\" fill=\"#b7d4a9\" stroke=\"white\" stroke-width=\"2\"/><path d=\"M147 158 H173 L160 181 Z\" fill=\"#ffd200\" stroke=\"#c8102e\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(134 182) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"134\" y=\"187\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text><g transform=\"translate(91 129) rotate(135)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#c62828\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"91\" y=\"134\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">B</text></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Cirkulationsplats där A ska köra in och B redan kör i cirkulationen\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 72H240V128H0Z M92 0H148V200H92Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 72H240V128H0Z M92 0H148V200H92Z\" fill=\"#53616c\" /><circle cx=\"120\" cy=\"100\" r=\"58\" fill=\"#53616c\" /><circle cx=\"120\" cy=\"100\" r=\"24\" fill=\"#dce9dc\" stroke=\"white\" stroke-width=\"2\" /><image href=\"assets/road-signs/b1-1.png\" x=\"145.0\" y=\"156.0\" width=\"30.0\" height=\"27.0\" /><g transform=\"translate(134 182) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"134\" y=\"187\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(91 129) rotate(135)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"91\" y=\"134\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>",
     "licenses": [
       "A",
       "B"
@@ -3030,7 +3030,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Utfartsregeln: den som kör ut från parkering, tomt eller liknande har väjningsplikt mot all trafik på vägen.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A kör ut från en parkeringsplats och B kommer på vägen från vänster\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z\" fill=\"#59626b\"/><path d=\"M0 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><rect x=\"148\" y=\"135\" width=\"92\" height=\"65\" fill=\"#7b8288\"/><path d=\"M190 160V200\" stroke=\"white\" stroke-width=\"2\"/><path d=\"M215 160V200\" stroke=\"white\" stroke-width=\"2\"/><text x=\"225\" y=\"152\" font-size=\"14\" font-weight=\"700\" fill=\"white\" font-family=\"Arial\" text-anchor=\"middle\">P</text><g transform=\"translate(166 165) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"166\" y=\"170\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text><g transform=\"translate(40 117) rotate(90)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#c62828\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"40\" y=\"122\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">B</text><path d=\"M166 142 Q166 117 190 117 H214\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><polygon points=\"226.0,117.0 214.0,125.4 214.0,108.6\" fill=\"#7fd0ff\"/></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"A kör ut från en parkeringsplats och B kommer på vägen från vänster\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z\" fill=\"#53616c\" /><path d=\"M0 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><rect x=\"148\" y=\"135\" width=\"92\" height=\"65\" fill=\"#7b8288\" /><path d=\"M190 160V200\" stroke=\"white\" stroke-width=\"2\" /><path d=\"M215 160V200\" stroke=\"white\" stroke-width=\"2\" /><text x=\"225\" y=\"152\" font-size=\"14\" font-weight=\"700\" fill=\"white\" font-family=\"Arial\" text-anchor=\"middle\">P</text><g transform=\"translate(166 165) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"166\" y=\"170\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(40 117) rotate(90)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"40\" y=\"122\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text><path d=\"M166 142 Q166 117 190 117 H214\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"226.0,117.0 214.0,125.4 214.0,108.6\" fill=\"#7fd0ff\" /></svg>",
     "licenses": [
       "A",
       "B"
@@ -3047,7 +3047,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Grönt ljus tar inte bort skyldigheten att släppa fram mötande trafik när du svänger vänster.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Korsning med grönt ljus där A svänger vänster och mötande B kör rakt fram\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><rect x=\"165\" y=\"132\" width=\"14\" height=\"36\" rx=\"3\" fill=\"#111\"/><circle cx=\"172\" cy=\"139\" r=\"4\" fill=\"#333\"/><circle cx=\"172\" cy=\"150\" r=\"4\" fill=\"#333\"/><circle cx=\"172\" cy=\"161\" r=\"4\" fill=\"#43a047\"/><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text><g transform=\"translate(103 28) rotate(180)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#c62828\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"103\" y=\"33\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">B</text><path d=\"M137 150 V115 Q137 83 108 83 H72\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><polygon points=\"60.0,83.0 72.0,74.6 72.0,91.4\" fill=\"#7fd0ff\"/><path d=\"M103 52 V170\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><polygon points=\"103.0,184.0 94.6,172.0 111.4,172.0\" fill=\"#7fd0ff\"/></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Korsning med grönt ljus där A svänger vänster och mötande B kör rakt fram\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><rect x=\"165\" y=\"132\" width=\"14\" height=\"36\" rx=\"3\" fill=\"#111\" /><circle cx=\"172\" cy=\"139\" r=\"4\" fill=\"#333\" /><circle cx=\"172\" cy=\"150\" r=\"4\" fill=\"#333\" /><circle cx=\"172\" cy=\"161\" r=\"4\" fill=\"#43a047\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(103 28) rotate(180)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"103\" y=\"33\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text><path d=\"M137 150 V115 Q137 83 108 83 H72\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"60.0,83.0 72.0,74.6 72.0,91.4\" fill=\"#7fd0ff\" /><path d=\"M103 52 V170\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"103.0,184.0 94.6,172.0 111.4,172.0\" fill=\"#7fd0ff\" /></svg>",
     "licenses": [
       "A",
       "B"
@@ -3064,7 +3064,7 @@ const QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Den som svänger vänster får inte hindra mötande trafik, även på huvudled.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A kör på huvudled och ska svänga vänster medan mötande B på huvudleden kör rakt fram\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><rect x=\"163\" y=\"151\" width=\"18\" height=\"18\" transform=\"rotate(45 172 160)\" fill=\"#ffd200\" stroke=\"white\" stroke-width=\"3\"/><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text><g transform=\"translate(103 28) rotate(180)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#c62828\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"103\" y=\"33\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">B</text><path d=\"M137 150 V115 Q137 83 108 83 H72\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><polygon points=\"60.0,83.0 72.0,74.6 72.0,91.4\" fill=\"#7fd0ff\"/></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"A kör på huvudled och ska svänga vänster medan mötande B på huvudleden kör rakt fram\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><image href=\"assets/road-signs/b4-1.png\" x=\"157\" y=\"145\" width=\"30\" height=\"30\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(103 28) rotate(180)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"103\" y=\"33\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text><path d=\"M137 150 V115 Q137 83 108 83 H72\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"60.0,83.0 72.0,74.6 72.0,91.4\" fill=\"#7fd0ff\" /></svg>",
     "licenses": [
       "A",
       "B"
@@ -3081,7 +3081,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Vid obevakat övergångsställe har du väjningsplikt mot gående som har gått ut eller just ska gå ut.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Obevakat övergångsställe där en gående står vid kanten och ska gå över\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><rect x=\"87.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\"/><rect x=\"99.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\"/><rect x=\"111.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\"/><rect x=\"123.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\"/><rect x=\"135.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\"/><rect x=\"147.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\"/><circle cx=\"170\" cy=\"86.8\" r=\"3.15\" fill=\"#ffeb3b\"/><path d=\"M170 90.4 L170 100.3 M170 100.3 L165.95 112 M170 100.3 L174.5 112 M170 92.2 L165.5 98.5 M170 92.2 L174.95 97.6\" stroke=\"#ffeb3b\" stroke-width=\"2.7\" stroke-linecap=\"round\" fill=\"none\"/><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Obevakat övergångsställe där en gående står vid kanten och ska gå över\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><rect x=\"87.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\" /><rect x=\"99.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\" /><rect x=\"111.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\" /><rect x=\"123.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\" /><rect x=\"135.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\" /><rect x=\"147.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\" /><circle cx=\"170\" cy=\"86.8\" r=\"3.15\" fill=\"#162f46\" /><path d=\"M170 90.4 L170 100.3 M170 100.3 L165.95 112 M170 100.3 L174.5 112 M170 92.2 L165.5 98.5 M170 92.2 L174.95 97.6\" stroke=\"#162f46\" stroke-width=\"2.7\" stroke-linecap=\"round\" fill=\"none\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text></svg>",
     "licenses": [
       "A",
       "B"
@@ -3098,7 +3098,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Fordonsförare har som huvudregel väjningsplikt mot spårvagn, oavsett från vilket håll den kommer.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Korsning där en spårvagn kommer från vänster och A kör rakt fram\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><path d=\"M0 94H240 M0 106H240\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"6\" y=\"89\" width=\"74\" height=\"22\" rx=\"6\" fill=\"#ef6c00\" stroke=\"white\"/><text x=\"43\" y=\"104\" font-size=\"11\" font-weight=\"700\" fill=\"white\" font-family=\"Arial\" text-anchor=\"middle\">SPÅRVAGN</text><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Korsning där en spårvagn kommer från vänster och A kör rakt fram\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><path d=\"M0 94H240 M0 106H240\" stroke=\"#333\" stroke-width=\"2\" /><rect x=\"6\" y=\"89\" width=\"74\" height=\"22\" rx=\"6\" fill=\"#ef6c00\" stroke=\"white\" /><text x=\"43\" y=\"104\" font-size=\"11\" font-weight=\"700\" fill=\"white\" font-family=\"Arial\" text-anchor=\"middle\">SPÅRVAGN</text><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><path d=\"M74 93V107 M12 93V107\" stroke=\"#284757\" stroke-width=\"3\" /><path d=\"M20 91H65 M20 109H65\" stroke=\"#284757\" stroke-width=\"2\" /></svg>",
     "licenses": [
       "A",
       "B"
@@ -3115,7 +3115,7 @@ const QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Den som kör in på motorvägen har väjningsplikt. Anpassa farten och hitta en lucka – B kan underlätta om det går säkert.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Påfart till motorväg där A kör i accelerationsfältet och B i högra körfältet\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 40H240V110H0Z\" fill=\"#59626b\"/><path d=\"M0 145 L150 112 H240 V110 H140 L0 128Z\" fill=\"#59626b\"/><path d=\"M0 75H240\" stroke=\"white\" stroke-dasharray=\"10 8\" stroke-width=\"2\"/><path d=\"M0 40H240 M0 110H130\" stroke=\"white\" stroke-width=\"2\"/><g transform=\"translate(66 130) rotate(77)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"66\" y=\"135\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text><g transform=\"translate(118 92) rotate(90)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#c62828\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"118\" y=\"97\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">B</text></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Påfart till motorväg där A kör i accelerationsfältet och B i högra körfältet\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 40H240V110H0Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 40H240V110H0Z\" fill=\"#53616c\" /><path d=\"M0 145 L150 112 H240 V110 H140 L0 128Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 145 L150 112 H240 V110 H140 L0 128Z\" fill=\"#53616c\" /><path d=\"M0 75H240\" stroke=\"white\" stroke-dasharray=\"10 8\" stroke-width=\"2\" /><path d=\"M0 40H240 M0 110H130\" stroke=\"white\" stroke-width=\"2\" /><g transform=\"translate(66 130) rotate(77)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"66\" y=\"135\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(118 92) rotate(90)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"118\" y=\"97\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>",
     "licenses": [
       "A",
       "B"
@@ -3132,7 +3132,7 @@ const QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Gående som redan är på övergångsstället när signalen slår om ska få gå klart.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Övergångsställe med trafiksignal som är grön för A medan en gående fortfarande går över\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><rect x=\"87.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\"/><rect x=\"99.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\"/><rect x=\"111.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\"/><rect x=\"123.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\"/><rect x=\"135.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\"/><rect x=\"147.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\"/><circle cx=\"112\" cy=\"86.8\" r=\"3.15\" fill=\"#ffeb3b\"/><path d=\"M112 90.4 L112 100.3 M112 100.3 L107.95 112 M112 100.3 L116.5 112 M112 92.2 L107.5 98.5 M112 92.2 L116.95 97.6\" stroke=\"#ffeb3b\" stroke-width=\"2.7\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"165\" y=\"122\" width=\"14\" height=\"36\" rx=\"3\" fill=\"#111\"/><circle cx=\"172\" cy=\"129\" r=\"4\" fill=\"#333\"/><circle cx=\"172\" cy=\"140\" r=\"4\" fill=\"#333\"/><circle cx=\"172\" cy=\"151\" r=\"4\" fill=\"#43a047\"/><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Övergångsställe med trafiksignal som är grön för A medan en gående fortfarande går över\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><rect x=\"87.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\" /><rect x=\"99.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\" /><rect x=\"111.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\" /><rect x=\"123.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\" /><rect x=\"135.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\" /><rect x=\"147.0\" y=\"88\" width=\"6.0\" height=\"22\" fill=\"white\" /><circle cx=\"112\" cy=\"86.8\" r=\"3.15\" fill=\"#162f46\" /><path d=\"M112 90.4 L112 100.3 M112 100.3 L107.95 112 M112 100.3 L116.5 112 M112 92.2 L107.5 98.5 M112 92.2 L116.95 97.6\" stroke=\"#162f46\" stroke-width=\"2.7\" stroke-linecap=\"round\" fill=\"none\" /><rect x=\"165\" y=\"122\" width=\"14\" height=\"36\" rx=\"3\" fill=\"#111\" /><circle cx=\"172\" cy=\"129\" r=\"4\" fill=\"#333\" /><circle cx=\"172\" cy=\"140\" r=\"4\" fill=\"#333\" /><circle cx=\"172\" cy=\"151\" r=\"4\" fill=\"#43a047\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text></svg>",
     "licenses": [
       "A",
       "B"
@@ -3149,7 +3149,7 @@ const QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "På väg med högst 50 km/h ska du ge en buss som blinkar ut från hållplats möjlighet att köra ut.",
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Buss vid hållplats som blinkar för att köra ut, A närmar sig bakifrån på väg med 50 km/h\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z\" fill=\"#59626b\"/><path d=\"M0 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><rect x=\"150\" y=\"113\" width=\"62\" height=\"20\" rx=\"4\" fill=\"#fbc02d\" stroke=\"white\"/><text x=\"181\" y=\"127\" font-size=\"10\" font-weight=\"700\" fill=\"#333\" font-family=\"Arial\" text-anchor=\"middle\">BUSS</text><circle cx=\"207\" cy=\"114\" r=\"3\" fill=\"#ff9800\"/><g transform=\"translate(40 117) rotate(90)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"40\" y=\"122\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text><circle cx=\"225\" cy=\"150\" r=\"12\" fill=\"#c8102e\"/><circle cx=\"225\" cy=\"150\" r=\"9\" fill=\"#ffd200\"/><text x=\"225\" y=\"154\" font-size=\"10\" font-weight=\"700\" font-family=\"Arial\" text-anchor=\"middle\">50</text></svg>",
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Buss vid hållplats som blinkar för att köra ut, A närmar sig bakifrån på väg med 50 km/h\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z\" fill=\"#53616c\" /><path d=\"M0 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><rect x=\"150\" y=\"113\" width=\"62\" height=\"20\" rx=\"4\" fill=\"#fbc02d\" stroke=\"white\" /><text x=\"181\" y=\"127\" font-size=\"10\" font-weight=\"700\" fill=\"#333\" font-family=\"Arial\" text-anchor=\"middle\">BUSS</text><circle cx=\"207\" cy=\"114\" r=\"3\" fill=\"#ff9800\" /><g transform=\"translate(40 117) rotate(90)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"40\" y=\"122\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><image href=\"assets/road-signs/c31-5.png\" x=\"213\" y=\"138\" width=\"24\" height=\"24\" /><path d=\"M204 118V129 M155 118V129\" stroke=\"#284757\" stroke-width=\"4\" /><path d=\"M161 115H199 M161 131H199\" stroke=\"#284757\" stroke-width=\"2\" /></svg>",
     "licenses": [
       "A",
       "B"
@@ -4632,7 +4632,7 @@ const QUESTIONS = [
     "licenses": [
       "A"
     ],
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Du kör motorcykel A rakt fram. Mötande bil B blinkar och kan svänga vänster framför dig\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-4\" y=\"-17\" width=\"8\" height=\"34\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" stroke-width=\"1.5\"/><rect x=\"-10\" y=\"-9\" width=\"20\" height=\"4\" rx=\"2\" fill=\"#222\"/><circle cx=\"0\" cy=\"1\" r=\"5\" fill=\"#fafafa\" stroke=\"#222\"/></g><text x=\"151\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\">A</text><g transform=\"translate(103 28) rotate(180)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#c62828\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"103\" y=\"33\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">B</text><circle cx=\"111\" cy=\"12\" r=\"3\" fill=\"#ff9800\"/><path d=\"M103 52 V90 Q103 117 130 117 H200\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><polygon points=\"214.0,117.0 202.0,125.4 202.0,108.6\" fill=\"#7fd0ff\"/></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du kör motorcykel A rakt fram. Mötande bil B blinkar och kan svänga vänster framför dig\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"151\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(103 28) rotate(180)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"103\" y=\"33\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text><circle cx=\"111\" cy=\"12\" r=\"3\" fill=\"#ff9800\" /><path d=\"M103 52 V90 Q103 117 130 117 H200\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"214.0,117.0 202.0,125.4 202.0,108.6\" fill=\"#7fd0ff\" /></svg>"
   },
   {
     "id": 601,
@@ -4648,7 +4648,7 @@ const QUESTIONS = [
     "licenses": [
       "A"
     ],
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Du kör motorcykel A på huvudled. Bil B från höger har väjningsplikt och har rullat fram till korsningen\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><rect x=\"163\" y=\"151\" width=\"18\" height=\"18\" transform=\"rotate(45 172 160)\" fill=\"#ffd200\" stroke=\"white\" stroke-width=\"3\"/><path d=\"M192 40 H218 L205 63 Z\" fill=\"#ffd200\" stroke=\"#c8102e\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-4\" y=\"-17\" width=\"8\" height=\"34\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" stroke-width=\"1.5\"/><rect x=\"-10\" y=\"-9\" width=\"20\" height=\"4\" rx=\"2\" fill=\"#222\"/><circle cx=\"0\" cy=\"1\" r=\"5\" fill=\"#fafafa\" stroke=\"#222\"/></g><text x=\"151\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\">A</text><g transform=\"translate(198 83) rotate(-90)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#c62828\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"198\" y=\"88\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">B</text></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du kör motorcykel A på huvudled. Bil B från höger har väjningsplikt och har rullat fram till korsningen\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><image href=\"assets/road-signs/b4-1.png\" x=\"157\" y=\"145\" width=\"30\" height=\"30\" /><image href=\"assets/road-signs/b1-1.png\" x=\"190.0\" y=\"38.0\" width=\"30.0\" height=\"27.0\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"151\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(198 83) rotate(-90)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"198\" y=\"88\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>"
   },
   {
     "id": 602,
@@ -4664,7 +4664,7 @@ const QUESTIONS = [
     "licenses": [
       "A"
     ],
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Du kör motorcykel A bredvid en lastbil som blinkar höger\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><g transform=\"translate(127 160) rotate(0)\"><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"80\" rx=\"3\" fill=\"#6d4c41\" stroke=\"white\"/><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"18\" rx=\"3\" fill=\"#8d6e63\"/></g><g transform=\"translate(148 172) rotate(0)\"><rect x=\"-4\" y=\"-17\" width=\"8\" height=\"34\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" stroke-width=\"1.5\"/><rect x=\"-10\" y=\"-9\" width=\"20\" height=\"4\" rx=\"2\" fill=\"#222\"/><circle cx=\"0\" cy=\"1\" r=\"5\" fill=\"#fafafa\" stroke=\"#222\"/></g><text x=\"162\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\">A</text><circle cx=\"139\" cy=\"122\" r=\"3.5\" fill=\"#ff9800\"/><path d=\"M127 118 Q127 112 140 110 H205\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><polygon points=\"218.0,110.0 206.0,118.4 206.0,101.6\" fill=\"#7fd0ff\"/></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du kör motorcykel A bredvid en lastbil som blinkar höger\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(127 160) rotate(0)\"><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"80\" rx=\"3\" fill=\"#6d4c41\" stroke=\"white\" /><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"18\" rx=\"3\" fill=\"#8d6e63\" /><path d=\"M-10 -35H10V-28H-10Z\" fill=\"#c4e7ef\" /><path d=\"M-11 -16H11 M-11 0H11 M-11 16H11 M-11 32H11\" stroke=\"#9b8173\" stroke-width=\"1.5\" /><path d=\"M-16 -32V-24 M16 -32V-24 M-16 24V34 M16 24V34\" stroke=\"#172b35\" stroke-width=\"3\" /><path d=\"M-10 -39H-6 M6 -39H10\" stroke=\"#fff7c0\" stroke-width=\"2\" /></g><g transform=\"translate(148 172) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"162\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><circle cx=\"139\" cy=\"122\" r=\"3.5\" fill=\"#ff9800\" /><path d=\"M127 118 Q127 112 140 110 H205\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"218.0,110.0 206.0,118.4 206.0,101.6\" fill=\"#7fd0ff\" /></svg>"
   },
   {
     "id": 603,
@@ -4681,7 +4681,7 @@ const QUESTIONS = [
       "A",
       "B"
     ],
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Korsning utan skyltar där bil A kör rakt fram och motorcykel B kommer från höger\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#155ab0\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">A</text><g transform=\"translate(205 83) rotate(-90)\"><rect x=\"-4\" y=\"-17\" width=\"8\" height=\"34\" rx=\"4\" fill=\"#c62828\" stroke=\"white\" stroke-width=\"1.5\"/><rect x=\"-10\" y=\"-9\" width=\"20\" height=\"4\" rx=\"2\" fill=\"#222\"/><circle cx=\"0\" cy=\"1\" r=\"5\" fill=\"#fafafa\" stroke=\"#222\"/></g><text x=\"219\" y=\"88\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\">B</text></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Korsning utan skyltar där bil A kör rakt fram och motorcykel B kommer från höger\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#155ab0\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"137\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(205 83) rotate(-90)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#c62828\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"219\" y=\"88\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>"
   },
   {
     "id": 604,
@@ -5673,7 +5673,7 @@ const QUESTIONS = [
     "licenses": [
       "A"
     ],
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Du kör motorcykel A längs parkerade bilar, en bildörr öppnas\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><rect x=\"132\" y=\"10\" width=\"22\" height=\"38\" rx=\"5\" fill=\"#90a4ae\" stroke=\"white\"/><rect x=\"132\" y=\"56\" width=\"22\" height=\"38\" rx=\"5\" fill=\"#90a4ae\" stroke=\"white\"/><path d=\"M132 70 L118 80\" stroke=\"#cfd8dc\" stroke-width=\"4\" stroke-linecap=\"round\"/><g transform=\"translate(137 168) rotate(0)\"><rect x=\"-4\" y=\"-17\" width=\"8\" height=\"34\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" stroke-width=\"1.5\"/><rect x=\"-10\" y=\"-9\" width=\"20\" height=\"4\" rx=\"2\" fill=\"#222\"/><circle cx=\"0\" cy=\"1\" r=\"5\" fill=\"#fafafa\" stroke=\"#222\"/></g><text x=\"151\" y=\"173\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\">A</text></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du kör motorcykel A längs parkerade bilar, en bildörr öppnas\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><rect x=\"132\" y=\"10\" width=\"22\" height=\"38\" rx=\"5\" fill=\"#90a4ae\" stroke=\"white\" /><rect x=\"132\" y=\"56\" width=\"22\" height=\"38\" rx=\"5\" fill=\"#90a4ae\" stroke=\"white\" /><path d=\"M132 70 L118 80\" stroke=\"#cfd8dc\" stroke-width=\"4\" stroke-linecap=\"round\" /><g transform=\"translate(137 168) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"151\" y=\"173\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><path d=\"M135 17H151V23H135Z M135 37H151V42H135Z\" fill=\"#284757\" /><path d=\"M135 63H151V69H135Z M135 83H151V88H135Z\" fill=\"#284757\" /></svg>"
   },
   {
     "id": 670,
@@ -5689,7 +5689,7 @@ const QUESTIONS = [
     "licenses": [
       "A"
     ],
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två placeringar bakom en lastbil: A tätt bakom, B längre bak och något till vänster\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><g transform=\"translate(137 70) rotate(0)\"><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"80\" rx=\"3\" fill=\"#6d4c41\" stroke=\"white\"/><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"18\" rx=\"3\" fill=\"#8d6e63\"/></g><g transform=\"translate(137 128) rotate(0)\"><rect x=\"-4\" y=\"-17\" width=\"8\" height=\"34\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" stroke-width=\"1.5\"/><rect x=\"-10\" y=\"-9\" width=\"20\" height=\"4\" rx=\"2\" fill=\"#222\"/><circle cx=\"0\" cy=\"1\" r=\"5\" fill=\"#fafafa\" stroke=\"#222\"/></g><text x=\"151\" y=\"133\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\">A</text><g transform=\"translate(124 178) rotate(0)\"><rect x=\"-4\" y=\"-17\" width=\"8\" height=\"34\" rx=\"4\" fill=\"#2e7d32\" stroke=\"white\" stroke-width=\"1.5\"/><rect x=\"-10\" y=\"-9\" width=\"20\" height=\"4\" rx=\"2\" fill=\"#222\"/><circle cx=\"0\" cy=\"1\" r=\"5\" fill=\"#fafafa\" stroke=\"#222\"/></g><text x=\"138\" y=\"183\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\">B</text></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Två placeringar bakom en lastbil: A tätt bakom, B längre bak och något till vänster\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V200\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 70) rotate(0)\"><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"80\" rx=\"3\" fill=\"#6d4c41\" stroke=\"white\" /><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"18\" rx=\"3\" fill=\"#8d6e63\" /><path d=\"M-10 -35H10V-28H-10Z\" fill=\"#c4e7ef\" /><path d=\"M-11 -16H11 M-11 0H11 M-11 16H11 M-11 32H11\" stroke=\"#9b8173\" stroke-width=\"1.5\" /><path d=\"M-16 -32V-24 M16 -32V-24 M-16 24V34 M16 24V34\" stroke=\"#172b35\" stroke-width=\"3\" /><path d=\"M-10 -39H-6 M6 -39H10\" stroke=\"#fff7c0\" stroke-width=\"2\" /></g><g transform=\"translate(137 128) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"151\" y=\"133\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(124 178) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#2e7d32\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"138\" y=\"183\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text></svg>"
   },
   {
     "id": 671,
@@ -5705,7 +5705,7 @@ const QUESTIONS = [
     "licenses": [
       "A"
     ],
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Du ska svänga vänster med motorcykel A, mötande bil B kör rakt fram\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#59626b\"/><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\"/><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-4\" y=\"-17\" width=\"8\" height=\"34\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" stroke-width=\"1.5\"/><rect x=\"-10\" y=\"-9\" width=\"20\" height=\"4\" rx=\"2\" fill=\"#222\"/><circle cx=\"0\" cy=\"1\" r=\"5\" fill=\"#fafafa\" stroke=\"#222\"/></g><text x=\"151\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\">A</text><g transform=\"translate(103 28) rotate(180)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#c62828\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"103\" y=\"33\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">B</text><path d=\"M137 150 V115 Q137 83 108 83 H72\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><polygon points=\"60.0,83.0 72.0,74.6 72.0,91.4\" fill=\"#7fd0ff\"/><path d=\"M103 52 V170\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><polygon points=\"103.0,184.0 94.6,172.0 111.4,172.0\" fill=\"#7fd0ff\"/></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du ska svänga vänster med motorcykel A, mötande bil B kör rakt fram\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 65H240V135H0Z M85 0H155V200H85Z\" fill=\"#53616c\" /><path d=\"M120 0V60 M120 140V200 M0 100H80 M160 100H240\" stroke=\"white\" stroke-dasharray=\"8 7\" stroke-width=\"2\" /><g transform=\"translate(137 172) rotate(0)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"151\" y=\"177\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text><g transform=\"translate(103 28) rotate(180)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"103\" y=\"33\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text><path d=\"M137 150 V115 Q137 83 108 83 H72\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"60.0,83.0 72.0,74.6 72.0,91.4\" fill=\"#7fd0ff\" /><path d=\"M103 52 V170\" stroke=\"#7fd0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" /><polygon points=\"103.0,184.0 94.6,172.0 111.4,172.0\" fill=\"#7fd0ff\" /></svg>"
   },
   {
     "id": 672,
@@ -5721,7 +5721,7 @@ const QUESTIONS = [
     "licenses": [
       "A"
     ],
-    "image": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Du kör motorcykel A i cirkulationsplatsen, bil B väntar vid infarten\"><rect width=\"240\" height=\"200\" fill=\"#b7d4a9\"/><path d=\"M0 72H240V128H0Z M92 0H148V200H92Z\" fill=\"#59626b\"/><circle cx=\"120\" cy=\"100\" r=\"58\" fill=\"#59626b\"/><circle cx=\"120\" cy=\"100\" r=\"24\" fill=\"#b7d4a9\" stroke=\"white\" stroke-width=\"2\"/><g transform=\"translate(134 182) rotate(0)\"><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"5\" fill=\"#c62828\" stroke=\"white\"/><path d=\"M0 -17L-6 -7H6Z\" fill=\"white\"/></g><text x=\"134\" y=\"187\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\">B</text><path d=\"M147 158 H173 L160 181 Z\" fill=\"#ffd200\" stroke=\"#c8102e\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(98 136) rotate(120)\"><rect x=\"-4\" y=\"-17\" width=\"8\" height=\"34\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" stroke-width=\"1.5\"/><rect x=\"-10\" y=\"-9\" width=\"20\" height=\"4\" rx=\"2\" fill=\"#222\"/><circle cx=\"0\" cy=\"1\" r=\"5\" fill=\"#fafafa\" stroke=\"#222\"/></g><text x=\"112\" y=\"141\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\">A</text></svg>"
+    "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -8 256 216\" role=\"img\" aria-label=\"Du kör motorcykel A i cirkulationsplatsen, bil B väntar vid infarten\" font-family=\"Arial, sans-serif\"><rect width=\"256\" height=\"216\" fill=\"#dce9dc\" x=\"-8\" y=\"-8\" /><path d=\"M0 72H240V128H0Z M92 0H148V200H92Z\" fill=\"#53616c\" stroke=\"#c2ccc7\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M0 72H240V128H0Z M92 0H148V200H92Z\" fill=\"#53616c\" /><circle cx=\"120\" cy=\"100\" r=\"58\" fill=\"#53616c\" /><circle cx=\"120\" cy=\"100\" r=\"24\" fill=\"#dce9dc\" stroke=\"white\" stroke-width=\"2\" /><g transform=\"translate(134 182) rotate(0)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-14\" y=\"10\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#172b35\" /><rect x=\"-11\" y=\"-21\" width=\"22\" height=\"42\" rx=\"6\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"1.2\" /><path d=\"M-8 -9 L-6 -15 H6 L8 -9Z\" fill=\"#c4e7ef\" /><path d=\"M-8 12H8L6 17H-6Z\" fill=\"#102f43\" /><path d=\"M-7 -19H-4 M4 -19H7\" stroke=\"#fff7c0\" stroke-width=\"2\" /><path d=\"M-7 19H-4 M4 19H7\" stroke=\"#ffb5a7\" stroke-width=\"2\" /><path d=\"M0 -19L-3 -16H3Z\" fill=\"#fff\" /></g><text x=\"134\" y=\"187\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">B</text><image href=\"assets/road-signs/b1-1.png\" x=\"145.0\" y=\"156.0\" width=\"30.0\" height=\"27.0\" /><g transform=\"translate(98 136) rotate(120)\"><rect x=\"-3\" y=\"-19\" width=\"6\" height=\"38\" rx=\"3\" fill=\"#172b35\" stroke=\"white\" /><rect x=\"-5\" y=\"-13\" width=\"10\" height=\"27\" rx=\"4\" fill=\"#155ab0\" stroke=\"white\" /><path d=\"M-10 -8H10\" stroke=\"#172b35\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"0\" cy=\"3\" rx=\"6\" ry=\"8\" fill=\"#263c48\" /><circle cx=\"0\" cy=\"-4\" r=\"5\" fill=\"#fff\" stroke=\"#263c48\" /><path d=\"M-3 -5H3\" stroke=\"#79afbe\" stroke-width=\"2\" /></g><text x=\"112\" y=\"141\" font-size=\"13\" font-weight=\"700\" font-family=\"Arial, sans-serif\" fill=\"white\" paint-order=\"stroke\" stroke=\"#263c48\" stroke-width=\"1.2\" stroke-linejoin=\"round\">A</text></svg>"
   },
   {
     "id": 673,
@@ -6368,5 +6368,1062 @@ const QUESTIONS = [
     "licenses": [
       "A"
     ]
+  },
+  {
+    "id": 800,
+    "category": "Vägmärken",
+    "topic": "Parkering",
+    "question": "Vilken verksamhet är en lastplats avsedd för?",
+    "options": [
+      "Lastning eller lossning av tungt eller skrymmande gods",
+      "Väntan på en person som handlar",
+      "Parkering av alla fordon som är lastbilsregistrerade"
+    ],
+    "answer": 0,
+    "explanation": "Det är verksamheten som avgör: tungt eller skrymmande gods ska lastas eller lossas. Lastplats är ingen allmän vänt- eller parkeringsplats.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: C40. Ändamålsplats",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/andamalsplats/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-1.png\" alt=\"Gult märke med texten Lastplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 801,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du väntar på att en butik ska göra din beställning klar. Får du stå på lastplatsen under väntan om ingen lastning pågår?",
+    "options": [
+      "Ja, om du sitter kvar bakom ratten",
+      "Nej, väntan på en beställning uppfyller inte ändamålet",
+      "Ja, om du väntar högst fem minuter"
+    ],
+    "answer": 1,
+    "explanation": "Att sitta kvar gör inte väntan till lastning. Här pågår varken lastning, lossning eller omedelbar på- eller avstigning.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: C40. Ändamålsplats",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/andamalsplats/"
+      },
+      {
+        "title": "Trafikförordningen, 3 kap. 54 §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-1.png\" alt=\"Gult märke med texten Lastplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 802,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du vill släppa av en passagerare på en lastplats. Avstigningen kan ske direkt utan att hindra lastning eller lossning. Är det tillåtet?",
+    "options": [
+      "Nej, bara lastbilar får någonsin stanna där",
+      "Ja, och därefter får du vänta på platsen",
+      "Ja, för omedelbar avstigning utan hinder för ändamålet"
+    ],
+    "answer": 2,
+    "explanation": "På- och avstigning är ett uttryckligt undantag på en ändamålsplats om det inte hindrar det angivna ändamålet. Undantaget ger inte rätt att vänta.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Trafikförordningen, 3 kap. 54 §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-1.png\" alt=\"Gult märke med texten Lastplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 803,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Din tänkta avstigning på lastplatsen skulle hindra ett fordon som behöver lossa gods. Vad ska du göra?",
+    "options": [
+      "Välja en annan tillåten plats för avstigningen",
+      "Stanna eftersom passagerare alltid går före gods",
+      "Stanna med varningsblinkers tills passageraren är klar"
+    ],
+    "answer": 0,
+    "explanation": "Undantaget för på- och avstigning gäller bara när ändamålet inte hindras. Varningsblinkers ändrar inte den regeln.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Trafikförordningen, 3 kap. 54 §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-1.png\" alt=\"Gult märke med texten Lastplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 804,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du kör privatbil och vill vänta på en vän på denna taxiplats. Får du göra det när platsen är tom?",
+    "options": [
+      "Ja, så länge du flyttar dig om en taxi kommer",
+      "Nej, platsen är avsedd för taxitrafik",
+      "Ja, om du låter motorn vara igång"
+    ],
+    "answer": 1,
+    "explanation": "En tom taxiplats blir inte en allmän väntplats. Privat väntan uppfyller inte ändamålet och är inte omedelbar påstigning.",
+    "licenses": [
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Trafikförordningen, 3 kap. 54 §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      },
+      {
+        "title": "Transportstyrelsen: C40. Ändamålsplats",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/andamalsplats/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-2.png\" alt=\"Gult märke med texten Taxiplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 805,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du kör privatbil. En passagerare står redan vid taxiplatsen och kan stiga in direkt utan att hindra taxitrafiken. Får du stanna för det?",
+    "options": [
+      "Nej, påstigning är alltid förbjuden för privatbilar där",
+      "Ja, och du får sedan parkera i tio minuter",
+      "Ja, för påstigningen om taxiplatsens ändamål inte hindras"
+    ],
+    "answer": 2,
+    "explanation": "Även på en taxiplats utmärkt med C40 får på- och avstigning ske utan hinder för ändamålet. Att vänta eller parkera är något annat.",
+    "licenses": [
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Trafikförordningen, 3 kap. 54 §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-2.png\" alt=\"Gult märke med texten Taxiplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 806,
+    "category": "Vägmärken",
+    "topic": "Parkering",
+    "question": "Vilken gräns för taxiplatsen anger det blå TAXI-märket?",
+    "options": [
+      "Den bortre gränsen i färdriktningen",
+      "Den främre gränsen i färdriktningen",
+      "Mittpunkten på taxiplatsen"
+    ],
+    "answer": 0,
+    "explanation": "E23 anger taxiplatsens bortre gräns sett i färdriktningen. Det ska inte förväxlas med det gula märket för ändamålsplats.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: E23. Taxi",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/anvisningsmarken/taxi2/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e23-1.png\" alt=\"Blått märke med texten TAXI\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 807,
+    "category": "Vägmärken",
+    "topic": "Parkering",
+    "question": "Vad innebär detta överstrukna märke?",
+    "options": [
+      "Parkering är därefter tillåten utan några begränsningar",
+      "Lastplatsen upphör här",
+      "Lastplatsen gäller bara på natten"
+    ],
+    "answer": 1,
+    "explanation": "C41 avslutar ändamålsplatsen. Andra skyltar och generella regler kan fortfarande begränsa stopp eller parkering efter märket.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: C41. Slut på ändamålsplats",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/slut-pa-andamalsplats/"
+      },
+      {
+        "title": "Trafikförordningen, 3 kap. 47 §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c41-1.png\" alt=\"Märke med överstruken Lastplats\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 808,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du vill parkera och gå in i en butik vid märket På och avstigningsplats. Är det tillåtet?",
+    "options": [
+      "Ja, om ärendet tar mindre än fem minuter",
+      "Ja, om ingen passagerare väntar där just nu",
+      "Nej, platsen är avsedd för på- och avstigning"
+    ],
+    "answer": 2,
+    "explanation": "En ändamålsplats får användas för det angivna ändamålet. Ett butiksbesök är inte på- eller avstigning.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: C40. Ändamålsplats",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/andamalsplats/"
+      },
+      {
+        "title": "Trafikförordningen, 3 kap. 54 §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-6.png\" alt=\"Gult märke med texten På och avstigningsplats\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 809,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Vad behöver du kontrollera när parkeringen har tilläggstavlan Avgift?",
+    "options": [
+      "Taxan, betalningssättet och övriga villkor som anges på platsen",
+      "Bara om det finns en ledig parkeringsruta",
+      "Bara vilken avgift som gällde på din förra parkering"
+    ],
+    "answer": 0,
+    "explanation": "Avgift betyder att betalning och övriga villkor följer informationen för den aktuella platsen. Själva tavlan anger inte ett visst belopp.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T16. Avgift",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/avgift/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t16.png\" alt=\"Blå tilläggstavla med texten Avgift\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 810,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Parkeringen är skyltad med Avgift och högst 2 tim. Kan du stå i fyra timmar om du betalar för fyra?",
+    "options": [
+      "Ja, betalning upphäver alltid tidsgränsen",
+      "Nej, betalning förlänger inte den tillåtna parkeringstiden",
+      "Ja, om bilen inte hindrar någon"
+    ],
+    "answer": 1,
+    "explanation": "Avgiftskravet och tidsgränsen ska båda följas. Högst två timmar gäller även om betalningssystemet skulle ta emot ett större belopp.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T16. Avgift",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/avgift/"
+      },
+      {
+        "title": "Transportstyrelsen: T18. Tillåten tid för parkering",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/tillaten-tid-for-parkering/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t16.png\" alt=\"Blå tilläggstavla med texten Avgift\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t18.png\" alt=\"Blå tilläggstavla med texten 2 tim\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 811,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Ger din bostadsadress ensam rätt till de särskilda villkoren vid tavlan Boende?",
+    "options": [
+      "Ja, om du bor på samma gata",
+      "Ja, om ditt namn står på dörren i närheten",
+      "Nej, det krävs också ett särskilt tillstånd"
+    ],
+    "answer": 2,
+    "explanation": "Boende syftar på boende med särskilt tillstånd. Områdestillhörighet och de villkor som gäller för tillståndet behöver också stämma.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T19. Boende",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/boende/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t19.png\" alt=\"Blå tilläggstavla med texten Boende\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 812,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Får en bil som bara drivs med bensin parkeras här medan föraren handlar?",
+    "options": [
+      "Nej, platsen är för fordon som kan laddas externt för framdrivning",
+      "Ja, om ingen behöver laddaren just då",
+      "Ja, om föraren betalar vanlig parkeringsavgift"
+    ],
+    "answer": 0,
+    "explanation": "T24 under P reserverar parkeringen för externt laddbara fordon. Betalning ger inte ett annat fordon rätt att parkera där.",
+    "licenses": [
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T24. Laddplats",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/laddplats/"
+      },
+      {
+        "title": "Trafikförordningen, 3 kap. 54 §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t24-1.png\" alt=\"Tilläggstavla med bil och laddkontakt\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 813,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du parkerar en laddbar bil vid P och Laddplats. Där anges också högst 2 tim. Vad gäller?",
+    "options": [
+      "Laddbara bilar får alltid stå kvar tills batteriet är fullt",
+      "Bilen ska uppfylla fordonskravet och även följa tvåtimmarsgränsen",
+      "Tidsgränsen gäller bara bilar som inte kan laddas"
+    ],
+    "answer": 1,
+    "explanation": "Att bilen får använda laddplatsen innebär inte att övriga parkeringsvillkor försvinner. Läs även eventuella krav på laddning och betalning på platsen.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T24. Laddplats",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/laddplats/"
+      },
+      {
+        "title": "Transportstyrelsen: T18. Tillåten tid för parkering",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/tillaten-tid-for-parkering/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t24-1.png\" alt=\"Tilläggstavla med bil och laddkontakt\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t18.png\" alt=\"Blå tilläggstavla med texten 2 tim\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 814,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du parkerar på en kommunal parkering kl. 10.10 en vanlig tisdag. Tavlan kräver P-skiva. Vilken tid ska du ställa in?",
+    "options": [
+      "10.00",
+      "10.10",
+      "10.30"
+    ],
+    "answer": 2,
+    "explanation": "P-skivan ställs på närmast följande halvtimme. För ankomst 10.10 blir det 10.30.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Trafikförordningen, 3 kap. 49 a §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      },
+      {
+        "title": "Transportstyrelsen: T17. Parkeringsskiva",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/parkeringsskiva/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t17-1.png\" alt=\"Tilläggstavla med parkeringsskiva, 2 tim och 8–17 utan parentes\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 815,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du parkerar kl. 07.20 en vanlig tisdag på en kommunal parkering och ska stå kvar efter kl. 08.00. P-skiva och två timmar gäller 8–17. Vad ställer du skivan på?",
+    "options": [
+      "08.00",
+      "07.30",
+      "09.00"
+    ],
+    "answer": 0,
+    "explanation": "Om du parkerar före begränsningens början och ska stå kvar när den börjar, ställer du skivan på starttiden för begränsningen: 08.00.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Trafikförordningen, 3 kap. 49 a §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      },
+      {
+        "title": "Transportstyrelsen: T17. Parkeringsskiva",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/parkeringsskiva/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t17-1.png\" alt=\"Tilläggstavla med parkeringsskiva, 2 tim och 8–17 utan parentes\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 816,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du anländer kl. 10.10 en vanlig tisdag på denna kommunala parkering och ställer P-skivan rätt. När löper de två timmarna ut?",
+    "options": [
+      "12.10",
+      "12.30",
+      "13.00"
+    ],
+    "answer": 1,
+    "explanation": "Skivan ska visa 10.30, närmast följande halvtimme. Två timmar från den angivna tiden blir 12.30, inom tavlans regleringstid 8–17.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Trafikförordningen, 3 kap. 49 a §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      },
+      {
+        "title": "Transportstyrelsen: T17. Parkeringsskiva",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/parkeringsskiva/"
+      },
+      {
+        "title": "Transportstyrelsen: T18. Tillåten tid för parkering",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/tillaten-tid-for-parkering/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t17-1.png\" alt=\"Tilläggstavla med parkeringsskiva, 2 tim och 8–17 utan parentes\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 817,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du står bara mellan kl. 18.00 och 19.00 en vanlig tisdag på denna kommunala parkering. Inga andra villkor är skyltade. Behöver du använda P-skiva enligt tavlan?",
+    "options": [
+      "Ja, P-skiva krävs alltid dygnet runt",
+      "Ja, men skivan ska då visa nästa morgon",
+      "Nej, hela parkeringen sker utanför tiden 8–17"
+    ],
+    "answer": 2,
+    "explanation": "P-skiva behöver inte användas när parkeringen helt ligger utanför den tid då tidsbegränsningen gäller. Det förutsätter att inga andra villkor kräver något annat.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Trafikförordningen, 3 kap. 49 a §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      },
+      {
+        "title": "Transportstyrelsen: T17. Parkeringsskiva",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/parkeringsskiva/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t17-1.png\" alt=\"Tilläggstavla med parkeringsskiva, 2 tim och 8–17 utan parentes\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 818,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Gäller just denna tavlas krav på P-skiva kl. 10.00 en lördag som inte är helgdag?",
+    "options": [
+      "Nej, tiden utan parentes gäller inte vardag före söndag",
+      "Ja, tiden utan parentes gäller alla veckodagar",
+      "Ja, lördag räknas alltid som en vanlig måndag"
+    ],
+    "answer": 0,
+    "explanation": "Tiden 8–17 är skriven utan parentes. Den gäller vardagar utom vardag före sön- och helgdag; en vanlig lördag hör därför inte till den raden.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T6. Tidsangivelse",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/tidsangivelse/"
+      },
+      {
+        "title": "Transportstyrelsen: T17. Parkeringsskiva",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/parkeringsskiva/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t17-1.png\" alt=\"Tilläggstavla med parkeringsskiva, 2 tim och 8–17 utan parentes\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 819,
+    "category": "Vägmärken",
+    "topic": "Parkering",
+    "question": "Vilken tidsrad på tavlan gäller en vanlig måndag som inte är helgdag eller dag före helgdag?",
+    "options": [
+      "(8–14) inom parentes",
+      "8–17 utan parentes",
+      "Den röda raden 8–13"
+    ],
+    "answer": 1,
+    "explanation": "Siffror utan parentes avser vardagar som inte är vardag före sön- eller helgdag.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T6. Tidsangivelse",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/tidsangivelse/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>"
+  },
+  {
+    "id": 820,
+    "category": "Vägmärken",
+    "topic": "Parkering",
+    "question": "Vilken tidsrad gäller en vanlig lördag som inte är helgdag?",
+    "options": [
+      "8–17 utan parentes",
+      "Den röda raden 8–13",
+      "(8–14) inom parentes"
+    ],
+    "answer": 2,
+    "explanation": "Parenteserna avser vardag före sön- eller helgdag. En vanlig lördag är vardag före söndag.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T6. Tidsangivelse",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/tidsangivelse/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>"
+  },
+  {
+    "id": 821,
+    "category": "Vägmärken",
+    "topic": "Parkering",
+    "question": "En fredag är helgdag. Vilken tidsrad gäller då?",
+    "options": [
+      "Den röda raden 8–13",
+      "8–17 eftersom det är en fredag",
+      "(8–14) eftersom helgen börjar"
+    ],
+    "answer": 0,
+    "explanation": "Det är dagens egenskap som helgdag som avgör: röda siffror gäller sön- och helgdag, även om helgdagen infaller på en fredag.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T6. Tidsangivelse",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/tidsangivelse/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>"
+  },
+  {
+    "id": 822,
+    "category": "Vägmärken",
+    "topic": "Parkering",
+    "question": "En torsdag är vanlig vardag, men fredagen är helgdag. Vilken tidsrad gäller på torsdagen?",
+    "options": [
+      "8–17 utan parentes",
+      "(8–14) inom parentes",
+      "Den röda raden 8–13"
+    ],
+    "answer": 1,
+    "explanation": "En vardag före en helgdag följer parentesraden. Parenteser betyder därför inte enbart lördagar.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T6. Tidsangivelse",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/tidsangivelse/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>"
+  },
+  {
+    "id": 823,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du parkerar kl. 10.15 en vanlig lördag. Ingen P-skiva eller annan reglering gäller. När måste du senast lämna platsen enligt skyltningen?",
+    "options": [
+      "12.30",
+      "14.00",
+      "12.15"
+    ],
+    "answer": 2,
+    "explanation": "På lördagen gäller tvåtimmarsgränsen 8–14. Två timmar från 10.15 är 12.15. Utan krav på P-skiva ska ankomsttiden inte avrundas till nästa halvtimme.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T6. Tidsangivelse",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/tidsangivelse/"
+      },
+      {
+        "title": "Transportstyrelsen: T18. Tillåten tid för parkering",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/tillaten-tid-for-parkering/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>2 tim</span><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>"
+  },
+  {
+    "id": 824,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Är tvåtimmarsbegränsningen i denna skyltkombination aktiv på söndag kl. 14.00?",
+    "options": [
+      "Nej, söndagens angivna tidsperiod slutade kl. 13.00",
+      "Ja, den gäller alltid till kl. 17.00",
+      "Ja, parentesraden gäller till kl. 14.00 på söndagar"
+    ],
+    "answer": 0,
+    "explanation": "Den röda raden gäller söndag och anger 8–13. Kl. 14 är just den skyltade tvåtimmarsbegränsningen inte aktiv. Generella regler och andra eventuella villkor gäller fortfarande.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T6. Tidsangivelse",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/tidsangivelse/"
+      },
+      {
+        "title": "Transportstyrelsen: T18. Tillåten tid för parkering",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/tillaten-tid-for-parkering/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><div class=\"parking-plate\"><span>2 tim</span><span>8–17</span><span>(8–14)</span><span class=\"holiday\">8–13</span></div></div>"
+  },
+  {
+    "id": 825,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Parkeringsförbudet har tilläggstiden 22–6 utan parentes. En vanlig fredag följs av en lördag. Gäller fredagens förbud även kl. 01.00 på lördagen?",
+    "options": [
+      "Nej, förbudet slutar alltid vid midnatt",
+      "Ja, fredagens tidsperiod fortsätter till kl. 06.00",
+      "Nej, en tid utan parentes kan aldrig gälla efter midnatt mot lördag"
+    ],
+    "answer": 1,
+    "explanation": "När en tidsperiod går över midnatt fortsätter den påföljande dag. Fredagens period 22–6 omfattar därför lördag kl. 01.00.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T6. Tidsangivelse",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/tidsangivelse/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c35-1.png\" alt=\"Blått runt märke med röd kant och ett rött snedstreck\" decoding=\"async\"><div class=\"parking-plate\"><span>22–6</span></div></div>"
+  },
+  {
+    "id": 826,
+    "category": "Vägmärken",
+    "topic": "Parkering",
+    "question": "Det är den 15:e. Vad innebär märket på denna sida av vägen?",
+    "options": [
+      "Parkering är förbjuden endast vid udda husnummer",
+      "Parkering är tillåten eftersom datumet är udda",
+      "Parkering är förbjuden eftersom datumet är udda"
+    ],
+    "answer": 2,
+    "explanation": "C36 förbjuder parkering på dagar med udda datum på den sida där märket gäller. Det är inte samma märke som datumparkering C38.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: C36. Förbud mot att parkera fordon på dag med udda datum",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/forbud-mot-att-parkera-fordon-pa-dag-med-udda-datum/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c36-1.png\" alt=\"Blått runt märke med röd kant, rött snedstreck och ett vitt lodrätt streck\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 827,
+    "category": "Vägmärken",
+    "topic": "Parkering",
+    "question": "Det är den 16:e. Vad innebär märket på denna sida av vägen?",
+    "options": [
+      "Parkering är förbjuden eftersom datumet är jämnt",
+      "Parkering är förbjuden endast vid jämna husnummer",
+      "Parkering är tillåten eftersom datumet är jämnt"
+    ],
+    "answer": 0,
+    "explanation": "C37 förbjuder parkering på dagar med jämnt datum på den sida där märket gäller. Husnumren avgör inte förbudet för just C37.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: C37. Förbud mot att parkera fordon på dag med jämnt datum",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/forbud-mot-att-parkera-fordon-pa-dag-med-jamnt-datum/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c37-1.png\" alt=\"Blått runt märke med röd kant, rött snedstreck och två vita lodräta streck\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 828,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Datumparkering gäller utan tidsbegränsning. Det är den 16:e. På vilken sida är parkering förbjuden enligt märket?",
+    "options": [
+      "Sidan med udda adressnummer",
+      "Sidan med jämna adressnummer",
+      "Båda sidor oavsett adressnummer"
+    ],
+    "answer": 1,
+    "explanation": "Vid datumparkering är det förbjudet att parkera på den jämna sidan under jämna datum och på den udda sidan under udda datum.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: C38. Datumparkering",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/datumparkering/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c38-1.png\" alt=\"Blått runt märke med röd kant, rött snedstreck och vita tecken I och II\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 829,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Datumparkering gäller dygnet runt. Du står vid ett jämnt adressnummer kl. 23.00 den 15:e och tänker stå kvar över natten. Vad behöver du göra?",
+    "options": [
+      "Stå kvar eftersom datumet vid ankomsten alltid gäller",
+      "Flytta först kl. 08.00 oavsett skyltningen",
+      "Flytta till en tillåten plats före midnatt"
+    ],
+    "answer": 2,
+    "explanation": "Vid midnatt börjar den 16:e, ett jämnt datum. Då förbjuder datumparkeringen parkering på sidan med jämna adressnummer. Inga begränsade klockslag är angivna i frågan.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: C38. Datumparkering",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/datumparkering/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c38-1.png\" alt=\"Blått runt märke med röd kant, rött snedstreck och vita tecken I och II\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 830,
+    "category": "Vägmärken",
+    "topic": "Parkering",
+    "question": "Vad betyder den nedåtriktade pilen under parkeringsförbudet?",
+    "options": [
+      "Det skyltade förbudets sträcka slutar här",
+      "Förbudet börjar här och fortsätter framåt",
+      "Förbudet gäller bara under vägmärket"
+    ],
+    "answer": 0,
+    "explanation": "T11 med pil nedåt anger slutet på den sträcka där angivelsen gäller. Det säger inte att alla andra parkeringsregler upphör.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T11. Utsträckning",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/utstrackning/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c35-1.png\" alt=\"Blått runt märke med röd kant och ett rött snedstreck\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t11-8.png\" alt=\"Gul tilläggstavla med röd kant och svart pil nedåt\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 831,
+    "category": "Vägmärken",
+    "topic": "Parkering",
+    "question": "Vad visar pilarna uppåt och nedåt under parkeringsförbudet?",
+    "options": [
+      "Förbudet gäller på båda sidor av hela vägen",
+      "Förbudet gäller både före och efter märket längs vägen",
+      "Förbudet gäller endast där stolpen står"
+    ],
+    "answer": 1,
+    "explanation": "Den dubbelriktade pilen visar utsträckning åt båda håll från märket. Parkeringsförbudet gäller fortfarande på den sida av vägen där märket är uppsatt.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T11. Utsträckning",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/utstrackning/"
+      },
+      {
+        "title": "Transportstyrelsen: C35. Förbud mot att parkera fordon",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/forbud-mot-att-parkera-fordon/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c35-1.png\" alt=\"Blått runt märke med röd kant och ett rött snedstreck\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t11-7.png\" alt=\"Gul tilläggstavla med röd kant och svarta pilar uppåt och nedåt\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 832,
+    "category": "Vägmärken",
+    "topic": "Parkering",
+    "question": "Vad visar den vågräta pilen under P-märket?",
+    "options": [
+      "Du måste alltid svänga höger i nästa korsning",
+      "Bara bilar som pekar åt höger får parkera",
+      "Parkeringstillåtelsen gäller åt höger från märket"
+    ],
+    "answer": 2,
+    "explanation": "T11 under P anger åt vilket håll parkeringstillåtelsen sträcker sig. Den är inte ett påbud om färdriktning.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: T11. Utsträckning",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/utstrackning/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e19-1.png\" alt=\"Blått märke med vitt P\" decoding=\"async\"><img class=\"plate\" src=\"assets/road-signs/t11-5.png\" alt=\"Vit tilläggstavla med svart pil åt höger\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 833,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du kör in i ett område med detta märke och passerar sedan en vanlig korsning. Inget slutmärke eller annat tydligt slut finns. Gäller områdets parkeringsförbud fortfarande?",
+    "options": [
+      "Ja, en vanlig korsning avslutar inte områdesmärket",
+      "Nej, alla parkeringsförbud upphör vid första korsningen",
+      "Nej, förbudet måste upprepas på varje gata"
+    ],
+    "answer": 0,
+    "explanation": "E20 gäller inom området tills det avslutas eller tydligt upphör. Lokala avvikelser kan skyltas inne i området, men en vanlig korsning avslutar inte i sig området.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: E20. Områdesmärke",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/anvisningsmarken/omradesmarke/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/e20-1.png\" alt=\"Gult områdesmärke med infogat parkeringsförbud\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 834,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du står stilla och väntar på en vän som ännu inte kommit ut. Du sitter kvar i bilen. Är detta parkering?",
+    "options": [
+      "Nej, parkering kräver att föraren lämnar bilen",
+      "Ja, väntan räknas som parkering även med föraren kvar",
+      "Nej, all väntan kortare än fem minuter är stannande"
+    ],
+    "answer": 1,
+    "explanation": "Parkering kan ske med eller utan förare i fordonet. Att vänta på någon som ännu inte är redo att stiga in är inte samma sak som pågående påstigning.",
+    "licenses": [
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: Stanna och parkera",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/trafikregler/Generella-trafikregler/Stanna-och-parkera/"
+      }
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "id": 835,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du stannar på en i övrigt tillåten plats och låter en passagerare genast stiga ur. Är själva avstigningen parkering?",
+    "options": [
+      "Ja, varje stillastående är parkering",
+      "Ja, om motorn är avstängd",
+      "Nej, pågående avstigning räknas inte som parkering"
+    ],
+    "answer": 2,
+    "explanation": "På- och avstigning undantas från begreppet parkering. Det gör däremot inte ett stopp tillåtet där det finns stoppförbud eller där fara uppstår.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: Stanna och parkera",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/trafikregler/Generella-trafikregler/Stanna-och-parkera/"
+      },
+      {
+        "title": "Trafikförordningen, 3 kap. 47 §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      }
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "id": 836,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du ska hämta ett paket och vill stanna vid stoppförbudet med varningsblinkers. Gör varningsblinkers stoppet tillåtet?",
+    "options": [
+      "Nej, varningsblinkers ger inget undantag för paketärendet",
+      "Ja, om du håller dig nära fordonet",
+      "Ja, om ärendet går på mindre än en minut"
+    ],
+    "answer": 0,
+    "explanation": "C39 förbjuder både att stanna och parkera. Varningsblinkers ändrar inte skyltningen, och ett vanligt paketärende är inte ett nödstopp.",
+    "licenses": [
+      "A",
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: C39. Förbud mot att stanna och parkera fordon",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/forbud-mot-att-stanna-och-parkera-fordon/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c39-1.png\" alt=\"Blått runt märke med röd kant och rött kryss\" decoding=\"async\"></div>"
+  },
+  {
+    "id": 837,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du har betalat parkeringsavgiften, men ett hjul står utanför den markerade parkeringsrutan. Är parkeringen korrekt?",
+    "options": [
+      "Ja, om mer än halva bilen står i rutan",
+      "Nej, inget hjul får stå utanför den markerade platsen",
+      "Ja, betalningen gör placeringen tillåten"
+    ],
+    "answer": 1,
+    "explanation": "Ett fordon får inte parkeras med något hjul utanför den markering som anger uppställningsplatsen. Betalning ändrar inte placeringskravet.",
+    "licenses": [
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Trafikförordningen, 3 kap. 49 §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      }
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "id": 838,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du har betalat för en parkeringsplats men din bil hindrar en annan parkerad bil från att köras ut. Vad gäller?",
+    "options": [
+      "Du får stå kvar så länge betalningen gäller",
+      "Du får stå kvar om du lämnar ditt telefonnummer",
+      "Du måste flytta bilen så att utfarten inte hindras"
+    ],
+    "answer": 2,
+    "explanation": "Parkering får inte hindra tillträde till andra fordon eller göra att de inte kan lämna platsen. Ett telefonnummer eller betald avgift ersätter inte det kravet.",
+    "licenses": [
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Trafikförordningen, 3 kap. 49 §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+      }
+    ],
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "id": 839,
+    "category": "Trafikregler",
+    "topic": "Parkering",
+    "question": "Du använder en personbil för att omedelbart lossa en tung, skrymmande möbel på en lastplats. Kräver just Lastplats-märket att fordonet är en lastbil?",
+    "options": [
+      "Nej, det är lastningen eller lossningen av godset som är avgörande",
+      "Ja, endast lastbilsregistrerade fordon får lossa där",
+      "Ja, endast yrkesförare får lossa där"
+    ],
+    "answer": 0,
+    "explanation": "Lastplats anger ändamålet, inte i sig en viss registreringskategori. Även en personbil kan användas för att lasta eller lossa tungt eller skrymmande gods, med övriga regler iakttagna.",
+    "licenses": [
+      "B"
+    ],
+    "sources": [
+      {
+        "title": "Transportstyrelsen: C40. Ändamålsplats",
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/andamalsplats/"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "image": "<div class=\"sign-stack\"><img class=\"main-sign\" src=\"assets/road-signs/c40-1.png\" alt=\"Gult märke med texten Lastplats och symbol för förbud att stanna och parkera\" decoding=\"async\"></div>"
   }
 ];

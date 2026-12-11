@@ -1,0 +1,478 @@
+{
+  "publisher": "Transportstyrelsen",
+  "retrieved": "2026-12-11",
+  "usage": "https://www.transportstyrelsen.se/sv/om-oss/pressrum/pressbilder/",
+  "signs": [
+    {
+      "questionId": 339,
+      "file": "assets/road-signs/b2-1.png",
+      "code": "B2",
+      "name": "B2. Stopplikt",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/vajningspliktsmarken/stopplikt/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/b.-vajningspliktsmarken/b02.-stopplikt/b2-1.png"
+    },
+    {
+      "questionId": 340,
+      "file": "assets/road-signs/b1-1.png",
+      "code": "B1",
+      "name": "B1. Väjningsplikt",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/vajningspliktsmarken/vajningsplikt/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/b.-vajningspliktsmarken/b01.-vajningsplikt/b1-1.png"
+    },
+    {
+      "questionId": 341,
+      "file": "assets/road-signs/b4-1.png",
+      "code": "B4",
+      "name": "B4. Huvudled",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/vajningspliktsmarken/huvudled/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/b.-vajningspliktsmarken/b04.-huvudled/b4-1.png"
+    },
+    {
+      "questionId": 342,
+      "file": "assets/road-signs/c31-5.png",
+      "code": "C31",
+      "name": "C31. Hastighetsbegränsning",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/hastighetsbegransning/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c31.-hastighetsbegransning/c31-5.png"
+    },
+    {
+      "questionId": 343,
+      "file": "assets/road-signs/c1-1.png",
+      "code": "C1",
+      "name": "C1. Förbud mot infart med fordon",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/forbud-mot-infart-med-fordon/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c01.-forbud-mot-infart-med-fordon/c1-1.png"
+    },
+    {
+      "questionId": 344,
+      "file": "assets/road-signs/c35-1.png",
+      "code": "C35",
+      "name": "C35. Förbud mot att parkera fordon",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/forbud-mot-att-parkera-fordon/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c35.-forbud-mot-att-parkera-fordon/c35-1.png"
+    },
+    {
+      "questionId": 345,
+      "file": "assets/road-signs/c39-1.png",
+      "code": "C39",
+      "name": "C39. Förbud mot att stanna och parkera fordon",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/forbud-mot-att-stanna-och-parkera-fordon/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c39.-forbud-mot-att-stanna-och-parkera-fordon/c39-1.png"
+    },
+    {
+      "questionId": 346,
+      "file": "assets/road-signs/d1-2.png",
+      "code": "D1",
+      "name": "D1. Påbjuden körriktning",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/pabudsmarken/pabjuden-korriktning/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/d.-pabudsmarken/d01.-pabjuden-korriktning/d1-2.png"
+    },
+    {
+      "questionId": 347,
+      "file": "assets/road-signs/a10-1.png",
+      "code": "A10",
+      "name": "A10. Varning för slirig väg",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/varningsmarken/varning-for-slirig-vag/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/a.-varningsmarken/a10.-varning-for-slirig-vag/a10-1.png"
+    },
+    {
+      "questionId": 400,
+      "file": "assets/road-signs/a28-1.png",
+      "code": "A28",
+      "name": "A28. Varning för vägkorsning",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/varningsmarken/varning-for-vagkorsning/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/a.-varningsmarken/a28.-varning-for-vagkorsning/a28-1.png"
+    },
+    {
+      "questionId": 401,
+      "file": "assets/road-signs/a22-1.png",
+      "code": "A22",
+      "name": "A22. Varning för flerfärgssignal",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/varningsmarken/varning-for-flerfargssignal/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/a.-varningsmarken/a22.-varning-for-flerfargssignal/a22-1.png"
+    },
+    {
+      "questionId": 402,
+      "file": "assets/road-signs/a40-1.png",
+      "code": "A40",
+      "name": "A40. Varning för annan fara",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/varningsmarken/varning-for-annan-fara/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/a.-varningsmarken/a40.-varning-for-annan-fara/a40-1.png"
+    },
+    {
+      "questionId": 403,
+      "file": "assets/road-signs/a1-2.png",
+      "code": "A1",
+      "name": "A1. Varning för farlig kurva",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/varningsmarken/varning-for-farlig-kurva/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/a.-varningsmarken/a01.-varning-for-farlig-kurva/a1-2.png"
+    },
+    {
+      "questionId": 404,
+      "file": "assets/road-signs/a19-1.png",
+      "code": "A19",
+      "name": "A19. Varning för djur",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/varningsmarken/varning-for-djur/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/a.-varningsmarken/a19.-varning-for-djur/a19-1.png"
+    },
+    {
+      "questionId": 405,
+      "file": "assets/road-signs/a15-1.png",
+      "code": "A15",
+      "name": "A15. Varning för barn",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/varningsmarken/varning-for-barn/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/a.-varningsmarken/a15.-varning-for-barn/a15-1.png"
+    },
+    {
+      "questionId": 406,
+      "file": "assets/road-signs/a13-1.png",
+      "code": "A13",
+      "name": "A13. Varning för övergångsställe",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/varningsmarken/varning-for-overgangsstalle/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/a.-varningsmarken/a13.-varning-for-overgangsstalle/a13-1.png"
+    },
+    {
+      "questionId": 407,
+      "file": "assets/road-signs/a16-1.png",
+      "code": "A16",
+      "name": "A16. Varning för cyklande och mopedförare",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/varningsmarken/varning-for-cyklande-och-mopedforare/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/a.-varningsmarken/a16.-varning-for-cyklande-och-mopedforare/a16-1.png"
+    },
+    {
+      "questionId": 408,
+      "file": "assets/road-signs/a20-1.png",
+      "code": "A20",
+      "name": "A20. Varning för vägarbete",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/varningsmarken/varning-for-vagarbete/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/a.-varningsmarken/a20.-varning-for-vagarbete/a20-1.png"
+    },
+    {
+      "questionId": 409,
+      "file": "assets/road-signs/b5-1.png",
+      "code": "B5",
+      "name": "B5. Huvudled upphör",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/vajningspliktsmarken/huvudled-upphor/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/b.-vajningspliktsmarken/b05.-huvudled-upphor/b5-1.png"
+    },
+    {
+      "questionId": 410,
+      "file": "assets/road-signs/c27-1.png",
+      "code": "C27",
+      "name": "C27. Förbud mot omkörning",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/forbud-mot-omkorning/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c27.-forbud-mot-omkorning/c27-1.png"
+    },
+    {
+      "questionId": 411,
+      "file": "assets/road-signs/c25-1.png",
+      "code": "C25",
+      "name": "C25. Förbud mot sväng i korsning",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/forbud-mot-svang-i-korsning/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c25.-forbud-mot-svang-i-korsning/c25-1.png"
+    },
+    {
+      "questionId": 412,
+      "file": "assets/road-signs/c26-1.png",
+      "code": "C26",
+      "name": "C26. Förbud mot U-sväng",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/forbud-mot-u-svang/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c26.-forbud-mot-u-svang/c26-1.png"
+    },
+    {
+      "questionId": 413,
+      "file": "assets/road-signs/c31-3.png",
+      "code": "C31",
+      "name": "C31. Hastighetsbegränsning",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/hastighetsbegransning/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c31.-hastighetsbegransning/c31-3.png"
+    },
+    {
+      "questionId": 414,
+      "file": "assets/road-signs/c31-9.png",
+      "code": "C31",
+      "name": "C31. Hastighetsbegränsning",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/hastighetsbegransning/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c31.-hastighetsbegransning/c31-9.png"
+    },
+    {
+      "questionId": 415,
+      "file": "assets/road-signs/d4-1.png",
+      "code": "D4",
+      "name": "D4. Påbjuden cykelbana",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/pabudsmarken/pabjuden-cykelbana/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/d.-pabudsmarken/d04.-pabjuden-cykelbana/d4-1.png"
+    },
+    {
+      "questionId": 416,
+      "file": "assets/road-signs/d5-1.png",
+      "code": "D5",
+      "name": "D5. Påbjuden gångbana",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/pabudsmarken/pabjuden-gangbana/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/d.-pabudsmarken/d05.-pabjuden-gangbana/d5-1.png"
+    },
+    {
+      "questionId": 417,
+      "file": "assets/road-signs/d2-1.png",
+      "code": "D2",
+      "name": "D2. Påbjuden körbana",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/pabudsmarken/pabjuden-korbana/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/d.-pabudsmarken/d02.-pabjuden-korbana/d2-1.png"
+    },
+    {
+      "questionId": 418,
+      "file": "assets/road-signs/d3-1.png",
+      "code": "D3",
+      "name": "D3. Cirkulationsplats",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/pabudsmarken/cirkulationsplats/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/d.-pabudsmarken/d03.-cirkulationsplats/d3-1.png"
+    },
+    {
+      "questionId": 419,
+      "file": "assets/road-signs/e19-1.png",
+      "code": "E19",
+      "name": "E19. Parkering",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/anvisningsmarken/parkering/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/e.-anvisningsmarken/e19.-parkering/e19-1.png"
+    },
+    {
+      "questionId": 420,
+      "file": "assets/road-signs/e18-1.png",
+      "code": "E18",
+      "name": "E18. Mötesplats",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/anvisningsmarken/motesplats/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/e.-anvisningsmarken/e18.-motesplats/e18-1.png"
+    },
+    {
+      "questionId": 421,
+      "file": "assets/road-signs/e17-1.png",
+      "code": "E17",
+      "name": "E17. Återvändsväg",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/anvisningsmarken/atervandsvag/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/e.-anvisningsmarken/e17.-atervandsvag/e17-1.png"
+    },
+    {
+      "questionId": 422,
+      "file": "assets/road-signs/e16-1.png",
+      "code": "E16",
+      "name": "E16. Enkelriktad trafik",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/anvisningsmarken/enkelriktad-trafik/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/e.-anvisningsmarken/e16.-enkelriktad-trafik/e16-1.png"
+    },
+    {
+      "file": "assets/road-signs/c36-1.png",
+      "code": "C36",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/forbud-mot-att-parkera-fordon-pa-dag-med-udda-datum/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c36.-forbud-mot-att-parkera-fordon-pa-dag-med-udda-datum/c36-1.png",
+      "name": "C36. Förbud mot att parkera fordon på dag med udda datum",
+      "questionIds": [
+        826
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/c37-1.png",
+      "code": "C37",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/forbud-mot-att-parkera-fordon-pa-dag-med-jamnt-datum/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c37.-forbud-mot-att-parkera-fordon-pa-dag-med-jamnt-datum/c37-1.png",
+      "name": "C37. Förbud mot att parkera fordon på dag med jämnt datum",
+      "questionIds": [
+        827
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/c38-1.png",
+      "code": "C38",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/datumparkering/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c38.-datumparkering/c38-1.png",
+      "name": "C38. Datumparkering",
+      "questionIds": [
+        828,
+        829
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/c40-1.png",
+      "code": "C40",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/andamalsplats/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c40.-andamalsplats/c40-1.png",
+      "name": "C40. Ändamålsplats",
+      "questionIds": [
+        800,
+        801,
+        802,
+        803,
+        839
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/c40-2.png",
+      "code": "C40",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/andamalsplats/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c40.-andamalsplats/c40-2.png",
+      "name": "C40. Ändamålsplats",
+      "questionIds": [
+        804,
+        805
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/c40-6.png",
+      "code": "C40",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/andamalsplats/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c40.-andamalsplats/c40-6.png",
+      "name": "C40. Ändamålsplats",
+      "questionIds": [
+        808
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/c41-1.png",
+      "code": "C41",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/forbudsmarken/slut-pa-andamalsplats/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/c.-forbudsmarken/c41.-slut-pa-andamalsplats/c41-1.png",
+      "name": "C41. Slut på ändamålsplats",
+      "questionIds": [
+        807
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/e20-1.png",
+      "code": "E20",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/anvisningsmarken/omradesmarke/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/e.-anvisningsmarken/e20.-omradesmarke/e20-1.png",
+      "name": "E20. Områdesmärke",
+      "questionIds": [
+        833
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/e23-1.png",
+      "code": "E23",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/anvisningsmarken/taxi2/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/e.-anvisningsmarken/e23.-taxi/e23-1.png",
+      "name": "E23. Taxi",
+      "questionIds": [
+        806
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/t11-5.png",
+      "code": "T11",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/utstrackning/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/t.-tillaggstavlor/t11.-utstrackning/t11-5.png",
+      "name": "T11. Utsträckning",
+      "questionIds": [
+        832
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/t11-7.png",
+      "code": "T11",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/utstrackning/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/t.-tillaggstavlor/t11.-utstrackning/t11-7.png",
+      "name": "T11. Utsträckning",
+      "questionIds": [
+        831
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/t11-8.png",
+      "code": "T11",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/utstrackning/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/t.-tillaggstavlor/t11.-utstrackning/t11-8.png",
+      "name": "T11. Utsträckning",
+      "questionIds": [
+        830
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/t16.png",
+      "code": "T16",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/avgift/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/t.-tillaggstavlor/t16.-avgift/t16.png",
+      "name": "T16. Avgift",
+      "questionIds": [
+        809,
+        810
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/t17-1.png",
+      "code": "T17",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/parkeringsskiva/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/t.-tillaggstavlor/t17.-parkeringsskiva/t17-1.png",
+      "name": "T17. Parkeringsskiva",
+      "questionIds": [
+        814,
+        815,
+        816,
+        817,
+        818
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/t18.png",
+      "code": "T18",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/tillaten-tid-for-parkering/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/t.-tillaggstavlor/t18.-tillaten-tid-for-parkering/t18.png",
+      "name": "T18. Tillåten tid för parkering",
+      "questionIds": [
+        810,
+        813
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/t19.png",
+      "code": "T19",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/boende/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/t.-tillaggstavlor/t19.-boende/t19.png",
+      "name": "T19. Boende",
+      "questionIds": [
+        811
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/t24-1.png",
+      "code": "T24",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/laddplats/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/t.-tillaggstavlor/t24.-laddplats/t24-1.png",
+      "name": "T24. Laddplats",
+      "questionIds": [
+        812,
+        813
+      ],
+      "retrieved": "2026-12-11"
+    },
+    {
+      "file": "assets/road-signs/t6-1.png",
+      "code": "T6",
+      "sourcePage": "https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/vagmarken/tillaggstavlor/tidsangivelse/",
+      "sourceImage": "https://www.transportstyrelsen.se/globalassets/global/vag/vagmarken2/t.-tillaggstavlor/t06.-tidangivelse/t6-1.png",
+      "name": "T6. Tidsangivelse",
+      "questionIds": [
+        819,
+        820,
+        821,
+        822
+      ],
+      "retrieved": "2026-12-11",
+      "usage": "Reference only: the original PNG has low-contrast white digits. Questions 819–822 use authored HTML plates with the same times, parentheses and red holiday row."
+    }
+  ]
+}

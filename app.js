@@ -238,6 +238,7 @@ function home() {
     ${weak ? `<button class="primary" onclick="trainWeak()">Träna svagaste ämnet: ${esc(weak.c)} (${Math.round(weak.acc * 100)} %)</button>` : ''}
     ${due ? `<button class="primary" onclick="review('Repetera', dueIds().slice(0, 20))">Dags att repetera (${due})</button>` : ''}
     <button class="primary" onclick="start('Bildfrågor', shuffle(pool().filter(q => q.image).map(q => q.id)).slice(0, 10))">Bildfrågor</button>
+    <button class="primary" onclick="trainParking()">Parkering · skyltar och situationer</button>
     ${state.licenses.map(l => `<button onclick="startExam('${l}')">Övningsprov ${l} · ${EXAM.total} frågor · ${EXAM.seconds / 60} min</button>`).join('')}
     <div class="row"><button onclick="review('Fel', state.mistakes)">Repetera fel (${state.mistakes.length})</button>
     <button onclick="review('Favoriter', state.favorites)">Favoriter (${state.favorites.length})</button></div>
@@ -278,6 +279,13 @@ async function daily(n = 20) {
 
 function review(mode, ids) { ids = ids.filter(inPool); if (!ids.length) return info('Inga frågor ännu.'); start(mode, shuffle(ids)); }
 function topic(i) { const c = CATS[i]; if (c) start(c, shuffle(pool().filter(q => q.category === c).map(q => q.id)).slice(0, 20)); }
+function trainParking() { return start('Parkering', shuffle(pool().filter(q => q.topic === 'Parkering').map(q => q.id)).slice(0, 20)); }
+
+function questionSources(q) {
+  const sources = (q.sources || []).filter(s => /^https:\/\/www\.(transportstyrelsen|riksdagen)\.se\//.test(s.url));
+  if (!sources.length) return '';
+  return `<details class="question-sources"><summary>Källor och regler</summary><ul>${sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a></li>`).join('')}</ul><small>Kontrollerad ${esc(q.checkedAt || '')}. Källorna öppnas på webben.</small></details>`;
+}
 
 async function start(mode, ids, force, extra = {}) {
   ids = ids.filter(id => bank.has(id));
@@ -328,7 +336,7 @@ function quiz() {
     // fyll i efter rendering så att skärmläsare läser upp resultatet
     requestAnimationFrame(() => {
       const fb = document.getElementById('feedback');
-      if (fb) fb.innerHTML = `<p><strong>${a === q.answer ? 'Rätt!' : 'Bra att öva på.'}</strong> ${q.explanation}</p>`;
+      if (fb) fb.innerHTML = `<p><strong>${a === q.answer ? 'Rätt!' : 'Bra att öva på.'}</strong> ${q.explanation}</p>${questionSources(q)}`;
       app.querySelector('button.primary')?.focus({ preventScroll: true });
     });
   }
@@ -403,7 +411,7 @@ function finish() {
     return `<section class="panel review"><strong>${q.question}</strong>${s.unscored.includes(id) ? ' <small>(räknas inte)</small>' : ''}
       ${q.image ? `<div class="illustration">${q.image}</div>` : ''}
       <p class="your">${a === undefined ? 'Obesvarad' : `Ditt svar: ${q.options[a]}`}</p>
-      <p class="right">Rätt svar: ${q.options[q.answer]}</p><p>${q.explanation}</p></section>`;
+      <p class="right">Rätt svar: ${q.options[q.answer]}</p><p>${q.explanation}</p>${questionSources(q)}</section>`;
   }).join('');
   app.innerHTML = `<section class="panel"><h2>${exam && right < EXAM.pass ? 'Provet är klart' : 'Bra jobbat!'}</h2>
     <p class="big">${right} / ${scored.length} rätt</p><p>${verdict} · ${duration(s.seconds)}</p>

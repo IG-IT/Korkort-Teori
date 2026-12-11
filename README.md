@@ -1,4 +1,22 @@
 # Körkort Teori B
+
+## Bilder i frågorna
+
+Vägmärkesbilderna kommer från Transportstyrelsen. PNG-originalen finns lokalt i `assets/road-signs/` och fungerar även offline. `assets/road-signs/sources.json` kopplar bilderna till frågornas id, märkeskod och källans sida och bildfil. Riktning och hastighet har valts för respektive fråga; originalbilderna har inte ritats om. Tidstavlorna i frågorna 819–825 är egna läsbara exempel enligt T6/T18, sammansatta med officiella huvudmärken. Originalet `t6-1.png` bevaras som källreferens men visas inte, eftersom vita siffror på vit bakgrund ger otillräcklig kontrast.
+
+Transportstyrelsen tillåter fri användning av vägmärkesfiler och önskar att de används i sitt rätta sammanhang: https://www.transportstyrelsen.se/sv/om-oss/pressrum/pressbilder/
+
+De 29 trafiksituationerna är egna schematiska SVG-illustrationer, inte officiella provbilder. Fordon, etiketter och kontrast har förbättrats, och vägmärken i schemana använder samma officiella bildfiler. Frågetexter, svar och förklaringar har inte ändrats eller faktagranskats i denna bilduppdatering.
+
+## Parkering – utökad frågebank
+
+445 frågor totalt, varav 97 med bilder. 40 nya frågor (id 800–839), varav 36 med bilder, behandlar lastplats, taxiplats, på- och avstigning, avgift, boendetillstånd, laddplats, P-skiva, tidsangivelser, datumparkering, utsträckning och områdesmärken. Knappen **Parkering · skyltar och situationer** startar ett slumpat pass med 20 frågor för valda behörigheter. Frågorna ingår också i dagens träning, relevanta ämnen och övningsprov via befintliga ämneskvoter.
+
+Varje ny fråga har `sources` och `checkedAt` (2026-12-11). Källorna visas efter svar i träningsläget och vid genomgång av fel; de visas inte under ett pågående övningsprov. Förklaringarna finns offline, men externa källsidor kräver internet. Frågorna är egna övningsfrågor, inte myndigheternas provfrågor. Tidigare frågor och sparade framsteg behåller sina id:n.
+
+Kontroller: `node --test tests/parking.test.js` samt `node --check app.js`, `node --check questions.js` och `node --check sw.js`.
+
+## Om appen
 Statisk PWA på svenska. Inga konton eller externa bibliotek. Egna övningsfrågor, inte Trafikverkets provbank. Startbanken innehåller 112 frågor inklusive beräkningsvarianter. Inte heltäckande eller individuellt faktagranskad.
 
 ## GitHub Pages
